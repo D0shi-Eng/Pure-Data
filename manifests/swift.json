@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/swift/swift/raw",
   "repository_path": "datasets/01-programming/languages/swift",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a; 34824 tracked files; 34810 files on disk (221593728 bytes)"
+    "git checkout HEAD == 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a; 34824 tracked files; 34810 files on disk (221593728 bytes)",
+    "2026-12-03T09:28:25+00:00 integrity: git HEAD=62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a expected=62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a; working tree clean vs commit tree",
+    "2026-12-03T09:28:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/swiftlang/swift: HTTP 403"
