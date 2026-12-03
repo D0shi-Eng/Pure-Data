@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/adr-github/raw",
   "repository_path": "datasets/04-clean-architecture",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 4f9bd9eada62fd06ee3ce3c3a8e988623a219a78; 38 tracked files; 37 files on disk (1466486 bytes)"
+    "git checkout HEAD == 4f9bd9eada62fd06ee3ce3c3a8e988623a219a78; 38 tracked files; 37 files on disk (1466486 bytes)",
+    "2026-12-03T09:29:15+00:00 integrity: git HEAD=4f9bd9eada62fd06ee3ce3c3a8e988623a219a78 expected=4f9bd9eada62fd06ee3ce3c3a8e988623a219a78; working tree clean vs commit tree",
+    "2026-12-03T09:29:15+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/adr/adr.github.io: HTTP 403",

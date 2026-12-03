@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/zig/zig/raw",
   "repository_path": "datasets/01-programming/languages/zig",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 738d2be9d6b6ef3ff3559130c05159ef53336224; 20545 tracked files; 20545 files on disk (224379606 bytes)"
+    "git checkout HEAD == 738d2be9d6b6ef3ff3559130c05159ef53336224; 20545 tracked files; 20545 files on disk (224379606 bytes)",
+    "2026-12-03T09:28:58+00:00 integrity: git HEAD=738d2be9d6b6ef3ff3559130c05159ef53336224 expected=738d2be9d6b6ef3ff3559130c05159ef53336224; working tree clean vs commit tree",
+    "2026-12-03T09:29:10+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/ziglang/zig: HTTP 403"

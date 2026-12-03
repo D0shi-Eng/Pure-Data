@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/openhands/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 2a1ad897a372972500bd3e5c47d2b5d643509d56; 3062 tracked files; 3062 files on disk (32232398 bytes)"
+    "git checkout HEAD == 2a1ad897a372972500bd3e5c47d2b5d643509d56; 3062 tracked files; 3062 files on disk (32232398 bytes)",
+    "2026-12-03T09:29:24+00:00 integrity: git HEAD=2a1ad897a372972500bd3e5c47d2b5d643509d56 expected=2a1ad897a372972500bd3e5c47d2b5d643509d56; working tree clean vs commit tree",
+    "2026-12-03T09:29:25+00:00 secret scan: 7 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/All-Hands-AI/OpenHands: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/All-Hands-AI/OpenHands: HTTP 403",
+    "7 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

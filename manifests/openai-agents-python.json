@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/openai-agents-python/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == be61950b1fab7b153d396f78f117904de9bcfe90; 1717 tracked files; 1716 files on disk (27878725 bytes)"
+    "git checkout HEAD == be61950b1fab7b153d396f78f117904de9bcfe90; 1717 tracked files; 1716 files on disk (27878725 bytes)",
+    "2026-12-03T09:29:28+00:00 integrity: git HEAD=be61950b1fab7b153d396f78f117904de9bcfe90 expected=be61950b1fab7b153d396f78f117904de9bcfe90; working tree clean vs commit tree",
+    "2026-12-03T09:29:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/openai/openai-agents-python: HTTP 403"

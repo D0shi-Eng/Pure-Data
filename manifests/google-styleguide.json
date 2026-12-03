@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/03-clean-code/google-styleguide/raw",
   "repository_path": "datasets/03-clean-code",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 8d6165bd9ae44050c99c5f093d51d8e4a29491a1; 49 tracked files; 49 files on disk (2175912 bytes)"
+    "git checkout HEAD == 8d6165bd9ae44050c99c5f093d51d8e4a29491a1; 49 tracked files; 49 files on disk (2175912 bytes)",
+    "2026-12-03T09:29:14+00:00 integrity: git HEAD=8d6165bd9ae44050c99c5f093d51d8e4a29491a1 expected=8d6165bd9ae44050c99c5f093d51d8e4a29491a1; working tree clean vs commit tree",
+    "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/google/styleguide: HTTP 403"
