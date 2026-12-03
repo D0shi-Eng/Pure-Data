@@ -8,7 +8,18 @@ from pure_data.registry_data import all_sources
 EVAL_IDS = {s.source_id for s in all_sources() if s.role == "evaluation"}
 
 
+LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
+
+
+def _is_lfs_pointer(path):
+    """CI checks out without LFS content; pointers are verified by oid in `pure-data verify-remote`."""
+    with open(path, "rb") as fh:
+        return fh.read(len(LFS_MAGIC)) == LFS_MAGIC
+
+
 def _jsonl(path):
+    if _is_lfs_pointer(path):
+        return
     with gzip.open(path, "rt", encoding="utf-8") as fh:
         for line in fh:
             yield json.loads(line)
@@ -17,7 +28,8 @@ def _jsonl(path):
 def test_training_exports_contain_no_evaluation_sources():
     for p in (REPO_ROOT / "training").rglob("*.jsonl.gz"):
         for rec in _jsonl(p):
-            assert rec.get("source_id") not in EVAL_IDS, p
+            sid = rec.get("source_id") or (rec.get("provenance") or {}).get("source_id")
+            assert sid not in EVAL_IDS, (p, sid)
 
 
 def test_synthetic_only_in_counterfactual_dirs():

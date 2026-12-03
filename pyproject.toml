@@ -8,11 +8,11 @@ version = "0.1.0"
 description = "Provenance-aware acquisition, validation and export of original training data (ANA-ECC compatible)."
 requires-python = ">=3.11"
 license = "Apache-2.0"
-dependencies = ["requests>=2.31"]
+dependencies = ["requests>=2.31", "numpy>=1.26"]
 
 [project.optional-dependencies]
 parquet = ["pyarrow>=14"]
-dev = ["pytest>=8", "pyarrow>=14"]
+dev = ["pytest>=8", "pyarrow>=14", "numpy>=1.26"]
 
 [project.scripts]
 pure-data = "cli.main:main"
