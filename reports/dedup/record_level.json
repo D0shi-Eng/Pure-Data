@@ -1,0 +1,102 @@
+{
+ "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz": {
+  "records": 67003,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz": {
+  "records": 28831,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/agent-trajectories/nvidia-swe-hero.jsonl.gz": {
+  "records": 34147,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz": {
+  "records": 490,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/agent-trajectories/swe-gym-sampled.jsonl.gz": {
+  "records": 6050,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/agent-trajectories/swe-gym-verifier.jsonl.gz": {
+  "records": 5268,
+  "exact_dup_within_file": 1476,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/counterfactual/codata.counterfactual.jsonl.gz": {
+  "records": 320,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/cpython.jsonl.gz": {
+  "records": 557,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/google-eng-practices.jsonl.gz": {
+  "records": 14,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/google-styleguide.jsonl.gz": {
+  "records": 22,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/mcp-spec.jsonl.gz": {
+  "records": 367,
+  "exact_dup_within_file": 10,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/opentelemetry-docs.jsonl.gz": {
+  "records": 20,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/owasp-asvs.jsonl.gz": {
+  "records": 27,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/owasp-cheatsheets.jsonl.gz": {
+  "records": 141,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/rust-book.jsonl.gz": {
+  "records": 111,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/rust-reference.jsonl.gz": {
+  "records": 116,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/pretraining/twelve-factor.jsonl.gz": {
+  "records": 15,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/sft/commitpackft.chat.jsonl.gz": {
+  "records": 701788,
+  "exact_dup_within_file": 15334,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/sft/commitpackft.instruction.jsonl.gz": {
+  "records": 701788,
+  "exact_dup_within_file": 18023,
+  "exact_dup_of_earlier_export": 0
+ },
+ "training/tool-calling/mcp-registry.tools.jsonl.gz": {
+  "records": 5000,
+  "exact_dup_within_file": 0,
+  "exact_dup_of_earlier_export": 0
+ }
+}

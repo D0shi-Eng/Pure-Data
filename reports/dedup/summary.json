@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-03T12:55:03+00:00",
+  "raw_text_files_indexed": 1237320,
+  "raw_exact_duplicate_groups": 184690,
+  "raw_redundant_file_copies": 257754,
+  "raw_cross_source_groups": 169189,
+  "training_records": 1552075,
+  "training_unique_records": 1517232,
+  "training_exact_dups_within": 34843,
+  "training_exact_dups_across": 0,
+  "pretraining_documents_checked_near_dup": 1390,
+  "near_duplicate_pairs_jaccard_ge_0.85": 234
+}
