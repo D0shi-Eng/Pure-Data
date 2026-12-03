@@ -10,17 +10,36 @@ NUM_PERM = 64
 BANDS = 16
 _MASK = (1 << 61) - 1
 _SEEDS = [int.from_bytes(hashlib.sha256(f"pd-{i}".encode()).digest()[:8], "big") | 1 for i in range(NUM_PERM)]
+try:
+    import numpy as _np
+    _SEEDS_NP = _np.array(_SEEDS, dtype=_np.uint64)
+except ImportError:  # pragma: no cover
+    _SEEDS_NP = None
 
 
 def shingles(text: str, k: int = 5) -> set[int]:
     toks = _TOKEN.findall(text.lower())
     if len(toks) < k:
-        return {hash(" ".join(toks))} if toks else set()
+        return ({int.from_bytes(hashlib.blake2b(" ".join(toks).encode(), digest_size=8).digest(), "big")}
+                if toks else set())  # deterministic across processes (builtin hash() is salted)
     return {int.from_bytes(hashlib.blake2b(" ".join(toks[i:i + k]).encode(), digest_size=8).digest(), "big")
             for i in range(len(toks) - k + 1)}
 
 
 def minhash(sh: set[int]) -> tuple[int, ...]:
+    """Vectorised MinHash. uint64 multiply wraps mod 2**64; masking to 61 bits gives exactly the same
+    value as Python's big-int ((x*a) ^ (a>>7)) & MASK, so signatures are unchanged (see tests)."""
+    if not sh:
+        return tuple([_MASK] * NUM_PERM)
+    import numpy as np
+    x = np.fromiter(sh, dtype=np.uint64, count=len(sh))
+    a = _SEEDS_NP[:, None]
+    with np.errstate(over="ignore"):
+        v = ((x[None, :] * a) ^ (a >> np.uint64(7))) & np.uint64(_MASK)
+    return tuple(int(t) for t in v.min(axis=1))
+
+
+def minhash_reference(sh: set[int]) -> tuple[int, ...]:
     if not sh:
         return tuple([_MASK] * NUM_PERM)
     return tuple(min(((x * a) ^ (a >> 7)) & _MASK for x in sh) for a in _SEEDS)
@@ -58,3 +77,8 @@ def near_duplicates(docs: dict[str, str], threshold: float = 0.8) -> list[tuple[
                 if sim >= threshold:
                     out.append((pair[0], pair[1], sim))
     return out
+
+
+def record_digest(text: str) -> bytes:
+    """16-byte content digest for record-level exact dedup (whitespace/case normalised)."""
+    return hashlib.blake2b(" ".join(text.lower().split()).encode(), digest_size=16).digest()

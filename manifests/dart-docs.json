@@ -21,7 +21,7 @@
   "downloaded_file_count": 1500,
   "expected_bytes": null,
   "downloaded_bytes": 155144888,
-  "record_count": null,
+  "record_count": 1500,
   "sha256_manifest": "9e3d560f57af2e192b02c3bdae0d7f7baeeb1b536eaf67cb7b6277406478a450",
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/dart/dart-docs/raw",
   "repository_path": "datasets/01-programming/languages/dart",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 4df9c2e56ecbbf33be680f14b545966b67c76c61; 1500 tracked files; 1500 files on disk (155144888 bytes)",
     "2026-12-03T09:53:16+00:00 integrity: git HEAD=4df9c2e56ecbbf33be680f14b545966b67c76c61 expected=4df9c2e56ecbbf33be680f14b545966b67c76c61; working tree clean vs commit tree",
-    "2026-12-03T09:53:16+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:53:16+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:06:45+00:00 normalized file index: 1500 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='dart.dev', port=443): Max retries exceeded with url: /guides (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

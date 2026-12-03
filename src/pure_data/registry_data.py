@@ -146,8 +146,10 @@ SOURCES: list[Source] = [
     _web("powershell-docs", "PowerShell docs", "https://learn.microsoft.com/en-us/powershell/", C03, f"{LANG}/powershell", locator="MicrosoftDocs/PowerShell-Docs"),
     _gh("powershell", "PowerShell", "https://github.com/PowerShell/PowerShell", C03, f"{LANG}/powershell"),
     _web("bash-manual", "Bash manual", "https://www.gnu.org/software/bash/manual/", C03, f"{LANG}/bash"),
-    Source("bash-source", "Bash source (Savannah)", "https://git.savannah.gnu.org/cgit/bash.git", GIT, C03, f"{LANG}/bash", "training",
-           "https://git.savannah.gnu.org/git/bash.git", None, "human-authored", "source tree at pinned commit", []),
+    Source("bash-source", "Bash source (GNU release)", "https://www.gnu.org/software/bash/", ARCHIVE, C03, f"{LANG}/bash", "training",
+           "https://ftp.gnu.org/gnu/bash/", None, "human-authored", "latest official release tarball, GPG-verified",
+           ["Savannah git (git.savannah.gnu.org) refused by this environment's proxy; the GNU FTP release is the "
+            "official alternative channel."]),
     _web("wasm-spec-site", "WebAssembly spec (site)", "https://webassembly.github.io/spec/", C03, f"{LANG}/webassembly", locator="WebAssembly/spec"),
     _gh("wasm-spec", "WebAssembly spec", "https://github.com/WebAssembly/spec", C03, f"{LANG}/webassembly"),
 
@@ -155,7 +157,10 @@ SOURCES: list[Source] = [
     _gh("google-eng-practices", "Google Engineering Practices", "https://github.com/google/eng-practices", C04, "datasets/03-clean-code"),
     _gh("google-styleguide", "Google Style Guides", "https://github.com/google/styleguide", C04, "datasets/03-clean-code"),
     _gh("azure-architecture-center", "Microsoft Architecture Center", "https://github.com/MicrosoftDocs/architecture-center", C04, "datasets/04-clean-architecture",
-        notes=["Official source repo of learn.microsoft.com/azure/architecture."]),
+        notes=["Official source repo of learn.microsoft.com/azure/architecture.",
+               "Channels tried 2026-12-03: git clone (GitHub: repo outside this session's GitHub scope), "
+               "codeload.github.com tarball (HTTP 403 from proxy), learn.microsoft.com (egress proxy refused). "
+               "Crawling the rendered site is not done by policy; blocked until the repo is granted to the session."]),
     _web("aws-architecture-center", "AWS Architecture Center", "https://aws.amazon.com/architecture/", C04, "datasets/04-clean-architecture", notes=["AWS site terms: no bulk redistribution licence."]),
     _web("aws-builders-library", "AWS Builders' Library", "https://aws.amazon.com/builders-library/", C04, "datasets/05-complex-systems", notes=["AWS site terms: no bulk redistribution licence."]),
     _web("google-sre-books", "Google SRE Books", "https://sre.google/books/", C04, "datasets/05-complex-systems", notes=["Free to read online; publisher (O'Reilly) copyright, CC BY-NC-ND for some editions."]),
@@ -279,10 +284,14 @@ SOURCES: list[Source] = [
         ("sglang", "SGLang", "https://github.com/sgl-project/sglang"),
         ("triton", "Triton", "https://github.com/triton-lang/triton"),
         ("bitsandbytes", "bitsandbytes", "https://github.com/bitsandbytes-foundation/bitsandbytes"),
-        ("onnxruntime", "ONNX Runtime", "https://github.com/microsoft/onnxruntime"),
         ("cutlass", "NVIDIA CUTLASS", "https://github.com/NVIDIA/cutlass"),
         ("megatron-lm", "NVIDIA Megatron-LM", "https://github.com/NVIDIA/Megatron-LM"),
     ]],
+    Source("onnxruntime", "ONNX Runtime", "https://github.com/microsoft/onnxruntime", ARCHIVE, C11, "datasets/13-ai-engineering",
+           "training", "https://pypi.org/pypi/onnxruntime/json", None, "human-authored",
+           "official PyPI release (wheel; sha256 from PyPI)",
+           ["GitHub repo/releases/codeload refused for this session's GitHub scope; PyPI is the official alternative "
+            "distribution channel. A wheel holds the Python API sources plus compiled libraries, not the full C++ tree."]),
     _web("nvidia-cuda-docs", "NVIDIA CUDA docs", "https://docs.nvidia.com/cuda/", C11, "datasets/13-ai-engineering", notes=["NVIDIA copyright; not redistributable."]),
     _web("hf-learn", "Hugging Face Learn", "https://huggingface.co/learn", C11, "datasets/13-ai-engineering", locator="huggingface/course"),
     _gh("hf-course", "Hugging Face course (source of HF Learn)", "https://github.com/huggingface/course", C11, "datasets/13-ai-engineering"),

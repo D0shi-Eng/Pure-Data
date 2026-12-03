@@ -39,3 +39,9 @@ def test_decontamination_detects_leak():
     assert any(h["method"] == "exact" for h in idx.check(q))
     assert any("gram" in h["method"] for h in idx.check("prefix text " + q + " suffix"))
     assert idx.check("totally unrelated training sample about databases and indexes") == []
+
+
+def test_vectorised_minhash_equals_reference():
+    from pure_data.validation.dedup import minhash, minhash_reference, shingles
+    sh = shingles("the quick brown fox jumps over the lazy dog " * 30 + "unique tail words here")
+    assert minhash(sh) == minhash_reference(sh)

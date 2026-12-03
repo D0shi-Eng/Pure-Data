@@ -21,7 +21,7 @@
   "downloaded_file_count": 162,
   "expected_bytes": null,
   "downloaded_bytes": 111637748,
-  "record_count": null,
+  "record_count": 162,
   "sha256_manifest": "208241ea8e61a7871a64a532c47c2f277d292155f7ffd311df0481f769d2441a",
   "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/codesearchnet/raw",
   "repository_path": "datasets/02-software-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 106e827405c968597da938f6b373d30183918869; 162 tracked files; 162 files on disk (111637748 bytes)",
     "2026-12-03T09:24:43+00:00 integrity: git HEAD=106e827405c968597da938f6b373d30183918869 expected=106e827405c968597da938f6b373d30183918869; working tree clean vs commit tree",
-    "2026-12-03T09:24:43+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:24:43+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:05:24+00:00 normalized file index: 162 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "The GitHub repo holds tooling; the corpus zips were hosted on S3 (s3.amazonaws.com/code-search-net) which GitHub archived.",

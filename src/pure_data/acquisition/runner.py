@@ -58,7 +58,8 @@ class Acquirer:
                        API: self._api, WEB: self._web}[src.kind]
             handler(src, m)
         except (DownloadError, gitops.GitError, OSError, KeyError, ValueError) as e:
-            m.download_status = "FAILED"
+            # GitHub answers an out-of-scope repo with an auth prompt: an access restriction, not a fault.
+            m.download_status = "ACCESS_RESTRICTED" if "could not read Username" in str(e) else "FAILED"
             m.limit(f"{now()}: {type(e).__name__}: {str(e)[:400]}")
         m.save(manifest_path(src.source_id))
         self.log(f"[{m.download_status:>17}] {src.source_id}")

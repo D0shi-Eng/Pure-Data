@@ -25,7 +25,7 @@
   "sha256_manifest": null,
   "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/azure-architecture-center/raw",
   "repository_path": "datasets/04-clean-architecture",
-  "download_status": "FAILED",
+  "download_status": "ACCESS_RESTRICTED",
   "verification_status": "FAILED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
@@ -36,6 +36,8 @@
     "GitHub metadata unavailable: https://api.github.com/repos/MicrosoftDocs/architecture-center: HTTP 403",
     "2026-12-03T08:50:44+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
     "2026-12-03T08:55:15+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
-    "2026-12-03T09:49:35+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+    "2026-12-03T09:49:35+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+    "2026-12-03T10:02:53+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+    "2026-12-03T10:03:00+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
   ]
 }

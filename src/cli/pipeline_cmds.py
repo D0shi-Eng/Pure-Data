@@ -9,9 +9,8 @@ from pure_data.config import REPO_ROOT, Settings
 from pure_data.provenance.manifest import now
 from pure_data.provenance.registry import build_registry_file, load_manifest, manifest_path
 from pure_data.registry_data import all_sources
+from pure_data.validation.checksums import sha256_file
 
-TIER1_MAX_FILE = 90 * 1024 * 1024     # below GitHub's 100 MB hard limit
-TIER1_MAX_TOTAL = 900 * 1024 * 1024   # keep the repository comfortably clonable
 
 
 def exports_root(s: Settings) -> Path:
@@ -30,28 +29,58 @@ def cmd_verify(args, s):
 
 
 # ------------------------------------------------------------- normalize
-def cmd_normalize(args, s):
+def _normalize_one(job: tuple[str, str | None, str, str]) -> tuple[str, dict]:
     from pure_data.normalization.index import build_file_index
+    sid, rev, root, out = job
+    st = build_file_index(sid, rev, Path(root), Path(out))
+    st["revision"] = rev
+    Path(out).with_name("stats.json").write_text(json.dumps(st, indent=1))
+    return sid, st
+
+
+def cmd_normalize(args, s):
+    """Per-source file index, parallel across sources; a source is skipped when its index was built
+    for the same pinned revision (checkpoint)."""
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    jobs = []
     for src in args._select(args):
         m = load_manifest(src)
         root = Path(m.local_path or "/x") / "source"
         if m.download_status not in {"DOWNLOADED", "PARTIAL"} or not root.exists():
             continue
         out = Path(m.local_path).parent / "normalized" / "files.jsonl.gz"
-        st = build_file_index(src.source_id, m.revision, root, out)
-        (out.parent / "stats.json").write_text(json.dumps(st, indent=1))
-        m.add_evidence(f"{now()} normalized file index: {st['files']} files, {st['utf8_errors']} non-UTF-8 text files")
-        m.record_count = st["files"] if m.record_count is None else m.record_count
-        m.save(manifest_path(src.source_id))
-        top = sorted(st["languages"].items(), key=lambda kv: -kv[1])[:3]
-        print(f"indexed {src.source_id}: {st['files']} files, top languages {top}")
+        stats = out.with_name("stats.json")
+        if out.exists() and stats.exists() and json.loads(stats.read_text()).get("revision") == m.revision:
+            continue
+        jobs.append((src.source_id, m.revision, str(root), str(out)))
+    print(f"normalize: {len(jobs)} sources to index", flush=True)
+    with ProcessPoolExecutor(max_workers=3) as ex:
+        for fut in as_completed([ex.submit(_normalize_one, j) for j in jobs]):
+            sid, st = fut.result()
+            src = next(x for x in all_sources() if x.source_id == sid)
+            m = load_manifest(src)
+            m.add_evidence(f"{now()} normalized file index: {st['files']} files, {st['utf8_errors']} non-UTF-8 text files")
+            m.record_count = st["files"] if m.record_count is None else m.record_count
+            m.save(manifest_path(sid))
+            top = sorted(st["languages"].items(), key=lambda kv: -kv[1])[:3]
+            print(f"indexed {sid}: {st['files']} files, top languages {top}", flush=True)
     return 0
 
 
 # ----------------------------------------------------------- deduplicate
+def _training_exports(s) -> list[Path]:
+    return sorted(p for p in (exports_root(s) / "training").rglob("*.jsonl.gz") if ".parts" not in str(p))
+
+
 def cmd_deduplicate(args, s):
+    """(1) file-level exact dups across raw sources (normalized index), (2) record-level exact dups
+    within and across training exports (streamed, 16-byte digests, parallel), (3) MinHash-LSH
+    near-duplicates over pretraining documents (vectorised)."""
+    from concurrent.futures import ProcessPoolExecutor
+    from pure_data.normalization.export import iter_jsonl
     from pure_data.normalization.index import read_index
     from pure_data.validation.dedup import exact_duplicates, near_duplicates
+    from pure_data.validation.jobs import digest_file
     pairs = []
     for src in all_sources():
         m = load_manifest(src)
@@ -62,9 +91,24 @@ def cmd_deduplicate(args, s):
                     pairs.append((f"{src.source_id}:{r['path']}", r["sha256"]))
     groups = exact_duplicates(pairs)
     cross = {h: ks for h, ks in groups.items() if len({k.split(':', 1)[0] for k in ks}) > 1}
-    dup_files = sum(len(ks) - 1 for ks in groups.values())
-    # Near-duplicates among exported documents (pretraining set).
-    from pure_data.normalization.export import iter_jsonl
+    # record level
+    seen: dict[bytes, str] = {}
+    per_file = {}
+    files = [str(p) for p in _training_exports(s)]
+    with ProcessPoolExecutor(max_workers=3) as ex:
+        for path, n, digests in ex.map(digest_file, files):
+            rel = str(Path(path).relative_to(exports_root(s)))
+            within = across = 0
+            local = set()
+            for d in digests:
+                if d in local:
+                    within += 1
+                elif d in seen and seen[d] != rel:
+                    across += 1
+                local.add(d)
+                seen.setdefault(d, rel)
+            per_file[rel] = {"records": n, "exact_dup_within_file": within, "exact_dup_of_earlier_export": across}
+            print(f"dedup {rel}: {n} records, {within} within, {across} across", flush=True)
     docs = {}
     for f in sorted((exports_root(s) / "training" / "pretraining").glob("*.jsonl.gz")):
         for r in iter_jsonl(f):
@@ -75,9 +119,16 @@ def cmd_deduplicate(args, s):
     (out / "exact_cross_source_groups.json").write_text(json.dumps(
         dict(sorted(cross.items(), key=lambda kv: -len(kv[1]))[:2000]), indent=1))
     (out / "near_duplicate_documents.json").write_text(json.dumps(near, indent=1))
-    summary = {"generated_at": now(), "text_files_indexed": len(pairs), "exact_duplicate_groups": len(groups),
-               "redundant_file_copies": dup_files, "cross_source_groups": len(cross),
-               "documents_checked_near_dup": len(docs), "near_duplicate_pairs_jaccard_ge_0.85": len(near)}
+    (out / "record_level.json").write_text(json.dumps(per_file, indent=1))
+    summary = {"generated_at": now(), "raw_text_files_indexed": len(pairs), "raw_exact_duplicate_groups": len(groups),
+               "raw_redundant_file_copies": sum(len(k) - 1 for k in groups.values()),
+               "raw_cross_source_groups": len(cross),
+               "training_records": sum(v["records"] for v in per_file.values()),
+               "training_unique_records": len(seen),
+               "training_exact_dups_within": sum(v["exact_dup_within_file"] for v in per_file.values()),
+               "training_exact_dups_across": sum(v["exact_dup_of_earlier_export"] for v in per_file.values()),
+               "pretraining_documents_checked_near_dup": len(docs),
+               "near_duplicate_pairs_jaccard_ge_0.85": len(near)}
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
     return 0
@@ -85,31 +136,31 @@ def cmd_deduplicate(args, s):
 
 # --------------------------------------------------------- decontaminate
 def cmd_decontaminate(args, s):
+    """Every training export vs every evaluation item (exact, 13-gram, MinHash), parallel per file."""
+    from concurrent.futures import ProcessPoolExecutor
     from pure_data.normalization.export import iter_jsonl
-    from pure_data.validation.decontam import ContaminationIndex, EvalItem
+    from pure_data.validation.jobs import _init_index, decontam_file
     items = []
     for f in sorted((exports_root(s) / "evaluation").rglob("items.jsonl.gz")):
-        items += [EvalItem(r["eval_id"], r["text"]) for r in iter_jsonl(f) if r.get("text")]
+        items += [(r["eval_id"], r["text"]) for r in iter_jsonl(f) if r.get("text")]
     if not items:
         print("no evaluation items exported yet; run `pure-data export` first")
         return 1
-    idx = ContaminationIndex(items)
     report = REPO_ROOT / "reports" / "decontamination"
     report.mkdir(parents=True, exist_ok=True)
-    summary = {"generated_at": now(), "eval_items": len(items), "files": {}}
-    with (report / "suspected.jsonl").open("w") as sus:
-        for f in sorted((exports_root(s) / "training").rglob("*.jsonl.gz")):
-            n = flagged = 0
-            for r in iter_jsonl(f):
-                n += 1
-                text = r.get("text") or r.get("instruction") or json.dumps(r.get("messages") or r.get("issue") or "")[:50000]
-                hits = idx.check(text)
-                strong = [h for h in hits if h["method"] in ("exact", "minhash") or h["score"] >= 3]
-                if strong:
-                    flagged += 1
-                    sus.write(json.dumps({"file": f.name, "id": r.get("id"), "hits": strong[:10]}) + "\n")
-            summary["files"][str(f.relative_to(exports_root(s)))] = {"records": n, "flagged": flagged}
-            print(f"{f.name}: {flagged}/{n} flagged")
+    summary = {"generated_at": now(), "eval_items": len(items),
+               "methods": ["exact (normalised sha256)", "13-gram overlap >= 3", "MinHash jaccard >= 0.8"], "files": {}}
+    files = [str(p) for p in _training_exports(s)]
+    with (report / "suspected.jsonl").open("w") as sus, \
+            ProcessPoolExecutor(max_workers=3, initializer=_init_index, initargs=(items,)) as ex:
+        for path, n, flagged in ex.map(decontam_file, files):
+            rel = str(Path(path).relative_to(exports_root(s)))
+            for fl in flagged:
+                sus.write(json.dumps({"file": rel, **fl}) + "\n")
+            summary["files"][rel] = {"records": n, "flagged": len(flagged)}
+            print(f"decontam {rel}: {len(flagged)}/{n} flagged", flush=True)
+    summary["total_records"] = sum(v["records"] for v in summary["files"].values())
+    summary["total_flagged"] = sum(v["flagged"] for v in summary["files"].values())
     (report / "summary.json").write_text(json.dumps(summary, indent=2))
     return 0
 
@@ -133,7 +184,11 @@ def cmd_export(args, s):
         results.append(ex.export_mcp_tools(root / "training/tool-calling/mcp-registry.tools.jsonl.gz"))
     if fmt in ("all", "chat"):
         src = root / "training/sft/commitpackft.instruction.jsonl.gz"
-        if src.exists():
+        chat = root / "training/sft/commitpackft.chat.jsonl.gz"
+        if src.exists() and chat.exists() and chat.stat().st_mtime >= src.stat().st_mtime:
+            results.append(ex.ExportResult("commitpackft-chat", str(chat), sum(1 for _ in ex.iter_jsonl(chat)), 0,
+                                           "chat messages format (checkpoint: up to date)"))
+        elif src.exists():
             w = ex.Writer(root / "training/sft/commitpackft.chat.jsonl.gz")
             for r in ex.iter_jsonl(src):
                 c = ex.to_chat(r)
@@ -142,10 +197,11 @@ def cmd_export(args, s):
             w.close()
             results.append(ex.ExportResult("commitpackft-chat", str(w.path), w.n, w.excluded, "chat messages format"))
     if fmt in ("all", "parquet"):
-        for f in sorted(root.rglob("*.jsonl.gz")):
-            if f.stat().st_size < 200 * 1024 * 1024:
-                n = ex.to_parquet(f, f.with_name(f.name.replace(".jsonl.gz", ".parquet")))
-                results.append(ex.ExportResult(f"parquet:{f.name}", str(f.with_suffix("")), n))
+        for f in sorted(p for p in root.rglob("*.jsonl.gz") if ".parts" not in str(p)):
+            pq_out = f.with_name(f.name.replace(".jsonl.gz", ".parquet"))
+            n = ex.to_parquet(f, pq_out)
+            print(f"parquet {pq_out.name}: {n} rows", flush=True)
+            results.append(ex.ExportResult(f"parquet:{f.name}", str(pq_out), n))
     prev = {}
     summ = root / "export_summary.json"
     if summ.exists():
@@ -155,6 +211,86 @@ def cmd_export(args, s):
         print(f"{r.name:40} {r.records:>9} records  excluded={r.excluded}  {r.note[:80]}")
     summ.parent.mkdir(parents=True, exist_ok=True)
     summ.write_text(json.dumps(list(prev.values()), indent=1))
+    return 0
+
+
+# ----------------------------------------------------------------- audit
+def _audit_src(job):
+    from pure_data.validation.audit import audit_source_dir
+    sid, path = job
+    return sid, audit_source_dir(Path(path))
+
+
+def _audit_exp(job):
+    from pure_data.validation.audit import audit_export
+    path, known = job
+    return path, audit_export(Path(path), known)
+
+
+def cmd_audit(args, s):
+    """Data-reality audit of Tier 2 raw data and exports; writes reports/audit.json."""
+    from concurrent.futures import ProcessPoolExecutor
+    known = {x.source_id for x in all_sources()}
+    srcs = []
+    for src in all_sources():
+        m = load_manifest(src)
+        if m.download_status in {"DOWNLOADED", "PARTIAL", "VERIFIED"}:
+            srcs.append((src.source_id, str(Path(m.local_path or "/nonexistent").parent)))
+    exps = [(str(p), known) for p in exports_root(s).rglob("*.jsonl.gz") if ".parts" not in str(p)]
+    res = {"generated_at": now(), "sources": {}, "exports": {}}
+    with ProcessPoolExecutor(max_workers=3) as ex:
+        for sid, r in ex.map(_audit_src, srcs):
+            m = load_manifest(next(x for x in all_sources() if x.source_id == sid))
+            r["manifest_bytes"] = m.downloaded_bytes
+            r["present"] = r["files"] > 0 and r["bytes_on_disk"] > 0
+            res["sources"][sid] = r
+        for path, r in ex.map(_audit_exp, exps):
+            res["exports"][str(Path(path).relative_to(exports_root(s)))] = r
+            print(f"audit {Path(path).name}: {r['records']} records gzip_ok={r['gzip_ok']} "
+                  f"missing_prov={r['missing_provenance']} missing_rev={r['missing_revision']} "
+                  f"missing_lic={r['missing_license']}", flush=True)
+    S, E = res["sources"].values(), res["exports"].values()
+    res["summary"] = {
+        "sources_audited": len(res["sources"]), "sources_without_data": sum(not x["present"] for x in S),
+        "raw_bytes_on_disk": sum(x["bytes_on_disk"] for x in S),
+        "lfs_pointer_files_in_raw": sum(x["lfs_pointer_files"] for x in S),
+        "exports_audited": len(res["exports"]), "exports_corrupt": sum(not x["gzip_ok"] for x in E),
+        "export_records": sum(x["records"] for x in E),
+        "records_missing_provenance": sum(x["missing_provenance"] for x in E),
+        "records_missing_revision": sum(x["missing_revision"] for x in E),
+        "records_missing_license": sum(x["missing_license"] for x in E)}
+    (REPO_ROOT / "reports" / "audit.json").write_text(json.dumps(res, indent=1))
+    print(json.dumps(res["summary"], indent=1))
+    return 0
+
+
+# ------------------------------------------------------------- readiness
+def cmd_readiness(args, s):
+    """SFT / LoRA / QLoRA / knowledge-atom readiness of the exports. Does not train anything."""
+    from pure_data.validation import readiness as rd
+    root = exports_root(s)
+    res = {"generated_at": now(), "note": rd.__doc__.strip(), "sft": [], "atoms": []}
+    for f in sorted(root.rglob("*.jsonl.gz")):
+        if ".parts" in str(f) or "evaluation" in f.parts:
+            continue
+        if f.name.endswith(".chat.jsonl.gz") or "agent-trajectories" in f.parts:
+            res["sft"].append({"format": "chat", **rd.check_chat_file(f)})
+        elif f.name.endswith(".instruction.jsonl.gz"):
+            res["sft"].append({"format": "instruction", **rd.check_instruction_file(f)})
+        elif "knowledge-atoms" in f.parts:
+            res["atoms"].append(rd.check_atoms_file(f))
+    sft_ok = bool(res["sft"]) and all(x["ready"] for x in res["sft"])
+    res["gates"] = {
+        "SFT": "PASS" if sft_ok else "FAIL",
+        "LoRA": "PASS" if sft_ok else "FAIL",
+        "QLoRA": "PASS" if sft_ok else "FAIL",
+        "knowledge_atoms_schema": "PASS" if res["atoms"] and all(x["ready"] for x in res["atoms"]) else "FAIL",
+        "ANA-ECC_v0.3": "BLOCKED: no v0.3 specification available to validate against",
+        "ANA-ECC_v0.4": "BLOCKED: no v0.4 specification available to validate against",
+    }
+    out = REPO_ROOT / "reports" / "readiness.json"
+    out.write_text(json.dumps(res, indent=1))
+    print(json.dumps(res["gates"], indent=1))
     return 0
 
 
@@ -183,8 +319,8 @@ def _export_source_licence(path: Path) -> tuple[str | None, str | None]:
     try:
         if path.suffix == ".parquet":
             import pyarrow.parquet as pq
-            t = pq.read_table(path).slice(0, 1).to_pylist()
-            rec = t[0] if t else {}
+            pf = pq.ParquetFile(path)  # read one row only: no full-table load
+            rec = next(pf.iter_batches(batch_size=1)).to_pylist()[0] if pf.metadata.num_rows else {}
             prov = rec.get("provenance")
             prov = json.loads(prov) if isinstance(prov, str) else prov
             if prov is None and rec.get("source_id"):
@@ -203,37 +339,59 @@ def _export_source_licence(path: Path) -> tuple[str | None, str | None]:
 
 
 def cmd_publish(args, s):
-    """Tier-1: copy exports that fit GitHub limits into the repo and write per-source cards."""
+    """Tier 1: route licence-cleared exports to git or Git LFS by GitHub's documented limits
+    (see pure_data.publishing.policy); everything else stays in Tier 2 with the reason recorded."""
+    import subprocess
+    from pure_data.publishing.policy import Candidate, plan
     root = exports_root(s)
-    placed, skipped, total = [], [], 0
-    for f in sorted(root.rglob("*"), key=lambda p: p.stat().st_size if p.is_file() else 0):
-        if not f.is_file() or f.suffix not in {".gz", ".parquet"} or f.name.endswith(".jsonl.gz") and \
-                f.with_name(f.name.replace(".jsonl.gz", ".parquet")).exists() and not args.include_jsonl:
-            continue
-        rel = f.relative_to(root)
-        size = f.stat().st_size
+    files = [f for f in root.rglob("*") if f.is_file() and ".parts" not in str(f)
+             and (f.name.endswith(".jsonl.gz") or f.suffix == ".parquet")]
+    cands, meta = [], {}
+    for f in files:
         sid, lic = _export_source_licence(f)
-        if (lic or "").lower() not in PUBLISHABLE_LICENSES:
-            skipped.append({"file": str(rel), "bytes": size, "source_id": sid,
-                            "reason": f"licence '{lic}' not cleared for redistribution in Tier 1"})
+        rel = str(f.relative_to(root))
+        meta[rel] = (f, sid, lic)
+        cands.append(Candidate(rel, f.stat().st_size, (lic or "").lower() in PUBLISHABLE_LICENSES,
+                               f.name.endswith(".jsonl.gz")))
+    decisions = plan(cands, args.lfs_budget_mb * 1024 * 1024)
+    lfs_paths = []
+    for d in decisions:
+        f, sid, lic = meta[d.rel]
+        dest = REPO_ROOT / d.rel
+        if d.route == "tier2":
+            if dest.exists():
+                dest.unlink()
             continue
-        if size > TIER1_MAX_FILE or total + size > TIER1_MAX_TOTAL:
-            skipped.append({"file": str(rel), "bytes": size, "reason": "exceeds Tier-1 size policy"})
-            continue
-        dest = REPO_ROOT / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(f, dest)
-        placed.append({"file": str(rel), "bytes": size})
-        total += size
-    pub = {"generated_at": now(), "tier1_bytes": total, "published": placed, "kept_in_tier2": skipped}
+        if not dest.exists() or dest.stat().st_size != d.size or dest.stat().st_mtime < f.stat().st_mtime:
+            shutil.copy2(f, dest)
+        if d.route == "lfs":
+            lfs_paths.append(d.rel)
+    if lfs_paths:  # exact paths, not globs: nothing else is silently routed to LFS
+        subprocess.run(["git", "lfs", "track", "--filename", *lfs_paths], cwd=REPO_ROOT, check=True,
+                       capture_output=True)
+    by_source: dict[str, set] = {}
+    rows = []
+    for d in decisions:
+        f, sid, lic = meta[d.rel]
+        rows.append({"file": d.rel, "bytes": d.size, "route": d.route, "reason": d.reason,
+                     "source_id": sid, "license": lic,
+                     "sha256": sha256_file(f) if d.route != "tier2" else None})
+        if d.route != "tier2" and sid:
+            by_source.setdefault(sid, set()).add(d.route)
+    totals = {r: sum(x["bytes"] for x in rows if x["route"] == r) for r in ("git", "lfs", "tier2")}
+    pub = {"generated_at": now(), "policy": "pure_data.publishing.policy", "lfs_budget_mb": args.lfs_budget_mb,
+           "totals_bytes": totals, "files": rows}
     (REPO_ROOT / "manifests" / "_publication.json").write_text(json.dumps(pub, indent=1) + "\n")
-    _write_source_cards()
     for src in all_sources():
         m = load_manifest(src)
-        m.publication_status = ("METADATA_ONLY" if m.download_status not in {"DOWNLOADED", "PARTIAL"}
+        routes = by_source.get(src.source_id)
+        m.publication_status = ("TIER1_LFS" if routes and "lfs" in routes else "TIER1_GIT" if routes else
+                                "METADATA_ONLY" if m.download_status not in {"DOWNLOADED", "PARTIAL"}
                                 else "TIER2_LOCAL_ONLY")
         m.save(manifest_path(src.source_id))
-    print(f"published {len(placed)} files ({total} bytes); {len(skipped)} kept in Tier 2")
+    _write_source_cards()
+    print(json.dumps({k: sum(1 for x in rows if x["route"] == k) for k in totals} | {"bytes": totals}))
     return 0
 
 
@@ -304,4 +462,8 @@ def register(sub, sel, selector):
     add("export", cmd_export, lambda sp: sp.add_argument(
         "--format", default="all", choices=["all", "jsonl", "parquet", "knowledge-atoms", "chat"]))
     add("report", cmd_report)
-    add("publish", cmd_publish, lambda sp: sp.add_argument("--include-jsonl", action="store_true"))
+    add("readiness", cmd_readiness)
+    add("audit", cmd_audit)
+    add("publish", cmd_publish, lambda sp: sp.add_argument(
+        "--lfs-budget-mb", type=int, default=6144,
+        help="hard cap for Git LFS bytes (GitHub Free includes 10 GiB storage/bandwidth)"))

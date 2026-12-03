@@ -251,6 +251,66 @@ def rfc(acq, src, m):
             f"Scope: all {len(nums)} RFCs listed with a TEXT format in rfc-index.xml.")
 
 
+def gnu_bash(acq, src, m):
+    """Latest official GNU Bash release from ftp.gnu.org, verified with its detached GPG signature
+    against the GNU keyring published on the same server; safely extracted for indexing."""
+    import subprocess
+    import tempfile
+    from pure_data.security.archives import extract
+    base = "https://ftp.gnu.org/gnu/bash/"
+    html = acq.http.session.get(base, timeout=acq.s.timeout_sec).text
+    versions = sorted(set(re.findall(r'href="(bash-(\d+)\.(\d+)\.tar\.gz)"', html)), key=lambda t: (int(t[1]), int(t[2])))
+    name = versions[-1][0]
+    dest = acq.raw_dir(src); dest.mkdir(parents=True, exist_ok=True)
+    tgz = acq.http.download(base + name, dest / name)
+    sig = acq.http.download(base + name + ".sig", dest / (name + ".sig"))
+    ring = acq.http.download("https://ftp.gnu.org/gnu/gnu-keyring.gpg", dest / "gnu-keyring.gpg")
+    with tempfile.TemporaryDirectory() as home:
+        r = subprocess.run(["gpg", "--homedir", home, "--no-default-keyring", "--keyring", str(ring),
+                            "--verify", str(sig), str(tgz)], capture_output=True, text=True)
+    good = r.returncode == 0 and "Good signature" in r.stderr
+    m.add_evidence(f"gpg --verify {sig.name}: {'Good signature' if good else 'FAILED'}; "
+                   + " ".join(l.strip() for l in r.stderr.splitlines() if "signature" in l or "using" in l)[:300])
+    m.revision = f"{name[:-7]} sha256={_sha_file(tgz)}"
+    m.license, m.license_url = "GPL-3.0-or-later", "https://www.gnu.org/licenses/gpl-3.0.html"
+    m.redistribution_allowed = m.training_use_allowed = True
+    if not good:
+        _finish(m, 0, 0, 1, None, ["GPG signature verification failed"], "Release not trusted; not extracted.")
+        return
+    n = extract(tgz, dest / "src")
+    b = tgz.stat().st_size + sig.stat().st_size
+    _finish(m, 3, b, 3, None, [], f"Scope: latest release {name} (+ .sig, GNU keyring); {n} archive members "
+            "safely extracted to raw/src for indexing.")
+
+
+def pypi_release(acq, src, m):
+    """Latest official release from PyPI JSON API; file sha256 checked against PyPI's published digest."""
+    import zipfile
+    meta = acq.http.get_json(src.locator)
+    info = meta["info"]
+    files = [u for u in meta["urls"] if u["packagetype"] == "sdist"] or \
+            [u for u in meta["urls"] if "manylinux" in u["filename"] and "x86_64" in u["filename"]
+             and "-cp312-" in u["filename"]]
+    f = files[0]
+    dest = acq.raw_dir(src); dest.mkdir(parents=True, exist_ok=True)
+    (dest / "pypi_release.json").write_text(json.dumps(meta, indent=1))
+    p = acq.http.download(f["url"], dest / f["filename"], f["size"], f["digests"]["sha256"])
+    m.add_evidence(f"{f['filename']} sha256 {f['digests']['sha256']} matches PyPI digest ({f['size']} bytes)")
+    m.revision = f"{info['name']}=={info['version']} ({f['filename']})"
+    m.license = info.get("license_expression") or info.get("license") or "NOASSERTION"
+    m.redistribution_allowed = m.training_use_allowed = "MIT" in m.license
+    py = 0
+    if f["filename"].endswith(".whl"):
+        with zipfile.ZipFile(p) as z:
+            for name in z.namelist():
+                if name.endswith(".py") and ".." not in name:
+                    (dest / "py" / name).parent.mkdir(parents=True, exist_ok=True)
+                    (dest / "py" / name).write_bytes(z.read(name)); py += 1
+    _finish(m, 2, p.stat().st_size, 2, f["size"], [], f"Scope: {f['filename']} from PyPI; {py} Python source files "
+            "extracted to raw/py. Full C++ source not obtainable through permitted channels in this session.")
+    m.download_status = "PARTIAL"  # binary distribution + Python sources, not the full repository
+
+
 def _sha_file(p):
     import hashlib
     h = hashlib.sha256(p.read_bytes()); return h.hexdigest()
@@ -324,5 +384,5 @@ STRATEGIES = {
     "gh-archive": gh_archive, "software-heritage": software_heritage, "github-rest-api": github_rest_api,
     "stackexchange-dumps": stackexchange, "wikidata-dumps": wikidata, "wikipedia-dumps": wikipedia,
     "arxiv-bulk": arxiv, "pubmed": pubmed, "europe-pmc": europe_pmc, "openalex": openalex,
-    "project-gutenberg": gutenberg, "rfc-editor": rfc, "nasa-ntrs": nasa_ntrs, "mcp-registry": mcp_registry,
+    "project-gutenberg": gutenberg, "rfc-editor": rfc, "bash-source": gnu_bash, "onnxruntime": pypi_release, "nasa-ntrs": nasa_ntrs, "mcp-registry": mcp_registry,
 }
