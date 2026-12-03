@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-03T14:48:20+00:00",
+  "eval_items": 20108,
+  "methods": [
+    "exact (normalised sha256)",
+    "13-gram overlap >= 3",
+    "MinHash jaccard >= 0.8"
+  ],
+  "files": {
+    "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz": {
+      "records": 67003,
+      "flagged": 460
+    },
+    "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz": {
+      "records": 28831,
+      "flagged": 121
+    },
+    "training/agent-trajectories/nvidia-swe-hero.jsonl.gz": {
+      "records": 34147,
+      "flagged": 287
+    },
+    "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz": {
+      "records": 490,
+      "flagged": 7
+    },
+    "training/agent-trajectories/swe-gym-sampled.jsonl.gz": {
+      "records": 6050,
+      "flagged": 45
+    },
+    "training/agent-trajectories/swe-gym-verifier.jsonl.gz": {
+      "records": 5268,
+      "flagged": 89
+    },
+    "training/counterfactual/codata.counterfactual.jsonl.gz": {
+      "records": 320,
+      "flagged": 0
+    },
+    "training/pretraining/cpython.jsonl.gz": {
+      "records": 557,
+      "flagged": 9
+    },
+    "training/pretraining/google-eng-practices.jsonl.gz": {
+      "records": 14,
+      "flagged": 0
+    },
+    "training/pretraining/google-styleguide.jsonl.gz": {
+      "records": 22,
+      "flagged": 0
+    },
+    "training/pretraining/mcp-spec.jsonl.gz": {
+      "records": 367,
+      "flagged": 0
+    },
+    "training/pretraining/opentelemetry-docs.jsonl.gz": {
+      "records": 20,
+      "flagged": 0
+    },
+    "training/pretraining/owasp-asvs.jsonl.gz": {
+      "records": 27,
+      "flagged": 0
+    },
+    "training/pretraining/owasp-cheatsheets.jsonl.gz": {
+      "records": 141,
+      "flagged": 0
+    },
+    "training/pretraining/rust-book.jsonl.gz": {
+      "records": 111,
+      "flagged": 0
+    },
+    "training/pretraining/rust-reference.jsonl.gz": {
+      "records": 116,
+      "flagged": 0
+    },
+    "training/pretraining/twelve-factor.jsonl.gz": {
+      "records": 15,
+      "flagged": 0
+    },
+    "training/sft/commitpackft.chat.jsonl.gz": {
+      "records": 701788,
+      "flagged": 29
+    },
+    "training/sft/commitpackft.instruction.jsonl.gz": {
+      "records": 701788,
+      "flagged": 2
+    },
+    "training/tool-calling/mcp-registry.tools.jsonl.gz": {
+      "records": 5000,
+      "flagged": 0
+    }
+  },
+  "total_records": 1552075,
+  "total_flagged": 1049
+}
