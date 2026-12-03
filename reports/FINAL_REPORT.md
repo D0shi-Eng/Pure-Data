@@ -1,6 +1,6 @@
 # Pure-Data — Final Report
 
-Generated: 2026-12-03T21:42:20+00:00 · Project status: **INCOMPLETE**
+Generated: 2026-12-03T21:50:22+00:00 · Project status: **INCOMPLETE**
 
 All figures are read from `manifests/*.json` and `reports/*.json` by `pure_data.reporting.final`.
 
@@ -222,8 +222,8 @@ Gate tally (computed from the table below): PASS 7, PARTIAL 4, BLOCKED 1 (of 12)
 | GATE 07 | ANA-ECC Compatibility | **BLOCKED** | 21/21 required components BLOCKED_NO_SPEC: the v0.3/v0.4 papers were not available (not attached, Drive connector failed, not in git, not public). No conformance is claimed (tests/data_integrity/test_ana_ecc_claims.py). Atom schema/approved atoms: PASS. |
 | GATE 08 | Visual Identity | **PARTIAL** | asset files present: {'banner.png': True, 'social-preview.png': True, 'logo.png': True, 'logo.svg': True, 'architecture.svg': True}; README images/links checked by tests/unit/test_readme.py. Live repo (reports/repo_settings.json): description set=True, 15 topics. Social preview: NOT VERIFIABLE/SETTABLE via REST API (GitHub exposes no endpoint); owner step: Settings -> General -> Social preview -> Edit -> Upload assets/social-preview.png (1280x640). |
 | GATE 09 | Bilingual Documentation | **PASS** | README.md and README_AR.md generated from evidence, 26 sections each, EN/AR badges link to each other (tests/unit/test_readme.py). |
-| GATE 10 | Actual Upload | **PASS** | remote check on branch claude/beautiful-mendel-wadiqf: 36 of 36 published files verified on GitHub (git blob sha / LFS oid on the LFS server); local HEAD == remote HEAD: True. |
-| GATE 11 | Testing and CI | **PASS** | local: 58 passed in 149.64s (0:02:29); GitHub Actions on pushed HEAD: success. |
+| GATE 10 | Actual Upload | **PASS** | remote check on branch claude/beautiful-ritchie-43w90p: 81 of 81 published files verified on GitHub (git blob sha / LFS oid on the LFS server); local HEAD == remote HEAD: True. |
+| GATE 11 | Testing and CI | **PASS** | local: 81 passed, 3 warnings in 405.23s (0:06:45); GitHub Actions on pushed HEAD: success. |
 | GATE 12 | Final Audit | **PARTIAL** | every figure in this report is generated from manifests/, config/ and reports/*.json; the gate tally is computed from this table; gates not PASS are listed with their blocking cause. |
 
 ## Exports

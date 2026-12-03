@@ -1,31 +1,319 @@
 {
- "branch": "claude/beautiful-mendel-wadiqf",
- "local_head": "f1a934ff64a6eea0098c39e74c298a2840357438",
- "remote_head": "f1a934ff64a6eea0098c39e74c298a2840357438",
+ "branch": "claude/beautiful-ritchie-43w90p",
+ "local_head": "c40d4fcb44d2dc02a404a0adfe0680bdb06d8a5b",
+ "remote_head": "c40d4fcb44d2dc02a404a0adfe0680bdb06d8a5b",
  "head_match": true,
- "published_files": 36,
- "published_files_verified_remote": 36,
+ "published_files": 81,
+ "published_files_verified_remote": 81,
  "files": [
   {
-   "file": "training/pretraining/twelve-factor.jsonl.gz",
+   "file": "training/approved/sft/commitpackft.chat.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e",
+   "size": 238285266,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/sft/commitpackft.instruction.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a",
+   "size": 322983149,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6",
+   "size": 1814175179,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/agent/swe-gym-openhands-sft.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/google-eng-practices.jsonl.gz",
+   "file": "training/approved/agent/swe-gym-openhands-sft.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz",
+   "file": "training/approved/pretraining/twelve-factor.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/opentelemetry-docs.jsonl.gz",
+   "file": "training/approved/pretraining/twelve-factor.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/google-eng-practices.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/google-eng-practices.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/opentelemetry-docs.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/opentelemetry-docs.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-asvs.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-asvs.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-reference.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-reference.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-book.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-book.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/google-styleguide.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/google-styleguide.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-cheatsheets.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-cheatsheets.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/mcp-spec.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/mcp-spec.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/cpython.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/pretraining/cpython.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/counterfactual/cwe.counterfactual.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/knowledge-atoms/cwe.atoms.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/approved/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/mcp-spec.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/rust-book.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/owasp-asvs.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/twelve-factor.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/rust-reference.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/google-styleguide.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/owasp-cheatsheets.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/cwe-counterfactual.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/opentelemetry-docs.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/google-eng-practices.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/cwe-atoms.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/swe-gym-openhands-sft.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/cpython.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/codata-atoms.licence.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/nvidia-open-swe-traces.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/quarantine/nvidia-swe-hero.ids.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/twelve-factor.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/twelve-factor.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-eng-practices.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-eng-practices.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/opentelemetry-docs.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
@@ -37,131 +325,13 @@
    "ok": true
   },
   {
-   "file": "training/pretraining/owasp-asvs.jsonl.gz",
+   "file": "staging/normalized/training/pretraining/opentelemetry-docs.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/rust-reference.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/rust-book.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/google-styleguide.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/owasp-cheatsheets.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/mcp-spec.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/cpython.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/sft/commitpackft.chat.jsonl.gz",
-   "route": "lfs",
-   "present_in_remote_tree": true,
-   "oid": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
-   "size": 242848914,
-   "oid_matches_local": true,
-   "on_lfs_server": true,
-   "ok": true
-  },
-  {
-   "file": "training/sft/commitpackft.instruction.jsonl.gz",
-   "route": "lfs",
-   "present_in_remote_tree": true,
-   "oid": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
-   "size": 331492724,
-   "oid_matches_local": true,
-   "on_lfs_server": true,
-   "ok": true
-  },
-  {
-   "file": "training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
-   "route": "lfs",
-   "present_in_remote_tree": true,
-   "oid": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
-   "size": 1219146979,
-   "oid_matches_local": true,
-   "on_lfs_server": true,
-   "ok": true
-  },
-  {
-   "file": "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
-   "route": "lfs",
-   "present_in_remote_tree": true,
-   "oid": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
-   "size": 1822442350,
-   "oid_matches_local": true,
-   "on_lfs_server": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/twelve-factor.parquet",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "ana-ecc/knowledge-atoms/codata.atoms.parquet",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/google-eng-practices.parquet",
-   "route": "git",
-   "present_in_remote_tree": true,
-   "ok": true
-  },
-  {
-   "file": "training/pretraining/opentelemetry-docs.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-asvs.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
@@ -173,25 +343,55 @@
    "ok": true
   },
   {
-   "file": "training/pretraining/owasp-asvs.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-asvs.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/rust-reference.parquet",
+   "file": "training/quarantine/commitpackft-chat.ids.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/rust-book.parquet",
+   "file": "training/quarantine/commitpackft-instruction.ids.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/google-styleguide.parquet",
+   "file": "staging/normalized/training/pretraining/rust-reference.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/rust-reference.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/rust-book.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/rust-book.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-styleguide.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-styleguide.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
@@ -203,25 +403,55 @@
    "ok": true
   },
   {
-   "file": "training/pretraining/owasp-cheatsheets.parquet",
+   "file": "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/mcp-spec.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-cheatsheets.jsonl.gz",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/pretraining/cpython.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-cheatsheets.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
   },
   {
-   "file": "training/agent-trajectories/swe-gym-openhands-sft.parquet",
+   "file": "staging/normalized/training/pretraining/mcp-spec.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/mcp-spec.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/cpython.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/pretraining/cpython.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
@@ -233,13 +463,65 @@
    "ok": true
   },
   {
+   "file": "staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
    "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.parquet",
    "route": "git",
    "present_in_remote_tree": true,
    "ok": true
+  },
+  {
+   "file": "staging/normalized/training/sft/commitpackft.chat.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
+   "size": 242848914,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/sft/commitpackft.instruction.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
+   "size": 331492724,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
+   "size": 1219146979,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "staging/normalized/training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
+   "size": 1822442350,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
   }
  ],
- "tests_local": "58 passed in 149.64s (0:02:29)",
+ "tests_local": "81 passed, 3 warnings in 405.23s (0:06:45)",
  "ci": "success",
  "all_ok": true
 }
