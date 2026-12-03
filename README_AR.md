@@ -1,58 +1,139 @@
-<p align="center"><img src="assets/banner.png" alt="Pure-Data" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Pure-Data" width="100%" /></p>
 
-<p align="center"><a href="README.md"><img src="https://img.shields.io/badge/lang-English-2563eb"></a> <a href="README_AR.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-16a34a"></a></p>
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/Language-English-0891b2?style=for-the-badge" alt="English" />
+  </a>
+  <a href="README_AR.md">
+    <img src="https://img.shields.io/badge/اللغة-العربية-059669?style=for-the-badge" alt="العربية" />
+  </a>
+</p>
 
 <div dir="rtl">
 
 # Pure-Data
 
-Pure-Data منصة بيانات واعية بالمصدر تنزّل وتتحقق وتزيل التكرار وتعزل بيانات التقييم وتصدّر بيانات حقيقية من 189 مصدرًا رسميًا في 13 فئة: الشيفرة، هندسة البرمجيات، الوكلاء الذكيين، MCP، الأمن السيبراني، الرياضيات والعلوم.
+## 1. نظرة عامة على المشروع
+Pure-Data هو مستودع ومنظومة هندسية لجمع وتنظيم والتحقق من البيانات الأصلية في البرمجة وهندسة البرمجيات والذكاء الاصطناعي والوكلاء والرياضيات والعلوم والمعرفة العامة، بهدف تجهيز بيانات موثقة لتدريب النماذج اللغوية ودعم معمارية ANA-ECC والذرات المعرفية المعنونة.
 
-> الحالة (من ملفات manifest بتاريخ 2026-12-03 — العمل جارٍ): تم تنزيل **36.4 GB** محليًا. التحقق ما زال قيد التشغيل.
+## 2. رؤية المشروع
+بيانات أصلية قابلة للتحقق، كل بايت فيها يعود إلى ناشره وإصداره وترخيصه، أساسًا لتدريب النماذج اللغوية وتقييمها ولبناء الذرات المعرفية المعنونة في ANA-ECC.
 
-## حالة التنزيل
-| الحالة | عدد المصادر |
+## 3. لماذا Pure-Data؟
+- ليست فهرس روابط: المصادر تُنزَّل فعليًا وتُثبَّت إصداراتها وتُحسب بصماتها.
+- حالة صادقة لكل مصدر مع السبب الحقيقي لأي تعثر.
+- فصل فعلي بين بيانات التدريب والتقييم، وعزل البيانات الاصطناعية مع وسمها.
+
+## 4. مصادر البيانات الأصلية
+189 مصدرًا رسميًا؛ القائمة الكاملة بالروابط والإصدارات والتراخيص في `DATA_SOURCES.json` و`manifests/` و`reports/FINAL_REPORT.md`.
+
+## 5. فئات البيانات
+| الفئة | عدد المصادر |
 |---|---|
-| DOWNLOADED | 139 |
-| FAILED | 27 |
-| PARTIAL | 13 |
-| ACCESS_RESTRICTED | 6 |
-| LICENSE_RESTRICTED | 2 |
-| STORAGE_BLOCKED | 2 |
+| `01-real-source-code` | 5 |
+| `02-software-engineering` | 8 |
+| `03-language-documentation` | 40 |
+| `04-clean-code-architecture` | 13 |
+| `05-agent-training-datasets` | 8 |
+| `06-agent-frameworks` | 10 |
+| `07-mcp-tool-calling` | 15 |
+| `08-complex-systems` | 18 |
+| `09-cybersecurity` | 12 |
+| `10-mathematics-logic` | 12 |
+| `11-ai-ml-engineering` | 19 |
+| `12-scientific-general-knowledge` | 14 |
+| `13-evaluation-benchmarks` | 15 |
 
-## المصادر حسب الفئة
-| الفئة | المصادر | المنزّلة |
-|---|---|---|
-| 01-real-source-code | 5 | 0 |
-| 02-software-engineering | 8 | 4 |
-| 03-language-documentation | 40 | 32 |
-| 04-clean-code-architecture | 13 | 6 |
-| 05-agent-training-datasets | 8 | 6 |
-| 06-agent-frameworks | 10 | 9 |
-| 07-mcp-tool-calling | 15 | 14 |
-| 08-complex-systems | 18 | 18 |
-| 09-cybersecurity | 12 | 9 |
-| 10-mathematics-logic | 12 | 8 |
-| 11-ai-ml-engineering | 19 | 16 |
-| 12-scientific-general-knowledge | 14 | 2 |
-| 13-evaluation-benchmarks | 15 | 15 |
+## 6. معمارية المستودع
+`src/pure_data/` (التنزيل، التحقق، الأمان، التطبيع، الأصل، النشر، التقارير) · `src/cli/` · `manifests/` · `datasets/` و`evaluation/` و`training/` و`ana-ecc/` · `schemas/` · `reports/` · `tests/`.
 
-## البدء السريع
+## 7. خط تنزيل البيانات
+git بإصدار مثبّت، Hugging Face بمراجعة مثبّتة وبصمة لكل ملف، HTTP مع الاستئناف، وواجهات ومستودعات رسمية؛ قابل للاستئناف عبر `pure-data resume`.
+
+## 8. أصل البيانات
+كل manifest يسجل الرابط والناشر والإصدار والترخيص والأحجام والأدلة والقيود، وكل سجل مُصدَّر يحمل حقل `provenance`.
+
+## 9. التحقق من البيانات
+التحقق من المخططات، كشف اللغة، إزالة التكرار التام والتقريبي، عزل بيانات التقييم، فحص الأسرار.
+
+## 10. سلامة البيانات
+SHA-256 لكل ملف، مطابقة إصدار git، أحجام وبصمات Hugging Face، فحص فك ضغط كامل، وكشف مؤشرات LFS الفارغة.
+
+## 11. تراخيص البيانات
+الأدوات بترخيص Apache-2.0، والبيانات تحتفظ بتراخيصها الأصلية (`reports/LICENSE_REPORT.md`)، ولا يُنشر إلا ما يسمح ترخيصه بذلك.
+
+## 12. صيغ جاهزة للتدريب
+JSONL وParquet ومحادثات وتعليمات/استجابات ومسارات وكلاء واستدعاء أدوات وذرات معرفية وبيانات افتراضية معزولة. الجاهزية لـ SFT وLoRA وQLoRA في `reports/readiness.json`.
+
+## 13. التوافق مع ANA-ECC
+الذرات متوافقة مع مفاهيم ANA-ECC، ولا نعلن توافقًا مع الإصدارين v0.3 وv0.4 لعدم توفر مواصفاتهما.
+
+## 14. بنية الذرة المعرفية
+عنوان بصيغة `B<block>.C<cell>.S<stem>.A<nnnnnn>` وحقول وفق `schemas/knowledge-atom.schema.json`.
+
+## 15. تعليمات التنزيل
 </div>
 
 ```bash
 pip install -e .
 pure-data doctor
 pure-data download --source mitre-cwe
-pure-data verify --source mitre-cwe
+pure-data verify --all
+pure-data export --format all
 pure-data status
 ```
 
 <div dir="rtl">
 
-## قواعد الأمانة
-- لا يُعلَّم أي مصدر بأنه `DOWNLOADED` دون مراجعة (revision) ودليل.
-- المصادر المقيّدة أو المحجوبة أو الضخمة تبقى بحالتها الصريحة مع السبب.
-- بيانات التقييم معزولة في `evaluation/` والبيانات المولّدة في `counterfactual/` فقط.
+## 16. التخزين المحلي
+الطبقة 1: هذا المستودع (≤50MB في git، و50MB–2GB في Git LFS ضمن الحصة المجانية). الطبقة 2: المخزن المحلي للبيانات الخام. الطبقة 3: استضافة خارجية غير مستخدمة دون تفويض.
+
+## 17. بيانات التقييم
+معايير التقييم تُصدَّر في `evaluation/` فقط ولا تختلط بـ `training/`.
+
+## 18. منع التلوث
+فُحصت كل سجلات التدريب مقابل كل عناصر التقييم: 1049 سجلًا مشتبهًا من 1552075.
+
+## 19. الأمان والخصوصية
+فحص الأسرار، استخراج آمن للأرشيفات، وعدم تشغيل أي شيفرة خارجية. انظر `SECURITY.md`.
+
+## 20. الإحصائيات الحالية
+- المصادر: **189** · المكتملة: **140** · المتحقق منها: **139**
+- حجم المنزّل: **34.0 GiB**
+- سجلات التدريب: **1552075** · الفريدة: **1517232**
+
+## 21. حالة التنزيل والتحقق
+| حالة التنزيل | المصادر |
+|---|---|
+| DOWNLOADED | 140 |
+| FAILED | 24 |
+| PARTIAL | 14 |
+| ACCESS_RESTRICTED | 7 |
+| LICENSE_RESTRICTED | 2 |
+| STORAGE_BLOCKED | 2 |
+
+| حالة التحقق | المصادر |
+|---|---|
+| VERIFIED | 139 |
+| FAILED | 27 |
+| PARTIAL | 13 |
+| ACCESS_RESTRICTED | 6 |
+| LICENSE_RESTRICTED | 2 |
+| STORAGE_BLOCKED | 2 |
+
+## 22. القيود
+المصادر المقيدة بالرموز أو المحجوبة شبكيًا أو الأكبر من المساحة المتاحة أو غير المرخصة لإعادة التوزيع غير مكتملة، وكل حالة موثقة بسببها في `reports/FINAL_REPORT.md`.
+
+## 23. المساهمة
+انظر `CONTRIBUTING.md`.
+
+## 24. الاستشهاد
+استخدم مدخل BibTeX في `README.md`، واستشهد بالناشرين الأصليين لكل مجموعة بيانات.
+
+## 25. ملكية المشروع
+يديره [D0shi-Eng](https://github.com/D0shi-Eng)، وترخيص الأدوات Apache-2.0.
+
+## 26. شكر للناشرين الأصليين
+جميع البيانات ملك لناشريها الأصليين المذكورين في `DATA_SOURCES.json`، وPure-Data يعكسها ويتحقق منها ويعيد هيكلتها وفق تراخيصهم.
 
 </div>

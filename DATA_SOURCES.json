@@ -195,7 +195,7 @@
       "notes": [
         "The GitHub repo holds tooling; the corpus zips were hosted on S3 (s3.amazonaws.com/code-search-net) which GitHub archived."
       ],
-      "license": null,
+      "license": "MIT",
       "revision": "106e827405c968597da938f6b373d30183918869",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -203,7 +203,7 @@
       "downloaded_bytes": 111637748,
       "expected_bytes": null,
       "downloaded_file_count": 162,
-      "record_count": null,
+      "record_count": 162,
       "manifest": "manifests/codesearchnet.json"
     },
     {
@@ -349,7 +349,7 @@
       "notes": [
         "Mirrored via cpython/Doc."
       ],
-      "license": null,
+      "license": "PSF-2.0",
       "revision": "18be993e07281707b549c9e933700b6931d77d59",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -357,7 +357,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 5783,
       "manifest": "manifests/python-docs.json"
     },
     {
@@ -373,7 +373,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "PSF-2.0",
       "revision": "18be993e07281707b549c9e933700b6931d77d59",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -381,7 +381,7 @@
       "downloaded_bytes": 129656014,
       "expected_bytes": null,
       "downloaded_file_count": 5783,
-      "record_count": null,
+      "record_count": 5783,
       "manifest": "manifests/cpython.json"
     },
     {
@@ -397,7 +397,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "a8e6cff860164451493592a5cd65861d84a47218",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -405,7 +405,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 65092,
       "manifest": "manifests/rust-docs.json"
     },
     {
@@ -421,7 +421,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "a8e6cff860164451493592a5cd65861d84a47218",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -429,7 +429,7 @@
       "downloaded_bytes": 233325041,
       "expected_bytes": null,
       "downloaded_file_count": 65092,
-      "record_count": null,
+      "record_count": 65092,
       "manifest": "manifests/rust.json"
     },
     {
@@ -445,7 +445,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "c976903459e37407cfa6964530ea3469957b3549",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -453,7 +453,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 2654,
       "manifest": "manifests/rust-book-site.json"
     },
     {
@@ -469,7 +469,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "c976903459e37407cfa6964530ea3469957b3549",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -477,7 +477,7 @@
       "downloaded_bytes": 10474497,
       "expected_bytes": null,
       "downloaded_file_count": 2654,
-      "record_count": null,
+      "record_count": 2654,
       "manifest": "manifests/rust-book.json"
     },
     {
@@ -493,7 +493,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "c4b085f522ff985974ce663697f9b2049bb93891",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -501,7 +501,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 213,
       "manifest": "manifests/rust-reference-site.json"
     },
     {
@@ -517,7 +517,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "c4b085f522ff985974ce663697f9b2049bb93891",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -525,7 +525,7 @@
       "downloaded_bytes": 1622746,
       "expected_bytes": null,
       "downloaded_file_count": 213,
-      "record_count": null,
+      "record_count": 213,
       "manifest": "manifests/rust-reference.json"
     },
     {
@@ -541,7 +541,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC0-1.0",
       "revision": "8ee859a23122a00f7f47865e55b90ab88b7da3fa",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -549,7 +549,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 16456,
       "manifest": "manifests/mdn-js.json"
     },
     {
@@ -565,7 +565,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC0-1.0",
       "revision": "8ee859a23122a00f7f47865e55b90ab88b7da3fa",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -573,7 +573,7 @@
       "downloaded_bytes": 115849998,
       "expected_bytes": null,
       "downloaded_file_count": 16456,
-      "record_count": null,
+      "record_count": 16456,
       "manifest": "manifests/mdn-content.json"
     },
     {
@@ -589,7 +589,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "bfee36f956e2f15cc48b5a10516dfd857a1607ba",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -597,7 +597,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 1082,
       "manifest": "manifests/typescript-docs.json"
     },
     {
@@ -613,7 +613,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "bfee36f956e2f15cc48b5a10516dfd857a1607ba",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -621,7 +621,7 @@
       "downloaded_bytes": 19839145,
       "expected_bytes": null,
       "downloaded_file_count": 1082,
-      "record_count": null,
+      "record_count": 1082,
       "manifest": "manifests/typescript-website.json"
     },
     {
@@ -637,7 +637,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -645,7 +645,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 16596,
       "manifest": "manifests/go-docs.json"
     },
     {
@@ -661,7 +661,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -669,7 +669,7 @@
       "downloaded_bytes": 160259894,
       "expected_bytes": null,
       "downloaded_file_count": 16596,
-      "record_count": null,
+      "record_count": 16596,
       "manifest": "manifests/golang.json"
     },
     {
@@ -737,7 +737,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "82af630dfebe8666e4c6011c52b049f0300cf5fc",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -745,7 +745,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 23783,
       "manifest": "manifests/csharp-docs.json"
     },
     {
@@ -761,7 +761,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "82af630dfebe8666e4c6011c52b049f0300cf5fc",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -769,7 +769,7 @@
       "downloaded_bytes": 384518479,
       "expected_bytes": null,
       "downloaded_file_count": 23783,
-      "record_count": null,
+      "record_count": 23783,
       "manifest": "manifests/dotnet-docs.json"
     },
     {
@@ -811,7 +811,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "GPL-2.0",
       "revision": "2c5d038a92f5684fdebaee10d18b74fa89f4c96f",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -819,7 +819,7 @@
       "downloaded_bytes": 703537326,
       "expected_bytes": null,
       "downloaded_file_count": 72323,
-      "record_count": null,
+      "record_count": 72323,
       "manifest": "manifests/openjdk.json"
     },
     {
@@ -835,7 +835,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "405bcf2186dbdca16bd9bb8c849ec3df2243d82e",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -843,7 +843,7 @@
       "downloaded_bytes": 339997642,
       "expected_bytes": null,
       "downloaded_file_count": 1926,
-      "record_count": null,
+      "record_count": 1926,
       "manifest": "manifests/kotlin-docs.json"
     },
     {
@@ -867,7 +867,7 @@
       "downloaded_bytes": 340579602,
       "expected_bytes": null,
       "downloaded_file_count": 116477,
-      "record_count": null,
+      "record_count": 116477,
       "manifest": "manifests/kotlin.json"
     },
     {
@@ -907,7 +907,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -915,7 +915,7 @@
       "downloaded_bytes": 221593728,
       "expected_bytes": null,
       "downloaded_file_count": 34810,
-      "record_count": null,
+      "record_count": 34810,
       "manifest": "manifests/swift.json"
     },
     {
@@ -939,7 +939,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 11826,
       "manifest": "manifests/php-docs.json"
     },
     {
@@ -963,7 +963,7 @@
       "downloaded_bytes": 39973956,
       "expected_bytes": null,
       "downloaded_file_count": 11826,
-      "record_count": null,
+      "record_count": 11826,
       "manifest": "manifests/php-doc-en.json"
     },
     {
@@ -979,7 +979,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Ruby",
       "revision": "75078c9cc813acc3e097cde5614e37455c775ca4",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -987,7 +987,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 11960,
       "manifest": "manifests/ruby-docs.json"
     },
     {
@@ -1003,7 +1003,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Ruby",
       "revision": "75078c9cc813acc3e097cde5614e37455c775ca4",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1011,7 +1011,7 @@
       "downloaded_bytes": 78579105,
       "expected_bytes": null,
       "downloaded_file_count": 11960,
-      "record_count": null,
+      "record_count": 11960,
       "manifest": "manifests/ruby.json"
     },
     {
@@ -1059,7 +1059,7 @@
       "downloaded_bytes": 1822834,
       "expected_bytes": null,
       "downloaded_file_count": 111,
-      "record_count": null,
+      "record_count": 111,
       "manifest": "manifests/lua.json"
     },
     {
@@ -1075,7 +1075,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "4df9c2e56ecbbf33be680f14b545966b67c76c61",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1083,7 +1083,7 @@
       "downloaded_bytes": 155144888,
       "expected_bytes": null,
       "downloaded_file_count": 1500,
-      "record_count": null,
+      "record_count": 1500,
       "manifest": "manifests/dart-docs.json"
     },
     {
@@ -1099,7 +1099,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "26e710e81d93c0695e3b5181638e846a1d26fc20",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1107,7 +1107,7 @@
       "downloaded_bytes": 322066480,
       "expected_bytes": null,
       "downloaded_file_count": 57737,
-      "record_count": null,
+      "record_count": 57737,
       "manifest": "manifests/dart-sdk.json"
     },
     {
@@ -1123,7 +1123,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "738d2be9d6b6ef3ff3559130c05159ef53336224",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1131,7 +1131,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 20545,
       "manifest": "manifests/zig-docs.json"
     },
     {
@@ -1147,7 +1147,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "738d2be9d6b6ef3ff3559130c05159ef53336224",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1155,7 +1155,7 @@
       "downloaded_bytes": 224379606,
       "expected_bytes": null,
       "downloaded_file_count": 20545,
-      "record_count": null,
+      "record_count": 20545,
       "manifest": "manifests/zig.json"
     },
     {
@@ -1171,7 +1171,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "c142a568eefad9841eb4beb39b0265ffff9a182c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1179,7 +1179,7 @@
       "downloaded_bytes": 58489861,
       "expected_bytes": null,
       "downloaded_file_count": 3315,
-      "record_count": null,
+      "record_count": 3315,
       "manifest": "manifests/powershell-docs.json"
     },
     {
@@ -1195,7 +1195,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "a9cd0454d4d8e47d158b36b913dd3b73638ed01c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1203,7 +1203,7 @@
       "downloaded_bytes": 69189625,
       "expected_bytes": null,
       "downloaded_file_count": 4577,
-      "record_count": null,
+      "record_count": 4577,
       "manifest": "manifests/powershell.json"
     },
     {
@@ -1269,7 +1269,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "0a38e3e27f2e92f6baac48ec479c33b47941f34d",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1277,7 +1277,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 1303,
       "manifest": "manifests/wasm-spec-site.json"
     },
     {
@@ -1293,7 +1293,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "0a38e3e27f2e92f6baac48ec479c33b47941f34d",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1301,7 +1301,7 @@
       "downloaded_bytes": 49726127,
       "expected_bytes": null,
       "downloaded_file_count": 1303,
-      "record_count": null,
+      "record_count": 1303,
       "manifest": "manifests/wasm-spec.json"
     },
     {
@@ -1317,7 +1317,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-3.0",
       "revision": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1325,7 +1325,7 @@
       "downloaded_bytes": 91679,
       "expected_bytes": null,
       "downloaded_file_count": 17,
-      "record_count": null,
+      "record_count": 17,
       "manifest": "manifests/google-eng-practices.json"
     },
     {
@@ -1341,7 +1341,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-3.0",
       "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1349,7 +1349,7 @@
       "downloaded_bytes": 2175912,
       "expected_bytes": null,
       "downloaded_file_count": 49,
-      "record_count": null,
+      "record_count": 49,
       "manifest": "manifests/google-styleguide.json"
     },
     {
@@ -1522,7 +1522,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "4f9bd9eada62fd06ee3ce3c3a8e988623a219a78",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1530,7 +1530,7 @@
       "downloaded_bytes": 1466486,
       "expected_bytes": null,
       "downloaded_file_count": 37,
-      "record_count": null,
+      "record_count": 37,
       "manifest": "manifests/adr-github.json"
     },
     {
@@ -1574,7 +1574,7 @@
       "notes": [
         "Official source of 12factor.net."
       ],
-      "license": null,
+      "license": "MIT",
       "revision": "5d2c4da9b8886d5284000c273fac40cacc4f31a1",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1582,7 +1582,7 @@
       "downloaded_bytes": 22881370,
       "expected_bytes": null,
       "downloaded_file_count": 1070,
-      "record_count": null,
+      "record_count": 1070,
       "manifest": "manifests/twelve-factor.json"
     },
     {
@@ -1598,7 +1598,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "9cbfc975ad96803e66c7e29553441819c255cd38",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1606,7 +1606,7 @@
       "downloaded_bytes": 112187272,
       "expected_bytes": null,
       "downloaded_file_count": 4501,
-      "record_count": null,
+      "record_count": 4501,
       "manifest": "manifests/opentelemetry-docs.json"
     },
     {
@@ -1622,7 +1622,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC0-1.0",
       "revision": "67898b50340b4bd5e3903952cfac0d1ba64a0392",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1630,7 +1630,7 @@
       "downloaded_bytes": 451152,
       "expected_bytes": null,
       "downloaded_file_count": 32,
-      "record_count": null,
+      "record_count": 32,
       "manifest": "manifests/reactive-manifesto.json"
     },
     {
@@ -1838,7 +1838,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "2a1ad897a372972500bd3e5c47d2b5d643509d56",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1846,7 +1846,7 @@
       "downloaded_bytes": 32232398,
       "expected_bytes": null,
       "downloaded_file_count": 3062,
-      "record_count": null,
+      "record_count": 3062,
       "manifest": "manifests/openhands.json"
     },
     {
@@ -1862,7 +1862,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "3ea751c087f32b16e039a2233dd6eefecef325d5",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1870,7 +1870,7 @@
       "downloaded_bytes": 36068345,
       "expected_bytes": null,
       "downloaded_file_count": 407,
-      "record_count": null,
+      "record_count": 407,
       "manifest": "manifests/swe-agent.json"
     },
     {
@@ -1886,7 +1886,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "be61950b1fab7b153d396f78f117904de9bcfe90",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1894,7 +1894,7 @@
       "downloaded_bytes": 27878725,
       "expected_bytes": null,
       "downloaded_file_count": 1716,
-      "record_count": null,
+      "record_count": 1716,
       "manifest": "manifests/openai-agents-python.json"
     },
     {
@@ -1910,7 +1910,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-4.0",
       "revision": "8390985108cb1e3881f5f7297765758d8ad2540c",
       "snapshot_date": "2026-12-03",
       "download_status": "PARTIAL",
@@ -1918,7 +1918,7 @@
       "downloaded_bytes": 48346533,
       "expected_bytes": null,
       "downloaded_file_count": 1837,
-      "record_count": null,
+      "record_count": 1837,
       "manifest": "manifests/autogen.json"
     },
     {
@@ -1934,7 +1934,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "daed0790ae666135a0c9945113d33f5b5f2d330d",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1942,7 +1942,7 @@
       "downloaded_bytes": 47829320,
       "expected_bytes": null,
       "downloaded_file_count": 4863,
-      "record_count": null,
+      "record_count": 4863,
       "manifest": "manifests/semantic-kernel.json"
     },
     {
@@ -1958,7 +1958,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "ed12195265e10ec7c7adb7f44234120bc9a09db0",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1966,7 +1966,7 @@
       "downloaded_bytes": 14199734,
       "expected_bytes": null,
       "downloaded_file_count": 707,
-      "record_count": null,
+      "record_count": 707,
       "manifest": "manifests/langgraph.json"
     },
     {
@@ -1982,7 +1982,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "ae7e4dc6f9607f254cc75d6aa2900e6121be4755",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -1990,7 +1990,7 @@
       "downloaded_bytes": 606761281,
       "expected_bytes": null,
       "downloaded_file_count": 51483,
-      "record_count": null,
+      "record_count": 51483,
       "manifest": "manifests/crewai.json"
     },
     {
@@ -2006,7 +2006,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "9c2cdc725b9c78e2d7778d5b513cb44a70b33154",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2014,7 +2014,7 @@
       "downloaded_bytes": 2278872,
       "expected_bytes": null,
       "downloaded_file_count": 133,
-      "record_count": null,
+      "record_count": 133,
       "manifest": "manifests/smolagents.json"
     },
     {
@@ -2030,7 +2030,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "8816d3a8516893bfdc0fa14bfb1235226012e295",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2038,7 +2038,7 @@
       "downloaded_bytes": 60526,
       "expected_bytes": null,
       "downloaded_file_count": 12,
-      "record_count": null,
+      "record_count": 12,
       "manifest": "manifests/letta.json"
     },
     {
@@ -2054,7 +2054,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "c131a4b8a44f3fe1db362e4bd968200b836b47d1",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2062,7 +2062,7 @@
       "downloaded_bytes": 405643056,
       "expected_bytes": null,
       "downloaded_file_count": 7205,
-      "record_count": null,
+      "record_count": 7205,
       "manifest": "manifests/pydantic-ai.json"
     },
     {
@@ -2078,7 +2078,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "a9a45238191648195b4ebff61afe88d9dfdc0a8b",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2086,7 +2086,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 1068,
       "manifest": "manifests/mcp-spec-site.json"
     },
     {
@@ -2102,7 +2102,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "a9a45238191648195b4ebff61afe88d9dfdc0a8b",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2110,7 +2110,7 @@
       "downloaded_bytes": 85546265,
       "expected_bytes": null,
       "downloaded_file_count": 1068,
-      "record_count": null,
+      "record_count": 1068,
       "manifest": "manifests/mcp-spec.json"
     },
     {
@@ -2126,7 +2126,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "77001c96f9507be0f4d009b83210a384a5e08bda",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2134,7 +2134,7 @@
       "downloaded_bytes": 15530401,
       "expected_bytes": null,
       "downloaded_file_count": 1726,
-      "record_count": null,
+      "record_count": 1726,
       "manifest": "manifests/mcp-python-sdk.json"
     },
     {
@@ -2150,7 +2150,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "5ee54ee30ddc00a914a3d981880f87fdce0e6246",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2158,7 +2158,7 @@
       "downloaded_bytes": 11538674,
       "expected_bytes": null,
       "downloaded_file_count": 1269,
-      "record_count": null,
+      "record_count": 1269,
       "manifest": "manifests/mcp-typescript-sdk.json"
     },
     {
@@ -2174,7 +2174,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "043f22d3df9ba9c17efc745e05541c6e693e3611",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2182,7 +2182,7 @@
       "downloaded_bytes": 4835803,
       "expected_bytes": null,
       "downloaded_file_count": 320,
-      "record_count": null,
+      "record_count": 320,
       "manifest": "manifests/mcp-rust-sdk.json"
     },
     {
@@ -2198,7 +2198,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "b502fd9fc711de7285977396db3b8a732d1c9f64",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2206,7 +2206,7 @@
       "downloaded_bytes": 6053417,
       "expected_bytes": null,
       "downloaded_file_count": 468,
-      "record_count": null,
+      "record_count": 468,
       "manifest": "manifests/mcp-servers.json"
     },
     {
@@ -2222,7 +2222,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "2069a1a4d8c777360621f4c90c04017012bd5fae",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2230,7 +2230,7 @@
       "downloaded_bytes": 24569437,
       "expected_bytes": null,
       "downloaded_file_count": 1965,
-      "record_count": null,
+      "record_count": 1965,
       "manifest": "manifests/mcp-inspector.json"
     },
     {
@@ -2246,7 +2246,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "4f86429f134f7e48b6351563549b4502fc69de52",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2254,7 +2254,7 @@
       "downloaded_bytes": 2474236,
       "expected_bytes": null,
       "downloaded_file_count": 120,
-      "record_count": null,
+      "record_count": 120,
       "manifest": "manifests/openapi-spec.json"
     },
     {
@@ -2270,7 +2270,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "f98baaf014502fbcb73e75a28800f01d145c5758",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2278,7 +2278,7 @@
       "downloaded_bytes": 1769038,
       "expected_bytes": null,
       "downloaded_file_count": 102,
-      "record_count": null,
+      "record_count": 102,
       "manifest": "manifests/asyncapi-spec.json"
     },
     {
@@ -2294,7 +2294,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "e5bed28d750c106809c00ab179f56ed5826474b0",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2302,7 +2302,7 @@
       "downloaded_bytes": 107630859,
       "expected_bytes": null,
       "downloaded_file_count": 3804,
-      "record_count": null,
+      "record_count": 3804,
       "manifest": "manifests/protobuf.json"
     },
     {
@@ -2342,7 +2342,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "6c537d36f4781f48c27015e7f2bddaf7bcac0308",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2350,7 +2350,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 72,
       "manifest": "manifests/json-schema.json"
     },
     {
@@ -2366,7 +2366,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "6c537d36f4781f48c27015e7f2bddaf7bcac0308",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2374,7 +2374,7 @@
       "downloaded_bytes": 773444,
       "expected_bytes": null,
       "downloaded_file_count": 72,
-      "record_count": null,
+      "record_count": 72,
       "manifest": "manifests/json-schema-spec.json"
     },
     {
@@ -2414,7 +2414,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "1ab023833e329a77051bf6129234d11482283603",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2422,7 +2422,7 @@
       "downloaded_bytes": 20643354,
       "expected_bytes": null,
       "downloaded_file_count": 391,
-      "record_count": null,
+      "record_count": 391,
       "manifest": "manifests/grpc-docs.json"
     },
     {
@@ -2438,7 +2438,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "GPL-2.0 WITH Linux-syscall-note",
       "revision": "d06ce6f1eb5eeffd4ebcfde345dc34a98131d106",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2446,7 +2446,7 @@
       "downloaded_bytes": 1677675522,
       "expected_bytes": null,
       "downloaded_file_count": 97284,
-      "record_count": null,
+      "record_count": 97284,
       "manifest": "manifests/linux.json"
     },
     {
@@ -2462,7 +2462,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "95543ece9b16e17d866212c9079d7757fee5220e",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2470,7 +2470,7 @@
       "downloaded_bytes": 289139547,
       "expected_bytes": null,
       "downloaded_file_count": 32096,
-      "record_count": null,
+      "record_count": 32096,
       "manifest": "manifests/kubernetes.json"
     },
     {
@@ -2486,7 +2486,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2494,7 +2494,7 @@
       "downloaded_bytes": 112793112,
       "expected_bytes": null,
       "downloaded_file_count": 13522,
-      "record_count": null,
+      "record_count": 13522,
       "manifest": "manifests/moby.json"
     },
     {
@@ -2510,7 +2510,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "PostgreSQL",
       "revision": "70fc594194ba386e3a2a5ff4221297890291c834",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2518,7 +2518,7 @@
       "downloaded_bytes": 148114164,
       "expected_bytes": null,
       "downloaded_file_count": 7768,
-      "record_count": null,
+      "record_count": 7768,
       "manifest": "manifests/postgres.json"
     },
     {
@@ -2534,7 +2534,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "blessing",
       "revision": "691c35d794903a60e77974f4dfbc658cf2350452",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2542,7 +2542,7 @@
       "downloaded_bytes": 114298966,
       "expected_bytes": null,
       "downloaded_file_count": 2329,
-      "record_count": null,
+      "record_count": 2329,
       "manifest": "manifests/sqlite.json"
     },
     {
@@ -2558,7 +2558,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "864ec42c532a65c0c816b4524add8bc6d12df834",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2566,7 +2566,7 @@
       "downloaded_bytes": 24417595,
       "expected_bytes": null,
       "downloaded_file_count": 2072,
-      "record_count": null,
+      "record_count": 2072,
       "manifest": "manifests/valkey.json"
     },
     {
@@ -2582,7 +2582,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "d64421a1fcd56d17b6a6347935246fbd22052b74",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2590,7 +2590,7 @@
       "downloaded_bytes": 6523303,
       "expected_bytes": null,
       "downloaded_file_count": 892,
-      "record_count": null,
+      "record_count": 892,
       "manifest": "manifests/tokio.json"
     },
     {
@@ -2606,7 +2606,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2614,7 +2614,7 @@
       "downloaded_bytes": 22925739,
       "expected_bytes": null,
       "downloaded_file_count": 1119,
-      "record_count": null,
+      "record_count": 1119,
       "manifest": "manifests/tauri.json"
     },
     {
@@ -2630,7 +2630,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "0f7b6fd38a70f53680cc4b78123873c41c6ae04a",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2638,7 +2638,7 @@
       "downloaded_bytes": 35934340,
       "expected_bytes": null,
       "downloaded_file_count": 3291,
-      "record_count": null,
+      "record_count": 3291,
       "manifest": "manifests/fastapi.json"
     },
     {
@@ -2654,7 +2654,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-2-Clause",
       "revision": "e76b6746c92d8b1167f361977032d123f8f92393",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2662,7 +2662,7 @@
       "downloaded_bytes": 8252034,
       "expected_bytes": null,
       "downloaded_file_count": 544,
-      "record_count": null,
+      "record_count": 544,
       "manifest": "manifests/nginx.json"
     },
     {
@@ -2678,7 +2678,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "40b07ebc9123ebf937761ab8ff5b4dec1716e6f6",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2686,7 +2686,7 @@
       "downloaded_bytes": 90447373,
       "expected_bytes": null,
       "downloaded_file_count": 7690,
-      "record_count": null,
+      "record_count": 7690,
       "manifest": "manifests/kafka.json"
     },
     {
@@ -2702,7 +2702,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "d53e2e0eace8344730ebcbb71efebb744880f33c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2710,7 +2710,7 @@
       "downloaded_bytes": 15250587,
       "expected_bytes": null,
       "downloaded_file_count": 1507,
-      "record_count": null,
+      "record_count": 1507,
       "manifest": "manifests/etcd.json"
     },
     {
@@ -2726,7 +2726,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "a84ec3bab53c3c9206720d0f3a1fa83b3c7f7675",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2734,7 +2734,7 @@
       "downloaded_bytes": 31747038,
       "expected_bytes": null,
       "downloaded_file_count": 1777,
-      "record_count": null,
+      "record_count": 1777,
       "manifest": "manifests/prometheus.json"
     },
     {
@@ -2750,7 +2750,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "AGPL-3.0",
       "revision": "aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2758,7 +2758,7 @@
       "downloaded_bytes": 233739260,
       "expected_bytes": null,
       "downloaded_file_count": 25438,
-      "record_count": null,
+      "record_count": 25438,
       "manifest": "manifests/grafana.json"
     },
     {
@@ -2774,7 +2774,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "08c4bb56749a314ddfa966f3addc5b93a2a0c965",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2782,7 +2782,7 @@
       "downloaded_bytes": 2490399467,
       "expected_bytes": null,
       "downloaded_file_count": 193192,
-      "record_count": null,
+      "record_count": 193192,
       "manifest": "manifests/llvm.json"
     },
     {
@@ -2798,7 +2798,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "7d57d681f2b37103f9983a2eb7e35755de1d8950",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2806,7 +2806,7 @@
       "downloaded_bytes": 66444315,
       "expected_bytes": null,
       "downloaded_file_count": 5346,
-      "record_count": null,
+      "record_count": 5346,
       "manifest": "manifests/arrow.json"
     },
     {
@@ -2822,7 +2822,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "686fa5b5cea0830e548167e45fb4de6a8db6251b",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2830,7 +2830,7 @@
       "downloaded_bytes": 290822427,
       "expected_bytes": null,
       "downloaded_file_count": 19007,
-      "record_count": null,
+      "record_count": 19007,
       "manifest": "manifests/duckdb.json"
     },
     {
@@ -2846,7 +2846,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "65322c27fe619450d9e6790fd2b0cb11df21ace7",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2854,7 +2854,7 @@
       "downloaded_bytes": 41058312,
       "expected_bytes": null,
       "downloaded_file_count": 3767,
-      "record_count": null,
+      "record_count": 3767,
       "manifest": "manifests/polars.json"
     },
     {
@@ -2870,7 +2870,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2878,7 +2878,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 401,
       "manifest": "manifests/owasp-cheatsheets-site.json"
     },
     {
@@ -2894,7 +2894,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2902,7 +2902,7 @@
       "downloaded_bytes": 24095820,
       "expected_bytes": null,
       "downloaded_file_count": 401,
-      "record_count": null,
+      "record_count": 401,
       "manifest": "manifests/owasp-cheatsheets.json"
     },
     {
@@ -2918,7 +2918,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "621f8e2cce5c2eabaf626d4f3608585938fa1831",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2926,7 +2926,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 487,
       "manifest": "manifests/owasp-asvs-site.json"
     },
     {
@@ -2942,7 +2942,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "621f8e2cce5c2eabaf626d4f3608585938fa1831",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2950,7 +2950,7 @@
       "downloaded_bytes": 166668849,
       "expected_bytes": null,
       "downloaded_file_count": 487,
-      "record_count": null,
+      "record_count": 487,
       "manifest": "manifests/owasp-asvs.json"
     },
     {
@@ -2966,7 +2966,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "8544797b0e9cdc449549e429ffb07730532d0a08",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2974,7 +2974,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 295,
       "manifest": "manifests/owasp-devguide-site.json"
     },
     {
@@ -2990,7 +2990,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC-BY-SA-4.0",
       "revision": "8544797b0e9cdc449549e429ffb07730532d0a08",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -2998,7 +2998,7 @@
       "downloaded_bytes": 22384708,
       "expected_bytes": null,
       "downloaded_file_count": 295,
-      "record_count": null,
+      "record_count": 295,
       "manifest": "manifests/owasp-devguide.json"
     },
     {
@@ -3122,7 +3122,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 766,
       "manifest": "manifests/openssf.json"
     },
     {
@@ -3146,7 +3146,7 @@
       "downloaded_bytes": 60476526,
       "expected_bytes": null,
       "downloaded_file_count": 766,
-      "record_count": null,
+      "record_count": 766,
       "manifest": "manifests/openssf-best-practices.json"
     },
     {
@@ -3162,7 +3162,7 @@
       "provenance_type": "machine-verified",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "065b579eb34c2ff551de6ae0177932a0667ef550",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3170,7 +3170,7 @@
       "downloaded_bytes": 106062401,
       "expected_bytes": null,
       "downloaded_file_count": 9536,
-      "record_count": null,
+      "record_count": 9536,
       "manifest": "manifests/mathlib4.json"
     },
     {
@@ -3186,7 +3186,7 @@
       "provenance_type": "machine-verified",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "CC0-1.0",
       "revision": "94362ced3319552a680f84b304423b3f7e702894",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3194,7 +3194,7 @@
       "downloaded_bytes": 73763896,
       "expected_bytes": null,
       "downloaded_file_count": 104,
-      "record_count": null,
+      "record_count": 104,
       "manifest": "manifests/metamath-set-mm.json"
     },
     {
@@ -3210,7 +3210,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "3158840ce555275ad679a47fd224d887b45d3d88",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3218,7 +3218,7 @@
       "downloaded_bytes": 780975876,
       "expected_bytes": null,
       "downloaded_file_count": 15741,
-      "record_count": null,
+      "record_count": 15741,
       "manifest": "manifests/lean4.json"
     },
     {
@@ -3234,7 +3234,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "LGPL-2.1",
       "revision": "39bde8007238f7673031fe5d6b3829dd84aef791",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3242,7 +3242,7 @@
       "downloaded_bytes": 25961278,
       "expected_bytes": null,
       "downloaded_file_count": 6069,
-      "record_count": null,
+      "record_count": 6069,
       "manifest": "manifests/rocq.json"
     },
     {
@@ -3258,7 +3258,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "db88e21291aeabc2ec3ca58953e3ad9669f867cb",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3266,7 +3266,7 @@
       "downloaded_bytes": 34251815,
       "expected_bytes": null,
       "downloaded_file_count": 2097,
-      "record_count": null,
+      "record_count": 2097,
       "manifest": "manifests/sympy.json"
     },
     {
@@ -3282,7 +3282,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "c1b7dc0ec9e7d94b133b71793786959e6e80d723",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3290,7 +3290,7 @@
       "downloaded_bytes": 70286244,
       "expected_bytes": null,
       "downloaded_file_count": 4294,
-      "record_count": null,
+      "record_count": 4294,
       "manifest": "manifests/z3.json"
     },
     {
@@ -3454,7 +3454,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "33c508c3f2efda120f6663615d27fb2aef1ffe1d",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3462,7 +3462,7 @@
       "downloaded_bytes": 254407235,
       "expected_bytes": null,
       "downloaded_file_count": 22375,
-      "record_count": null,
+      "record_count": 22375,
       "manifest": "manifests/pytorch.json"
     },
     {
@@ -3478,7 +3478,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "361580dc5400f3777177a02c0f825a7de7f65b67",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3486,7 +3486,7 @@
       "downloaded_bytes": 94523002,
       "expected_bytes": null,
       "downloaded_file_count": 6322,
-      "record_count": null,
+      "record_count": 6322,
       "manifest": "manifests/transformers.json"
     },
     {
@@ -3502,7 +3502,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "7276f64b795b4b71a4b96f70b44f6b060455f4f1",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3510,7 +3510,7 @@
       "downloaded_bytes": 26361633,
       "expected_bytes": null,
       "downloaded_file_count": 1055,
-      "record_count": null,
+      "record_count": 1055,
       "manifest": "manifests/peft.json"
     },
     {
@@ -3526,7 +3526,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "45869426737a6c8a53d00a3d2f25cb8775fc365b",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3534,7 +3534,7 @@
       "downloaded_bytes": 11536518,
       "expected_bytes": null,
       "downloaded_file_count": 725,
-      "record_count": null,
+      "record_count": 725,
       "manifest": "manifests/trl.json"
     },
     {
@@ -3550,7 +3550,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "bcc1fe6c8a53945effd3987caf6ee2069148ae84",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3558,7 +3558,7 @@
       "downloaded_bytes": 4159831,
       "expected_bytes": null,
       "downloaded_file_count": 361,
-      "record_count": null,
+      "record_count": 361,
       "manifest": "manifests/accelerate.json"
     },
     {
@@ -3574,7 +3574,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "AGPL-3.0",
       "revision": "40762f75086a64a6f254d698a7e4fcc03fc57ebb",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3582,7 +3582,7 @@
       "downloaded_bytes": 226593223,
       "expected_bytes": null,
       "downloaded_file_count": 13178,
-      "record_count": null,
+      "record_count": 13178,
       "manifest": "manifests/unsloth.json"
     },
     {
@@ -3598,7 +3598,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "c5b544a6d97190250146737fe11690cddb41f805",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3606,7 +3606,7 @@
       "downloaded_bytes": 244663096,
       "expected_bytes": null,
       "downloaded_file_count": 2077,
-      "record_count": null,
+      "record_count": 2077,
       "manifest": "manifests/deepspeed.json"
     },
     {
@@ -3622,7 +3622,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "32da68d07783210475f622c2a9ac0dc004b3d570",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3630,7 +3630,7 @@
       "downloaded_bytes": 201315702,
       "expected_bytes": null,
       "downloaded_file_count": 4886,
-      "record_count": null,
+      "record_count": 4886,
       "manifest": "manifests/llama-cpp.json"
     },
     {
@@ -3646,7 +3646,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "e87f2af7a56295e0ada7df45ca9ef681f033bc83",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3654,7 +3654,7 @@
       "downloaded_bytes": 166549870,
       "expected_bytes": null,
       "downloaded_file_count": 9998,
-      "record_count": null,
+      "record_count": 9998,
       "manifest": "manifests/vllm.json"
     },
     {
@@ -3670,7 +3670,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "0e2e6789b49a83004a387c22e28713e0753b43f0",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3678,7 +3678,7 @@
       "downloaded_bytes": 186346288,
       "expected_bytes": null,
       "downloaded_file_count": 13213,
-      "record_count": null,
+      "record_count": 13213,
       "manifest": "manifests/sglang.json"
     },
     {
@@ -3694,7 +3694,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "af075062ec977a0b08542d7a1aec5c34c958d324",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3702,7 +3702,7 @@
       "downloaded_bytes": 32636501,
       "expected_bytes": null,
       "downloaded_file_count": 1838,
-      "record_count": null,
+      "record_count": 1838,
       "manifest": "manifests/triton.json"
     },
     {
@@ -3718,7 +3718,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "aedd0e3a63d8cd8c1af3b7876054225a75d83b8b",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3726,7 +3726,7 @@
       "downloaded_bytes": 1812810,
       "expected_bytes": null,
       "downloaded_file_count": 188,
-      "record_count": null,
+      "record_count": 188,
       "manifest": "manifests/bitsandbytes.json"
     },
     {
@@ -3742,7 +3742,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "BSD-3-Clause",
       "revision": "0383f97e16189dd5872503395e2f9be7dcf26c3f",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3750,7 +3750,7 @@
       "downloaded_bytes": 189759819,
       "expected_bytes": null,
       "downloaded_file_count": 8256,
-      "record_count": null,
+      "record_count": 8256,
       "manifest": "manifests/cutlass.json"
     },
     {
@@ -3766,7 +3766,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "62bc88bff1dce16621233baaae2eeb519e76d31a",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3774,7 +3774,7 @@
       "downloaded_bytes": 74692596,
       "expected_bytes": null,
       "downloaded_file_count": 3641,
-      "record_count": null,
+      "record_count": 3641,
       "manifest": "manifests/megatron-lm.json"
     },
     {
@@ -3842,7 +3842,7 @@
       "provenance_type": "official-structured",
       "scope": "official documentation site; mirrored only where licence permits",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3850,7 +3850,7 @@
       "downloaded_bytes": null,
       "expected_bytes": null,
       "downloaded_file_count": null,
-      "record_count": null,
+      "record_count": 1444,
       "manifest": "manifests/hf-learn.json"
     },
     {
@@ -3866,7 +3866,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -3874,7 +3874,7 @@
       "downloaded_bytes": 19614496,
       "expected_bytes": null,
       "downloaded_file_count": 1444,
-      "record_count": null,
+      "record_count": 1444,
       "manifest": "manifests/hf-course.json"
     },
     {
@@ -4276,7 +4276,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4284,7 +4284,7 @@
       "downloaded_bytes": 64359,
       "expected_bytes": null,
       "downloaded_file_count": 12,
-      "record_count": null,
+      "record_count": 12,
       "manifest": "manifests/humaneval.json"
     },
     {
@@ -4300,7 +4300,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4308,7 +4308,7 @@
       "downloaded_bytes": 932466,
       "expected_bytes": null,
       "downloaded_file_count": 126,
-      "record_count": null,
+      "record_count": 126,
       "manifest": "manifests/evalplus.json"
     },
     {
@@ -4324,7 +4324,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4332,7 +4332,7 @@
       "downloaded_bytes": 4780934,
       "expected_bytes": null,
       "downloaded_file_count": 56,
-      "record_count": null,
+      "record_count": 56,
       "manifest": "manifests/livecodebench.json"
     },
     {
@@ -4348,7 +4348,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4356,7 +4356,7 @@
       "downloaded_bytes": 4773181,
       "expected_bytes": null,
       "downloaded_file_count": 679,
-      "record_count": null,
+      "record_count": 679,
       "manifest": "manifests/swe-bench.json"
     },
     {
@@ -4372,7 +4372,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4380,7 +4380,7 @@
       "downloaded_bytes": 170434594,
       "expected_bytes": null,
       "downloaded_file_count": 2474,
-      "record_count": null,
+      "record_count": 2474,
       "manifest": "manifests/terminal-bench.json"
     },
     {
@@ -4396,7 +4396,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "d1e4a10db08c87075c78972e48ecc182be03e2d5",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4404,7 +4404,7 @@
       "downloaded_bytes": 45144480,
       "expected_bytes": null,
       "downloaded_file_count": 240,
-      "record_count": null,
+      "record_count": 240,
       "manifest": "manifests/agentbench.json"
     },
     {
@@ -4420,7 +4420,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "4450500f923c49f1fb1dd3d99108a0bd9717b660",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4428,7 +4428,7 @@
       "downloaded_bytes": 41750,
       "expected_bytes": null,
       "downloaded_file_count": 8,
-      "record_count": null,
+      "record_count": 8,
       "manifest": "manifests/mmlu.json"
     },
     {
@@ -4444,7 +4444,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "f418b116db00b065c2aea046518d8fcf74d39872",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4452,7 +4452,7 @@
       "downloaded_bytes": 209507591,
       "expected_bytes": null,
       "downloaded_file_count": 71,
-      "record_count": null,
+      "record_count": 71,
       "manifest": "manifests/mmlu-pro.json"
     },
     {
@@ -4468,7 +4468,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4476,7 +4476,7 @@
       "downloaded_bytes": 14356149,
       "expected_bytes": null,
       "downloaded_file_count": 14,
-      "record_count": null,
+      "record_count": 14,
       "manifest": "manifests/gsm8k.json"
     },
     {
@@ -4492,7 +4492,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "985bdc1696e88e8643f081a0ff4719da39f2ae2a",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4500,7 +4500,7 @@
       "downloaded_bytes": 193424489,
       "expected_bytes": null,
       "downloaded_file_count": 37,
-      "record_count": null,
+      "record_count": 37,
       "manifest": "manifests/math-hendrycks.json"
     },
     {
@@ -4516,7 +4516,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "56686c06f5e19865c153de0fdb11be3890014df7",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4524,7 +4524,7 @@
       "downloaded_bytes": 12851693,
       "expected_bytes": null,
       "downloaded_file_count": 35,
-      "record_count": null,
+      "record_count": 35,
       "manifest": "manifests/gpqa.json"
     },
     {
@@ -4540,7 +4540,7 @@
       "provenance_type": "human-authored",
       "scope": "source tree at pinned commit (shallow clone, depth=1)",
       "notes": [],
-      "license": null,
+      "license": "MIT",
       "revision": "d6de81643928d653435c431bae19945d41d32520",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4548,7 +4548,7 @@
       "downloaded_bytes": 13907399,
       "expected_bytes": null,
       "downloaded_file_count": 16415,
-      "record_count": null,
+      "record_count": 16415,
       "manifest": "manifests/lm-eval-harness.json"
     },
     {
@@ -4588,7 +4588,7 @@
       "provenance_type": "mixed",
       "scope": "source tree at pinned commit (BFCL data lives in berkeley-function-call-leaderboard/)",
       "notes": [],
-      "license": null,
+      "license": "Apache-2.0",
       "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
       "snapshot_date": "2026-12-03",
       "download_status": "DOWNLOADED",
@@ -4596,7 +4596,7 @@
       "downloaded_bytes": 187609399,
       "expected_bytes": null,
       "downloaded_file_count": 534,
-      "record_count": null,
+      "record_count": 534,
       "manifest": "manifests/bfcl.json"
     },
     {
@@ -4622,7 +4622,7 @@
       "downloaded_bytes": 1183981,
       "expected_bytes": null,
       "downloaded_file_count": 12,
-      "record_count": null,
+      "record_count": 12,
       "manifest": "manifests/ifeval.json"
     }
   ]

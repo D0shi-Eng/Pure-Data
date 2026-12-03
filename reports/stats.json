@@ -1,0 +1,402 @@
+{
+  "generated_at": "2026-12-03T18:29:30+00:00",
+  "sources_required": 189,
+  "download_status": {
+    "ACCESS_RESTRICTED": 7,
+    "PARTIAL": 14,
+    "DOWNLOADED": 140,
+    "FAILED": 24,
+    "LICENSE_RESTRICTED": 2,
+    "STORAGE_BLOCKED": 2
+  },
+  "verification_status": {
+    "ACCESS_RESTRICTED": 6,
+    "PARTIAL": 13,
+    "VERIFIED": 139,
+    "FAILED": 27,
+    "LICENSE_RESTRICTED": 2,
+    "STORAGE_BLOCKED": 2
+  },
+  "sources_reachable": 189,
+  "sources_complete": 140,
+  "sources_verified": 139,
+  "sources_partial": 14,
+  "sources_blocked": 35,
+  "files_downloaded": 1137777,
+  "bytes_downloaded": 36486329885,
+  "bytes_expected_known": 5841981655602,
+  "records_counted": 31733294432,
+  "exports": [
+    {
+      "name": "cwe-atoms",
+      "path": "/home/user/pure-data-store/exports/ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
+      "records": 7309,
+      "excluded": 0,
+      "note": "CWE 5.0; atoms are exact transcriptions of the XML (source_verified=true)."
+    },
+    {
+      "name": "codata-atoms",
+      "path": "/home/user/pure-data-store/exports/ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz",
+      "records": 355,
+      "excluded": 0,
+      "note": "CODATA 2022: 355 constants"
+    },
+    {
+      "name": "codata-counterfactual",
+      "path": "/home/user/pure-data-store/exports/training/counterfactual/codata.counterfactual.jsonl.gz",
+      "records": 320,
+      "excluded": 0,
+      "note": "SYNTHETIC: each record is a false claim derived from a real constant, label=false, linked to the atom that refutes it."
+    },
+    {
+      "name": "humaneval",
+      "path": "/home/user/pure-data-store/exports/evaluation/coding/humaneval/normalized/items.jsonl.gz",
+      "records": 164,
+      "excluded": 0,
+      "note": "EVALUATION ONLY \u2014 never mixed into training/."
+    },
+    {
+      "name": "gsm8k",
+      "path": "/home/user/pure-data-store/exports/evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
+      "records": 18903,
+      "excluded": 0,
+      "note": "EVALUATION ONLY \u2014 never mixed into training/."
+    },
+    {
+      "name": "swe-bench-verified",
+      "path": "/home/user/pure-data-store/exports/evaluation/software-engineering/swe-bench-verified/normalized/items.jsonl.gz",
+      "records": 500,
+      "excluded": 0,
+      "note": "EVALUATION ONLY \u2014 never mixed into training/."
+    },
+    {
+      "name": "ifeval",
+      "path": "/home/user/pure-data-store/exports/evaluation/reasoning/ifeval/normalized/items.jsonl.gz",
+      "records": 541,
+      "excluded": 0,
+      "note": "EVALUATION ONLY \u2014 never mixed into training/."
+    },
+    {
+      "name": "swe-gym",
+      "path": "/home/user/pure-data-store/exports/datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
+      "records": 2436,
+      "excluded": 2,
+      "note": "issue \u2192 human fix \u2192 regression tests (linked)."
+    },
+    {
+      "name": "swe-gym-raw",
+      "path": "/home/user/pure-data-store/exports/datasets/02-software-engineering/software-patches/swe-gym-raw.linked.jsonl.gz",
+      "records": 64564,
+      "excluded": 125,
+      "note": "issue \u2192 human fix \u2192 regression tests (linked)."
+    },
+    {
+      "name": "commitpackft-sft",
+      "path": "/home/user/pure-data-store/exports/training/sft/commitpackft.instruction.jsonl.gz",
+      "records": 701788,
+      "excluded": 274,
+      "note": "Real commits: message=instruction, old file=input, new file=response."
+    },
+    {
+      "name": "swe-gym-openhands-sft",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
+      "records": 490,
+      "excluded": 1,
+      "note": "{\"verified-success\": 491} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "swe-gym-sampled",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-sampled.jsonl.gz",
+      "records": 6050,
+      "excluded": 5,
+      "note": "{\"failed\": 5564, \"verified-success\": 491} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "swe-gym-verifier",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-verifier.jsonl.gz",
+      "records": 5268,
+      "excluded": 4,
+      "note": "{\"verification-label\": 5272} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "nvidia-swe-hero",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
+      "records": 34147,
+      "excluded": 122,
+      "note": "{\"unverified\": 34269} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "nvidia-open-swe-traces",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
+      "records": 28831,
+      "excluded": 180,
+      "note": "{\"unverified\": 29011} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "nebius-swe-rebench-traj",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz",
+      "records": 67003,
+      "excluded": 71,
+      "note": "{\"unverified\": 67074} AI-generated trajectories on real tasks."
+    },
+    {
+      "name": "owasp-cheatsheets",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/owasp-cheatsheets.jsonl.gz",
+      "records": 141,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "cpython",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/cpython.jsonl.gz",
+      "records": 557,
+      "excluded": 1,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "rust-book",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/rust-book.jsonl.gz",
+      "records": 111,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "rust-reference",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/rust-reference.jsonl.gz",
+      "records": 116,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "google-eng-practices",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/google-eng-practices.jsonl.gz",
+      "records": 14,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "google-styleguide",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/google-styleguide.jsonl.gz",
+      "records": 22,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "mcp-spec",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/mcp-spec.jsonl.gz",
+      "records": 367,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "owasp-asvs",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/owasp-asvs.jsonl.gz",
+      "records": 27,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "twelve-factor",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/twelve-factor.jsonl.gz",
+      "records": 15,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "opentelemetry-docs",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/opentelemetry-docs.jsonl.gz",
+      "records": 20,
+      "excluded": 0,
+      "note": "full original documents (pretraining)."
+    },
+    {
+      "name": "mcp-registry-tools",
+      "path": "/home/user/pure-data-store/exports/training/tool-calling/mcp-registry.tools.jsonl.gz",
+      "records": 5000,
+      "excluded": 0,
+      "note": "MCP server discovery records."
+    },
+    {
+      "name": "commitpackft-chat",
+      "path": "/home/user/pure-data-store/exports/training/sft/commitpackft.chat.jsonl.gz",
+      "records": 701788,
+      "excluded": 0,
+      "note": "chat messages format (checkpoint: up to date)"
+    },
+    {
+      "name": "parquet:codata.atoms.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/ana-ecc/knowledge-atoms/codata.atoms.parquet",
+      "records": 355,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:cwe.atoms.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/ana-ecc/knowledge-atoms/cwe.atoms.parquet",
+      "records": 7309,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:swe-gym-raw.linked.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/datasets/02-software-engineering/software-patches/swe-gym-raw.linked.parquet",
+      "records": 64564,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:swe-gym.linked.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/datasets/02-software-engineering/software-patches/swe-gym.linked.parquet",
+      "records": 2436,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:items.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/evaluation/software-engineering/swe-bench-verified/normalized/items.parquet",
+      "records": 500,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:nebius-swe-rebench-traj.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nebius-swe-rebench-traj.parquet",
+      "records": 67003,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:nvidia-open-swe-traces.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nvidia-open-swe-traces.parquet",
+      "records": 28831,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:nvidia-swe-hero.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/nvidia-swe-hero.parquet",
+      "records": 34147,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:swe-gym-openhands-sft.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-openhands-sft.parquet",
+      "records": 490,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:swe-gym-sampled.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-sampled.parquet",
+      "records": 6050,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:swe-gym-verifier.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/agent-trajectories/swe-gym-verifier.parquet",
+      "records": 5268,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:codata.counterfactual.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/counterfactual/codata.counterfactual.parquet",
+      "records": 320,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:cpython.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/cpython.parquet",
+      "records": 557,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:google-eng-practices.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/google-eng-practices.parquet",
+      "records": 14,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:google-styleguide.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/google-styleguide.parquet",
+      "records": 22,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:mcp-spec.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/mcp-spec.parquet",
+      "records": 367,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:opentelemetry-docs.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/opentelemetry-docs.parquet",
+      "records": 20,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:owasp-asvs.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/owasp-asvs.parquet",
+      "records": 27,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:owasp-cheatsheets.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/owasp-cheatsheets.parquet",
+      "records": 141,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:rust-book.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/rust-book.parquet",
+      "records": 111,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:rust-reference.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/rust-reference.parquet",
+      "records": 116,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:twelve-factor.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/pretraining/twelve-factor.parquet",
+      "records": 15,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:commitpackft.chat.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/sft/commitpackft.chat.parquet",
+      "records": 701788,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:commitpackft.instruction.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/sft/commitpackft.instruction.parquet",
+      "records": 701788,
+      "excluded": 0,
+      "note": ""
+    },
+    {
+      "name": "parquet:mcp-registry.tools.jsonl.gz",
+      "path": "/home/user/pure-data-store/exports/training/tool-calling/mcp-registry.tools.parquet",
+      "records": 5000,
+      "excluded": 0,
+      "note": ""
+    }
+  ]
+}

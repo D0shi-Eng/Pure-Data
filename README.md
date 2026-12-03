@@ -1,56 +1,145 @@
-<p align="center"><img src="assets/banner.png" alt="Pure-Data banner" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Pure-Data" width="100%" /></p>
 
-<p align="center"><a href="README.md"><img src="https://img.shields.io/badge/lang-English-2563eb"></a> <a href="README_AR.md"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-16a34a"></a> <img src="https://img.shields.io/badge/license-Apache--2.0%20(tooling)-6366f1"> <img src="https://img.shields.io/badge/sources-189-22d3ee"></p>
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/Language-English-0891b2?style=for-the-badge" alt="English" />
+  </a>
+  <a href="README_AR.md">
+    <img src="https://img.shields.io/badge/اللغة-العربية-059669?style=for-the-badge" alt="العربية" />
+  </a>
+</p>
 
 # Pure-Data
 
-Pure-Data is a provenance-aware data platform that downloads, verifies, deduplicates, decontaminates and exports real data from 189 official sources across 13 categories for code, software engineering, AI agents, MCP, cybersecurity, mathematics and science.
+## 1. Project overview
+Pure-Data is a structured, provenance-aware repository and data acquisition pipeline for original programming, software engineering, artificial intelligence, autonomous agents, mathematics, scientific knowledge, and language model training, with support for ANA-ECC addressable knowledge atoms.
 
-> Status (from manifests, 2026-12-03 — work in progress): **36.4 GB** acquired locally (Tier 2). Verification is still running; see `reports/` once complete.
+## 2. Project vision
+Original, verifiable data — every byte traceable to its publisher, revision and licence — as the foundation for training and evaluating language models and for ANA-ECC addressable knowledge atoms.
 
-## Acquisition status
-| Status | Sources |
+## 3. Why Pure-Data?
+- No link-only catalogues: sources are actually downloaded, pinned and hashed.
+- Honest status per source (`DOWNLOADED`, `PARTIAL`, `ACCESS_RESTRICTED`, `STORAGE_BLOCKED`, `FAILED` …) with the real cause.
+- Training and evaluation data are physically separated; synthetic data is labelled and isolated.
+
+## 4. Original data sources
+189 official sources — the full list with URLs, revisions and licences is in [`DATA_SOURCES.json`](DATA_SOURCES.json), [`manifests/`](manifests/) and [`reports/FINAL_REPORT.md`](reports/FINAL_REPORT.md).
+
+## 5. Dataset categories
+| Category | Sources |
 |---|---|
-| DOWNLOADED | 139 |
+| `01-real-source-code` | 5 |
+| `02-software-engineering` | 8 |
+| `03-language-documentation` | 40 |
+| `04-clean-code-architecture` | 13 |
+| `05-agent-training-datasets` | 8 |
+| `06-agent-frameworks` | 10 |
+| `07-mcp-tool-calling` | 15 |
+| `08-complex-systems` | 18 |
+| `09-cybersecurity` | 12 |
+| `10-mathematics-logic` | 12 |
+| `11-ai-ml-engineering` | 19 |
+| `12-scientific-general-knowledge` | 14 |
+| `13-evaluation-benchmarks` | 15 |
+
+## 6. Repository architecture
+<p align="center"><img src="assets/architecture.svg" alt="architecture" width="90%" /></p>
+
+`src/pure_data/` (acquisition, validation, security, normalization, provenance, publishing, reporting) · `src/cli/` · `manifests/` (one per source) · `datasets/`, `evaluation/`, `training/`, `ana-ecc/` (cards + published exports) · `schemas/` · `reports/` · `tests/`.
+
+## 7. Data acquisition pipeline
+`pure-data download` → git (pinned SHA, LFS smudge off), Hugging Face (revision-pinned, per-file LFS sha256), HTTP (Range resume, `.part` files), official APIs/bulk dumps. Resumable with `pure-data resume`; parallel within configured limits.
+
+## 8. Data provenance
+Each manifest records source URL, publisher, revision, snapshot date, licence, file counts, bytes, evidence and limitations. Every exported record carries `provenance` (source id, revision, licence, location, provenance type).
+
+## 9. Data validation
+Schema validation (manifest + knowledge-atom JSON Schemas), language detection, exact and near-duplicate detection, train/eval decontamination, secret scanning.
+
+## 10. Data integrity
+SHA-256 per file (`checksums.sha256`), git revision + clean work tree, HF listing sizes/LFS oids, gzip full-decompression audit, LFS-pointer detection.
+
+## 11. Data licensing
+The tooling is Apache-2.0. Data keeps its own licence (see [`reports/LICENSE_REPORT.md`](reports/LICENSE_REPORT.md)); only licence-cleared exports are published.
+
+## 12. Training-ready formats
+JSONL(.gz), Parquet, chat (`messages`), instruction/response, agent trajectories, tool-calling, knowledge atoms, counterfactual (synthetic, isolated). Readiness for SFT/LoRA/QLoRA: [`reports/readiness.json`](reports/readiness.json).
+
+## 13. ANA-ECC compatibility
+Atoms follow ANA-ECC concepts (addressable, provenance-carrying, verification-gated). No public v0.3/v0.4 specification was available, so version-specific conformance is not claimed. See [`ana-ecc/README.md`](ana-ecc/README.md).
+
+## 14. Knowledge atom structure
+`B<block>.C<cell>.S<stem>.A<nnnnnn>` addresses; fields per [`schemas/knowledge-atom.schema.json`](schemas/knowledge-atom.schema.json); `active` requires source verification evidence.
+
+## 15. Dataset download instructions
+```bash
+pip install -e .
+pure-data doctor
+pure-data sources list
+pure-data download --source mitre-cwe     # or --category 09-cybersecurity / --all
+pure-data resume --all
+pure-data verify --all
+pure-data normalize --all && pure-data deduplicate --all && pure-data decontaminate
+pure-data export --format all             # jsonl | parquet | knowledge-atoms | chat
+pure-data status && pure-data report && pure-data publish
+```
+Windows: `./scripts/pure-data.ps1 doctor`. Gated Hugging Face datasets need `HF_TOKEN` in the environment.
+
+## 16. Local data storage
+Tier 1: this Git repository (tooling, manifests, licence-cleared exports; ≤50 MB in git, 50 MB–2 GB in Git LFS within the free quota). Tier 2: local store (`config/pure-data.toml` → `store_root`) holding raw/normalized data. Tier 3: external dataset hosting — not used without authorisation.
+
+## 17. Evaluation datasets
+Benchmarks (HumanEval, GSM8K, SWE-bench Verified, IFEval, …) are exported only under `evaluation/` and never mixed into `training/`.
+
+## 18. Dataset contamination prevention
+Every training export is checked against every evaluation item (exact, 13-gram, MinHash). Latest: 1049 flagged of 1552075 records against 20108 eval items.
+
+## 19. Security and privacy
+Secret scanning on raw data and exports (records with findings are dropped), safe archive extraction, no execution of third-party code. See [SECURITY.md](SECURITY.md).
+
+## 20. Current dataset statistics
+- Sources: **189** · complete: **140** · verified: **139**
+- Downloaded: **34.0 GiB**
+- Training records (exports): **1552075** · unique: **1517232**
+
+## 21. Download and verification status
+| Download status | Sources |
+|---|---|
+| DOWNLOADED | 140 |
+| FAILED | 24 |
+| PARTIAL | 14 |
+| ACCESS_RESTRICTED | 7 |
+| LICENSE_RESTRICTED | 2 |
+| STORAGE_BLOCKED | 2 |
+
+| Verification status | Sources |
+|---|---|
+| VERIFIED | 139 |
 | FAILED | 27 |
 | PARTIAL | 13 |
 | ACCESS_RESTRICTED | 6 |
 | LICENSE_RESTRICTED | 2 |
 | STORAGE_BLOCKED | 2 |
 
-## Sources per category
-| Category | Sources | Downloaded |
-|---|---|---|
-| 01-real-source-code | 5 | 0 |
-| 02-software-engineering | 8 | 4 |
-| 03-language-documentation | 40 | 32 |
-| 04-clean-code-architecture | 13 | 6 |
-| 05-agent-training-datasets | 8 | 6 |
-| 06-agent-frameworks | 10 | 9 |
-| 07-mcp-tool-calling | 15 | 14 |
-| 08-complex-systems | 18 | 18 |
-| 09-cybersecurity | 12 | 9 |
-| 10-mathematics-logic | 12 | 8 |
-| 11-ai-ml-engineering | 19 | 16 |
-| 12-scientific-general-knowledge | 14 | 2 |
-| 13-evaluation-benchmarks | 15 | 15 |
+## 22. Limitations
+Gated datasets without a token, hosts blocked by the execution environment, datasets larger than local storage and sources without a redistribution licence are not complete; each case and its cause is in [`reports/FINAL_REPORT.md`](reports/FINAL_REPORT.md).
 
-## Quick start
-```bash
-pip install -e .
-pure-data doctor
-pure-data sources list --category 09-cybersecurity
-pure-data download --source mitre-cwe
-pure-data verify --source mitre-cwe
-pure-data export --format all
-pure-data status
+## 23. Contribution guidelines
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 24. Citation information
+```bibtex
+@misc{pure_data,
+  title  = {Pure-Data: a provenance-aware data acquisition pipeline},
+  author = {D0shi-Eng},
+  year   = {2026},
+  url    = {https://github.com/D0shi-Eng/Pure-Data}
+}
 ```
-Windows: `./scripts/pure-data.ps1 doctor`.
+Cite the original publishers of any dataset you use (URLs in `DATA_SOURCES.json`).
 
-## Honesty rules
-- No source is marked `DOWNLOADED` without a pinned revision and evidence (enforced by tests).
-- Gated, blocked, oversize or licence-unclear sources keep an explicit status: `ACCESS_RESTRICTED`, `FAILED` (with the network/HTTP cause), `STORAGE_BLOCKED`, `LICENSE_RESTRICTED`.
-- Evaluation data lives only under `evaluation/`; synthetic counterfactuals only under `counterfactual/`.
-- Data stays in the local store; only tooling, manifests and licence-cleared small exports enter git.
+## 25. Project ownership
+Maintained by [D0shi-Eng](https://github.com/D0shi-Eng). Tooling licence: Apache-2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
 
-See [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ana-ecc/README.md](ana-ecc/README.md), `schemas/`.
+## 26. Acknowledgments to original data publishers
+All data belongs to its original publishers — the open-source projects, standards bodies, research groups and dataset authors listed in `DATA_SOURCES.json`. Pure-Data only mirrors, verifies and restructures it under their licences.

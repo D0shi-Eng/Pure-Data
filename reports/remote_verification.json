@@ -1,0 +1,245 @@
+{
+ "branch": "claude/beautiful-mendel-wadiqf",
+ "local_head": "f1a934ff64a6eea0098c39e74c298a2840357438",
+ "remote_head": "f1a934ff64a6eea0098c39e74c298a2840357438",
+ "head_match": true,
+ "published_files": 36,
+ "published_files_verified_remote": 36,
+ "files": [
+  {
+   "file": "training/pretraining/twelve-factor.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/google-eng-practices.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/opentelemetry-docs.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "evaluation/coding/humaneval/normalized/items.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/owasp-asvs.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/rust-reference.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/rust-book.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/google-styleguide.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/owasp-cheatsheets.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/mcp-spec.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/cpython.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/sft/commitpackft.chat.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
+   "size": 242848914,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/sft/commitpackft.instruction.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
+   "size": 331492724,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
+   "size": 1219146979,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
+   "route": "lfs",
+   "present_in_remote_tree": true,
+   "oid": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
+   "size": 1822442350,
+   "oid_matches_local": true,
+   "on_lfs_server": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/twelve-factor.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "ana-ecc/knowledge-atoms/codata.atoms.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/google-eng-practices.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/opentelemetry-docs.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "evaluation/coding/humaneval/normalized/items.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/owasp-asvs.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/rust-reference.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/rust-book.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/google-styleguide.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "ana-ecc/knowledge-atoms/cwe.atoms.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/owasp-cheatsheets.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/mcp-spec.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/pretraining/cpython.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "training/agent-trajectories/swe-gym-openhands-sft.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "evaluation/mathematics/gsm8k/normalized/items.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  },
+  {
+   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.parquet",
+   "route": "git",
+   "present_in_remote_tree": true,
+   "ok": true
+  }
+ ],
+ "tests_local": "58 passed in 149.64s (0:02:29)",
+ "ci": "success",
+ "all_ok": true
+}
