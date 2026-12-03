@@ -1,0 +1,276 @@
+{
+ "checked_at": "2026-12-03",
+ "method": "curl -I through the session proxy, 15 s timeout; 000 = refused by egress policy",
+ "sources": [
+  {
+   "source_id": "arxiv-bulk",
+   "status": "PARTIAL",
+   "http": "000",
+   "url": "https://info.arxiv.org/help/bulk_data.html"
+  },
+  {
+   "source_id": "autogen",
+   "status": "PARTIAL",
+   "http": "403",
+   "url": "https://github.com/microsoft/autogen"
+  },
+  {
+   "source_id": "aws-architecture-center",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://aws.amazon.com/architecture/"
+  },
+  {
+   "source_id": "aws-builders-library",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://aws.amazon.com/builders-library/"
+  },
+  {
+   "source_id": "azure-architecture-center",
+   "status": "ACCESS_RESTRICTED",
+   "http": "403",
+   "url": "https://github.com/MicrosoftDocs/architecture-center"
+  },
+  {
+   "source_id": "c4-model",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://c4model.com/"
+  },
+  {
+   "source_id": "cisa-secure-by-design",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://www.cisa.gov/securebydesign"
+  },
+  {
+   "source_id": "commitpack",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/commitpack"
+  },
+  {
+   "source_id": "cppreference",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://en.cppreference.com/"
+  },
+  {
+   "source_id": "europe-pmc",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://europepmc.org/downloads"
+  },
+  {
+   "source_id": "gair-openswe",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/GAIR/OpenSWE"
+  },
+  {
+   "source_id": "github-rest-api",
+   "status": "PARTIAL",
+   "http": "000",
+   "url": "https://docs.github.com/en/rest"
+  },
+  {
+   "source_id": "google-sre-books",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://sre.google/books/"
+  },
+  {
+   "source_id": "java-docs",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://docs.oracle.com/en/java/"
+  },
+  {
+   "source_id": "kotlin",
+   "status": "PARTIAL",
+   "http": "403",
+   "url": "https://github.com/JetBrains/kotlin"
+  },
+  {
+   "source_id": "martin-fowler",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://martinfowler.com/"
+  },
+  {
+   "source_id": "mit-ocw",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://ocw.mit.edu/"
+  },
+  {
+   "source_id": "nasa-ntrs",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://ntrs.nasa.gov/"
+  },
+  {
+   "source_id": "nasa-open-data",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://data.nasa.gov/"
+  },
+  {
+   "source_id": "nist-dlmf",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://dlmf.nist.gov/"
+  },
+  {
+   "source_id": "nist-ssdf",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://csrc.nist.gov/projects/ssdf"
+  },
+  {
+   "source_id": "nvidia-cuda-docs",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://docs.nvidia.com/cuda/"
+  },
+  {
+   "source_id": "nvidia-open-swe-traces",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/nvidia/Open-SWE-Traces"
+  },
+  {
+   "source_id": "onnxruntime",
+   "status": "PARTIAL",
+   "http": "403",
+   "url": "https://github.com/microsoft/onnxruntime"
+  },
+  {
+   "source_id": "openalex",
+   "status": "STORAGE_BLOCKED",
+   "http": "000",
+   "url": "https://docs.openalex.org/download-all-data/openalex-snapshot"
+  },
+  {
+   "source_id": "openstax",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://openstax.org/subjects"
+  },
+  {
+   "source_id": "project-gutenberg",
+   "status": "FAILED",
+   "http": "503",
+   "url": "https://www.gutenberg.org/"
+  },
+  {
+   "source_id": "proof-pile",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/hoskinson-center/proof-pile"
+  },
+  {
+   "source_id": "pubmed",
+   "status": "PARTIAL",
+   "http": "000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/download/"
+  },
+  {
+   "source_id": "sei-cert",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://wiki.sei.cmu.edu/confluence/display/seccode"
+  },
+  {
+   "source_id": "sei-cmu",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://www.sei.cmu.edu/"
+  },
+  {
+   "source_id": "software-heritage",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://archive.softwareheritage.org/"
+  },
+  {
+   "source_id": "stackexchange-dumps",
+   "status": "FAILED",
+   "http": "200",
+   "url": "https://archive.org/details/stackexchange"
+  },
+  {
+   "source_id": "stanford-cs229",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://cs229.stanford.edu/"
+  },
+  {
+   "source_id": "swift-docs",
+   "status": "LICENSE_RESTRICTED",
+   "http": "200",
+   "url": "https://www.swift.org/documentation/"
+  },
+  {
+   "source_id": "the-stack-dedup-v1",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/the-stack-dedup"
+  },
+  {
+   "source_id": "the-stack-v2-dedup",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/the-stack-v2-dedup"
+  },
+  {
+   "source_id": "the-stack-v2-full",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/the-stack-v2-train-full-ids"
+  },
+  {
+   "source_id": "the-stack-v2-smol",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/the-stack-v2-train-smol-ids"
+  },
+  {
+   "source_id": "the-stack-v2",
+   "status": "ACCESS_RESTRICTED",
+   "http": "200",
+   "url": "https://huggingface.co/datasets/bigcode/the-stack-v2"
+  },
+  {
+   "source_id": "w3c-standards",
+   "status": "LICENSE_RESTRICTED",
+   "http": "200",
+   "url": "https://www.w3.org/TR/"
+  },
+  {
+   "source_id": "wg21-papers",
+   "status": "FAILED",
+   "http": "000",
+   "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/"
+  },
+  {
+   "source_id": "wikidata-dumps",
+   "status": "STORAGE_BLOCKED",
+   "http": "000",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Database_download"
+  },
+  {
+   "source_id": "wikipedia-dumps",
+   "status": "PARTIAL",
+   "http": "200",
+   "url": "https://dumps.wikimedia.org/"
+  }
+ ],
+ "summary": {
+  "refused_by_egress": 23,
+  "reachable_landing_page": 16,
+  "other": 5
+ },
+ "note": "Reachable landing pages do not mean the data is reachable: HF the-stack sets are gated (need an accepted licence + HF_TOKEN), Stack Exchange archive.org storage nodes return 403, the remaining PARTIAL sources are bounded by size. No status changed on re-probe."
+}

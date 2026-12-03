@@ -1,6 +1,6 @@
 # Pure-Data — Final Report
 
-Generated: 2026-12-03T21:50:22+00:00 · Project status: **INCOMPLETE**
+Generated: 2026-12-03T22:03:49+00:00 · Project status: **INCOMPLETE**
 
 All figures are read from `manifests/*.json` and `reports/*.json` by `pure_data.reporting.final`.
 

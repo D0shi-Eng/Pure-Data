@@ -22,5 +22,12 @@
  "description": "Provenance-aware data platform: 189 official sources for code, software engineering, AI agents, MCP, security, math and science \u2014 downloaded, verified (sha256 + revision), deduplicated, decontaminated and exported as JSONL/Parquet/knowledge atoms.",
  "write_attempt": "PATCH repos/D0shi-Eng/Pure-Data and PUT /topics -> HTTP 403 'Repository settings writes are not permitted through this proxy' (2026-12-03)",
  "social_preview": "NOT VERIFIABLE/SETTABLE via REST API (GitHub exposes no endpoint); owner step: Settings -> General -> Social preview -> Edit -> Upload assets/social-preview.png (1280x640)",
- "default_branch_note": "default branch is claude/beautiful-mendel-wadiqf; this session's work is on claude/beautiful-ritchie-43w90p. Owner step: merge it (or open a PR) and/or change the default branch in Settings -> General -> Default branch."
+ "default_branch_note": "default branch is claude/beautiful-mendel-wadiqf; this session's work is on claude/beautiful-ritchie-43w90p. Owner step: merge it (or open a PR) and/or change the default branch in Settings -> General -> Default branch.",
+ "pr": {
+  "url": "https://github.com/D0shi-Eng/Pure-Data/pull/1",
+  "state": "open",
+  "mergeable_state": "clean",
+  "merge_attempt": "2026-12-03: merge via API was denied by this session's permission policy (not attempted otherwise); owner step: press Merge on the PR"
+ },
+ "codata_history": "licence-unproven CODATA atoms remain in history at e79c246; rewriting the default branch's history needs a force push to a branch this session may not push to; owner step: remove with git filter-repo before making the repository public, or accept"
 }
