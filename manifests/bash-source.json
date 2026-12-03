@@ -16,7 +16,7 @@
   "revision": "bash-5.3 sha256=0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:50:38+00:00",
-  "download_completed_at": "2026-12-03T10:02:17+00:00",
+  "download_completed_at": "2026-12-03T21:11:29+00:00",
   "expected_file_count": 3,
   "downloaded_file_count": 3,
   "expected_bytes": null,
@@ -26,13 +26,15 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/bash/bash-source/raw",
   "repository_path": "datasets/01-programming/languages/bash",
   "download_status": "DOWNLOADED",
-  "verification_status": "FAILED",
+  "verification_status": "VERIFIED",
   "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "gpg --verify bash-5.3.tar.gz.sig: Good signature; gpg:                using DSA key 7C0135FB088AAF6C66C650B9BB5869F064EA74AB gpg: Good signature from \"Chet Ramey <chet@cwru.edu>\" [unknown] gpg: WARNING: This key is not certified with a trusted signature! gpg:          There is no indication that the signature belongs to the owner.",
-    "3 files / 11355949 bytes fetched on 2026-12-03T10:02:17+00:00; expected 3 files / None bytes"
+    "3 files / 11355949 bytes fetched on 2026-12-03T21:11:29+00:00; expected 3 files / None bytes",
+    "2026-12-03T21:16:02+00:00 integrity: 1572 files hashed; 0 partial (.part) files present",
+    "2026-12-03T21:16:03+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Scope: latest release bash-5.3.tar.gz (+ .sig, GNU keyring); 1603 archive members safely extracted to raw/src for indexing."

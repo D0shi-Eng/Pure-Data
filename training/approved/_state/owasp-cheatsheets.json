@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:51+00:00",
+ "fingerprint": "bd1b4ee52ccc951ff5f92a93c44dc4f4782e507d50a9cf64aaa1da84bf313e9f",
+ "result": {
+  "bytes": 886633,
+  "excluded": {},
+  "input_sha256": "86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64",
+  "name": "owasp-cheatsheets",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/owasp-cheatsheets.jsonl.gz",
+  "records_in": 141,
+  "records_out": 141,
+  "sha256": "965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218"
+}

@@ -16,7 +16,7 @@
   "revision": "archive.org item stackexchange, updated 2014-01-21 18:54:32",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:55:33+00:00",
-  "download_completed_at": "2026-12-03T09:28:35+00:00",
+  "download_completed_at": "2026-12-03T21:22:01+00:00",
   "expected_file_count": 371,
   "downloaded_file_count": 0,
   "expected_bytes": 99092341190,
@@ -31,10 +31,11 @@
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "0 files / 0 bytes fetched on 2026-12-03T09:28:35+00:00; expected 371 files / 99092341190 bytes"
+    "0 files / 0 bytes fetched on 2026-12-03T21:22:01+00:00; expected 371 files / 99092341190 bytes"
   ],
   "known_limitations": [
     "Complete per-site 7z archives downloaded smallest-first within the per-source quota; remaining sites listed in metadata/remote_files.json.",
-    "1 errors; first: network policy blocked host archive.org (egress proxy refused tunnel)"
+    "1 errors; first: network policy blocked host archive.org (egress proxy refused tunnel)",
+    "2026-12-03T21:22:01+00:00: root cause re-checked: archive.org/metadata/stackexchange answers 200, but every /download/ URL redirects (302) to storage nodes dn720201.ca.archive.org / dn760107.eu.archive.org, which the session egress proxy refuses (HTTP 403). Not bypassed. Owner action: allow those archive.org storage hosts in the environment network settings (or run on an unrestricted machine) and rerun [           FAILED] stackexchange-dumps."
   ]
 }

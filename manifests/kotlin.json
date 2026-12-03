@@ -38,6 +38,7 @@
   ],
   "known_limitations": [
     "5 files are Git-LFS pointers, not content (LFS smudge skipped).",
-    "5 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected."
+    "5 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected.",
+    "2026-12-03T21:20:53+00:00: re-attempted the 5 upstream Git LFS objects at revision 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6 (blobless clone, `git lfs pull`): the LFS batch API was refused by the session git proxy ('JetBrains/kotlin is not in this session's authorized repository set'); the anonymous git lane serves git objects but not LFS. Attaching the repository was refused by the session's permission policy. Not bypassed. Owner action: in a session/environment that may read JetBrains/kotlin LFS (or on a local machine), run `git clone --filter=blob:none https://github.com/JetBrains/kotlin && git -C kotlin checkout 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6 && git -C kotlin lfs pull` and compare each file's sha256 with `git lfs ls-files -l`."
   ]
 }

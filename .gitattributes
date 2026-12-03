@@ -3,7 +3,10 @@
 *.parquet binary
 *.gz binary
 *.ps1 text eol=crlf
-training/sft/commitpackft.chat.jsonl.gz filter=lfs diff=lfs merge=lfs -text
-training/sft/commitpackft.instruction.jsonl.gz filter=lfs diff=lfs merge=lfs -text
-training/agent-trajectories/nvidia-swe-hero.jsonl.gz filter=lfs diff=lfs merge=lfs -text
-training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+staging/normalized/training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+staging/normalized/training/agent-trajectories/nvidia-swe-hero.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+staging/normalized/training/sft/commitpackft.chat.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+staging/normalized/training/sft/commitpackft.instruction.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+training/approved/sft/commitpackft.chat.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+training/approved/sft/commitpackft.instruction.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,87 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SFT chat record",
+ "type": "object",
+ "required": [
+  "id",
+  "messages",
+  "provenance"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "messages": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": [
+     "role"
+    ],
+    "properties": {
+     "role": {
+      "enum": [
+       "system",
+       "user",
+       "assistant",
+       "tool"
+      ]
+     },
+     "content": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "tool_calls": {
+      "type": [
+       "array",
+       "null"
+      ]
+     }
+    }
+   },
+   "contains": {
+    "type": "object",
+    "properties": {
+     "role": {
+      "const": "assistant"
+     }
+    }
+   }
+  },
+  "provenance": {
+   "type": "object",
+   "required": [
+    "source_id",
+    "license"
+   ],
+   "properties": {
+    "source_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "license": {
+     "type": "string",
+     "minLength": 1
+    },
+    "revision": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "location": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "provenance_type": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

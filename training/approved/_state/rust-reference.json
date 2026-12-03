@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:51+00:00",
+ "fingerprint": "17673c6db3a5490d6bf8be50258dd651c40efa48fed4cb0f936e368d77b78f0d",
+ "result": {
+  "bytes": 320847,
+  "excluded": {},
+  "input_sha256": "b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944",
+  "name": "rust-reference",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/rust-reference.jsonl.gz",
+  "records_in": 116,
+  "records_out": 116,
+  "sha256": "b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf"
+}

@@ -45,7 +45,7 @@ Pure-Data هو مستودع ومنظومة هندسية لجمع وتنظيم و
 | `13-evaluation-benchmarks` | 15 |
 
 ## 6. معمارية المستودع
-`src/pure_data/` (التنزيل، التحقق، الأمان، التطبيع، الأصل، النشر، التقارير) · `src/cli/` · `manifests/` · `datasets/` و`evaluation/` و`training/` و`ana-ecc/` · `schemas/` · `reports/` · `tests/`.
+`src/pure_data/` (التنزيل، التحقق، الأمان، التطبيع، الأصل، التدريب، النشر، التقارير) · `src/cli/` · `manifests/` · `staging/normalized/` (صادرات مطبّعة **غير مخصصة للتدريب**) · `training/approved/` (بيانات التدريب الوحيدة المعتمدة) · `training/quarantine/` (سجلات معرّفات المحجوب فقط) · `evaluation/` · `ana-ecc/` · `schemas/` · `reports/` · `tests/`.
 
 ## 7. خط تنزيل البيانات
 git بإصدار مثبّت، Hugging Face بمراجعة مثبّتة وبصمة لكل ملف، HTTP مع الاستئناف، وواجهات ومستودعات رسمية؛ قابل للاستئناف عبر `pure-data resume`.
@@ -63,10 +63,10 @@ SHA-256 لكل ملف، مطابقة إصدار git، أحجام وبصمات Hu
 الأدوات بترخيص Apache-2.0، والبيانات تحتفظ بتراخيصها الأصلية (`reports/LICENSE_REPORT.md`)، ولا يُنشر إلا ما يسمح ترخيصه بذلك.
 
 ## 12. صيغ جاهزة للتدريب
-JSONL وParquet ومحادثات وتعليمات/استجابات ومسارات وكلاء واستدعاء أدوات وذرات معرفية وبيانات افتراضية معزولة. الجاهزية لـ SFT وLoRA وQLoRA في `reports/readiness.json`.
+المجموعات المعتمدة في `training/approved/`: `sft/` (محادثة وتعليمات) و`agent/` و`tool-calling/` و`pretraining/` و`counterfactual/` (اصطناعية، label=false) و`knowledge-atoms/`. صيغة JSONL(.gz) دائمًا وParquet للملفات حتى 50 MB. يستخدم LoRA وQLoRA بيانات SFT نفسها (الفرق في محوّل النموذج لا في البيانات). فُحصت الجاهزية بمُرمِّز حقيقي ودفعات حقيقية من محمّل بيانات دون أي تدريب: SFT PASS, LoRA PASS, QLoRA PASS, Counterfactual PASS, Tool-Calling PASS, Agent PASS, Knowledge-Atoms PASS, Continued-Pretraining PASS, ANA-ECC_v0.3 BLOCKED, ANA-ECC_v0.4 BLOCKED ([`reports/readiness.json`](reports/readiness.json)).
 
 ## 13. التوافق مع ANA-ECC
-الذرات متوافقة مع مفاهيم ANA-ECC، ولا نعلن توافقًا مع الإصدارين v0.3 وv0.4 لعدم توفر مواصفاتهما.
+**لا نعلن التوافق مع ANA-ECC v0.3/v0.4.** لم تكن الورقتان متاحتين للجلسة التي جهّزت البيانات، لذلك لم يُنفَّذ أيٌّ من المكونات الـ21 المطلوبة (DBAM وK-DNA وKDAC وAADC والتوجيه الهرمي وحلقات التحقق وKEI …)؛ كلٌّ منها بحالة `BLOCKED_NO_SPEC` في [`ana-ecc/spec/requirements.json`](ana-ecc/spec/requirements.json) مع الحقل المقابل المحتمل في Pure-Data. خطوات رفع الحظر: [`ana-ecc/spec/README.md`](ana-ecc/spec/README.md).
 
 ## 14. بنية الذرة المعرفية
 عنوان بصيغة `B<block>.C<cell>.S<stem>.A<nnnnnn>` وحقول وفق `schemas/knowledge-atom.schema.json`.
@@ -80,7 +80,9 @@ pure-data doctor
 pure-data download --source mitre-cwe
 pure-data verify --all
 pure-data export --format all
-pure-data status
+pure-data approve
+pure-data readiness --tokenizer path/to/tokenizer.json
+pure-data publish-repo && pure-data final-report
 ```
 
 <div dir="rtl">
@@ -92,32 +94,32 @@ pure-data status
 معايير التقييم تُصدَّر في `evaluation/` فقط ولا تختلط بـ `training/`.
 
 ## 18. منع التلوث
-فُحصت كل سجلات التدريب مقابل كل عناصر التقييم: 1049 سجلًا مشتبهًا من 1552075.
+فُحصت كل صادرات التدريب مقابل كل عناصر التقييم (تطابق تام، 13-gram، MinHash) ومقابل معرّفات SWE-bench Verified الـ500: 1049 إشارة اشتباه (1047 معرّفًا فريدًا)، **وكلها محجوبة** عن `training/approved/` (المراجعة: [`reports/decontamination/review.json`](reports/decontamination/review.json)). البيانات الخام لم تُمس.
 
 ## 19. الأمان والخصوصية
 فحص الأسرار، استخراج آمن للأرشيفات، وعدم تشغيل أي شيفرة خارجية. انظر `SECURITY.md`.
 
 ## 20. الإحصائيات الحالية
-- المصادر: **189** · المكتملة: **140** · المتحقق منها: **139**
-- حجم المنزّل: **34.0 GiB**
-- سجلات التدريب: **1552075** · الفريدة: **1517232**
+- المصادر: **189** · المكتملة: **145** · المتحقق منها: **145**
+- حجم المنزّل: **35.6 GiB**
+- سجلات التدريب المعتمدة: **1445726** في `training/approved/` (المحجوب: EVAL_OVERLAP_SUSPECTED 482, EXACT_DUPLICATE_SAME_VERSION 30519, LICENSE_UNPROVEN 355)
 
 ## 21. حالة التنزيل والتحقق
 | حالة التنزيل | المصادر |
 |---|---|
-| DOWNLOADED | 140 |
-| FAILED | 24 |
-| PARTIAL | 14 |
+| DOWNLOADED | 145 |
+| FAILED | 20 |
+| PARTIAL | 13 |
 | ACCESS_RESTRICTED | 7 |
 | LICENSE_RESTRICTED | 2 |
 | STORAGE_BLOCKED | 2 |
 
 | حالة التحقق | المصادر |
 |---|---|
-| VERIFIED | 139 |
-| FAILED | 27 |
+| VERIFIED | 145 |
+| FAILED | 20 |
 | PARTIAL | 13 |
-| ACCESS_RESTRICTED | 6 |
+| ACCESS_RESTRICTED | 7 |
 | LICENSE_RESTRICTED | 2 |
 | STORAGE_BLOCKED | 2 |
 

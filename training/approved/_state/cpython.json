@@ -1,0 +1,20 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "2c5a0f2ecac71a7f374700f6fee05ee9ed151718308ca264fcb980c443863f54",
+ "result": {
+  "bytes": 3683802,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 9
+  },
+  "input_sha256": "38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced",
+  "name": "cpython",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/cpython.jsonl.gz",
+  "records_in": 557,
+  "records_out": 548,
+  "sha256": "d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9"
+}

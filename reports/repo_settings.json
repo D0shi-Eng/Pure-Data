@@ -1,0 +1,26 @@
+{
+ "checked_at": "2026-12-03",
+ "source": "gh api repos/D0shi-Eng/Pure-Data (read)",
+ "description_set": true,
+ "topics": [
+  "ai",
+  "ai-agents",
+  "code-datasets",
+  "cybersecurity",
+  "data-pipeline",
+  "data-provenance",
+  "datasets",
+  "decontamination",
+  "deduplication",
+  "huggingface",
+  "knowledge-graph",
+  "llm-training-data",
+  "mcp",
+  "python",
+  "tool-calling"
+ ],
+ "description": "Provenance-aware data platform: 189 official sources for code, software engineering, AI agents, MCP, security, math and science \u2014 downloaded, verified (sha256 + revision), deduplicated, decontaminated and exported as JSONL/Parquet/knowledge atoms.",
+ "write_attempt": "PATCH repos/D0shi-Eng/Pure-Data and PUT /topics -> HTTP 403 'Repository settings writes are not permitted through this proxy' (2026-12-03)",
+ "social_preview": "NOT VERIFIABLE/SETTABLE via REST API (GitHub exposes no endpoint); owner step: Settings -> General -> Social preview -> Edit -> Upload assets/social-preview.png (1280x640)",
+ "default_branch_note": "default branch is claude/beautiful-mendel-wadiqf; this session's work is on claude/beautiful-ritchie-43w90p. Owner step: merge it (or open a PR) and/or change the default branch in Settings -> General -> Default branch."
+}

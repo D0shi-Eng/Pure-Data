@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "750432e148c4c0a2e01bcc0ac61ddf2102ee7b02c52ba1d534e6ffcbcfeb63f6",
+ "result": {
+  "bytes": 427847,
+  "excluded": {},
+  "input_sha256": "31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c",
+  "name": "google-styleguide",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/google-styleguide.jsonl.gz",
+  "records_in": 22,
+  "records_out": 22,
+  "sha256": "ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc"
+}

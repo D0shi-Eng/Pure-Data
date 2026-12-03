@@ -16,7 +16,7 @@
   "revision": "catalog@2026-12-03",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:55:35+00:00",
-  "download_completed_at": "2026-12-03T09:28:34+00:00",
+  "download_completed_at": "2026-12-03T21:13:11+00:00",
   "expected_file_count": null,
   "downloaded_file_count": 0,
   "expected_bytes": null,
@@ -31,10 +31,11 @@
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "0 files / 0 bytes fetched on 2026-12-03T09:28:34+00:00; expected None files / None bytes"
+    "0 files / 0 bytes fetched on 2026-12-03T21:13:11+00:00; expected None files / None bytes"
   ],
   "known_limitations": [
     "Catalogue only. Gutenberg forbids automated crawling of www.gutenberg.org; book texts must be taken from an official mirror (rsync) — not done here.",
-    "1 errors; first: https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz: HTTP 503"
+    "1 errors; first: https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz: HTTP 503",
+    "2026-12-03T21:20:53+00:00: re-tried: www.gutenberg.org answers HTTP 503 with Retry-After: 21600 (6 h) to this client; the publisher throttles automated access. Not bypassed. Owner action: fetch https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz from a normal network or an official mirror listed at https://www.gutenberg.org/MIRRORS.ALL, then `pure-data download --source project-gutenberg`."
   ]
 }

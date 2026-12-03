@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:49+00:00",
+ "fingerprint": "3640424cc84911cafe43879c19b3cb1a71af09d69b11a61c55b3bc17f502cde9",
+ "result": {
+  "bytes": 58070,
+  "excluded": {},
+  "input_sha256": "3cb778bb369421c319b1ced7ea7609ed2942298553623cd1d8c8aac6d6279db3",
+  "name": "cwe-counterfactual",
+  "note": "SYNTHETIC false claims (label=false), each linked to the real atom that refutes it",
+  "out": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz",
+  "records_in": 984,
+  "records_out": 984,
+  "sha256": "bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a",
+  "status": "BUILT",
+  "task": "counterfactual"
+ },
+ "sha256": "bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a"
+}

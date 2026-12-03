@@ -1,0 +1,20 @@
+{
+ "built_at": "2026-12-03T21:16:59+00:00",
+ "fingerprint": "50a632ea58e0705253396c1a706a476e94a10a3d154d9369b4ba2111ce38db59",
+ "result": {
+  "bytes": 1209624813,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 287
+  },
+  "input_sha256": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
+  "name": "nvidia-swe-hero",
+  "note": "",
+  "out": "training/approved/agent/nvidia-swe-hero.jsonl.gz",
+  "records_in": 34147,
+  "records_out": 33860,
+  "sha256": "acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697",
+  "status": "BUILT",
+  "task": "agent"
+ },
+ "sha256": "acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697"
+}

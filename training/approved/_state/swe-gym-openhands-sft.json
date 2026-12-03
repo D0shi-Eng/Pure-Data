@@ -1,0 +1,20 @@
+{
+ "built_at": "2026-12-03T21:23:48+00:00",
+ "fingerprint": "e19a1601ab71e14cbcf7cc1df67f3c4ceaf2a7b4e094ff300dc3b0d2e1903ae5",
+ "result": {
+  "bytes": 6752709,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 7
+  },
+  "input_sha256": "d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9",
+  "name": "swe-gym-openhands-sft",
+  "note": "",
+  "out": "training/approved/agent/swe-gym-openhands-sft.jsonl.gz",
+  "records_in": 490,
+  "records_out": 483,
+  "sha256": "a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d",
+  "status": "BUILT",
+  "task": "agent"
+ },
+ "sha256": "a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d"
+}

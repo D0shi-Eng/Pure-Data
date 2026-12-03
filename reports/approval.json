@@ -1,0 +1,322 @@
+{
+ "generated_at": "2026-12-03T21:24:02+00:00",
+ "jobs": {
+  "codata-atoms": {
+   "bytes": 0,
+   "excluded": {
+    "LICENSE_UNPROVEN": 355
+   },
+   "input_sha256": null,
+   "name": "codata-atoms",
+   "note": "physics.nist.gov/cuu/Constants links its terms to www.nist.gov/pml/database-disclaimer; www.nist.gov is blocked by this session's egress policy (2026-12-03). NIST Standard Reference Data can be protected under the Standard Reference Data Act (15 U.S.C. 290e), so 'US Government work' is not assumed.",
+   "out": null,
+   "records_in": 355,
+   "records_out": 0,
+   "sha256": null,
+   "status": "QUARANTINED_LICENCE",
+   "task": "knowledge-atoms"
+  },
+  "codata-counterfactual": {
+   "bytes": 0,
+   "excluded": {},
+   "input_sha256": null,
+   "name": "codata-counterfactual",
+   "note": "licence not proven (physics.nist.gov/cuu/Constants links its terms to www.nist.gov/pml/database-disclaimer; www.nist.gov is blocked by this session's egress policy (2026-12-03). NI); input also not in this checkout",
+   "out": null,
+   "records_in": 0,
+   "records_out": 0,
+   "sha256": null,
+   "status": "QUARANTINED_LICENCE",
+   "task": "counterfactual"
+  },
+  "commitpackft-chat": {
+   "bytes": 238285266,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 29,
+    "EXACT_DUPLICATE_SAME_VERSION": 15259
+   },
+   "input_sha256": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
+   "name": "commitpackft-chat",
+   "note": "chat `messages`; same data as the instruction view",
+   "out": "training/approved/sft/commitpackft.chat.jsonl.gz",
+   "records_in": 701788,
+   "records_out": 686500,
+   "sha256": "a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e",
+   "status": "SKIPPED_UNCHANGED",
+   "task": "sft"
+  },
+  "commitpackft-instruction": {
+   "bytes": 322983149,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 29,
+    "EXACT_DUPLICATE_SAME_VERSION": 15259
+   },
+   "input_sha256": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
+   "name": "commitpackft-instruction",
+   "note": "instruction/input/response view",
+   "out": "training/approved/sft/commitpackft.instruction.jsonl.gz",
+   "records_in": 701788,
+   "records_out": 686500,
+   "sha256": "804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a",
+   "status": "SKIPPED_UNCHANGED",
+   "task": "sft"
+  },
+  "cpython": {
+   "bytes": 3683802,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 9
+   },
+   "input_sha256": "38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced",
+   "name": "cpython",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/cpython.jsonl.gz",
+   "records_in": 557,
+   "records_out": 548,
+   "sha256": "d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "cwe-atoms": {
+   "bytes": 755039,
+   "excluded": {
+    "EXACT_DUPLICATE_SAME_VERSION": 1
+   },
+   "input_sha256": "3cb778bb369421c319b1ced7ea7609ed2942298553623cd1d8c8aac6d6279db3",
+   "name": "cwe-atoms",
+   "note": "",
+   "out": "training/approved/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "records_in": 7309,
+   "records_out": 7308,
+   "sha256": "4b17e64f3bbcce8256f08bf1ea4ac040f635443eaf2db5fe61288a95f233d93c",
+   "status": "BUILT",
+   "task": "knowledge-atoms"
+  },
+  "cwe-counterfactual": {
+   "bytes": 58070,
+   "excluded": {},
+   "input_sha256": "3cb778bb369421c319b1ced7ea7609ed2942298553623cd1d8c8aac6d6279db3",
+   "name": "cwe-counterfactual",
+   "note": "SYNTHETIC false claims (label=false), each linked to the real atom that refutes it",
+   "out": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz",
+   "records_in": 984,
+   "records_out": 984,
+   "sha256": "bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a",
+   "status": "BUILT",
+   "task": "counterfactual"
+  },
+  "google-eng-practices": {
+   "bytes": 25903,
+   "excluded": {},
+   "input_sha256": "55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864",
+   "name": "google-eng-practices",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/google-eng-practices.jsonl.gz",
+   "records_in": 14,
+   "records_out": 14,
+   "sha256": "df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "google-styleguide": {
+   "bytes": 427847,
+   "excluded": {},
+   "input_sha256": "31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c",
+   "name": "google-styleguide",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/google-styleguide.jsonl.gz",
+   "records_in": 22,
+   "records_out": 22,
+   "sha256": "ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "mcp-registry-tools": {
+   "bytes": 0,
+   "excluded": {},
+   "input_sha256": null,
+   "name": "mcp-registry-tools",
+   "note": "licence not proven (Registry entries describe third-party servers; the API returns no licence per entry and no licence for the listing as a whole.); input also not in this checkout",
+   "out": null,
+   "records_in": 0,
+   "records_out": 0,
+   "sha256": null,
+   "status": "QUARANTINED_LICENCE",
+   "task": "tool-calling"
+  },
+  "mcp-spec": {
+   "bytes": 1710322,
+   "excluded": {},
+   "input_sha256": "f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d",
+   "name": "mcp-spec",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/mcp-spec.jsonl.gz",
+   "records_in": 367,
+   "records_out": 367,
+   "sha256": "f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "nebius-swe-rebench-traj": {
+   "bytes": 0,
+   "excluded": {},
+   "input_sha256": null,
+   "name": "nebius-swe-rebench-traj",
+   "note": "input not present in this checkout (Tier-2 store of an earlier session) or an LFS pointer; regenerate with `pure-data export` then rerun `pure-data approve`",
+   "out": null,
+   "records_in": 0,
+   "records_out": 0,
+   "sha256": null,
+   "status": "MISSING_INPUT",
+   "task": "agent"
+  },
+  "nvidia-open-swe-traces": {
+   "bytes": 1814175179,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 121
+   },
+   "input_sha256": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
+   "name": "nvidia-open-swe-traces",
+   "note": "records with a tool schema and assistant tool calls; also usable for agent training",
+   "out": "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz",
+   "records_in": 28831,
+   "records_out": 28710,
+   "sha256": "0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6",
+   "status": "SKIPPED_UNCHANGED",
+   "task": "tool-calling"
+  },
+  "nvidia-swe-hero": {
+   "bytes": 1209624813,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 287
+   },
+   "input_sha256": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
+   "name": "nvidia-swe-hero",
+   "note": "",
+   "out": "training/approved/agent/nvidia-swe-hero.jsonl.gz",
+   "records_in": 34147,
+   "records_out": 33860,
+   "sha256": "acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697",
+   "status": "SKIPPED_UNCHANGED",
+   "task": "agent"
+  },
+  "opentelemetry-docs": {
+   "bytes": 42924,
+   "excluded": {},
+   "input_sha256": "ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247",
+   "name": "opentelemetry-docs",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/opentelemetry-docs.jsonl.gz",
+   "records_in": 20,
+   "records_out": 20,
+   "sha256": "a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "owasp-asvs": {
+   "bytes": 81522,
+   "excluded": {},
+   "input_sha256": "a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091",
+   "name": "owasp-asvs",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/owasp-asvs.jsonl.gz",
+   "records_in": 27,
+   "records_out": 27,
+   "sha256": "f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "owasp-cheatsheets": {
+   "bytes": 886633,
+   "excluded": {},
+   "input_sha256": "86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64",
+   "name": "owasp-cheatsheets",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/owasp-cheatsheets.jsonl.gz",
+   "records_in": 141,
+   "records_out": 141,
+   "sha256": "965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "rust-book": {
+   "bytes": 368402,
+   "excluded": {},
+   "input_sha256": "2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c",
+   "name": "rust-book",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/rust-book.jsonl.gz",
+   "records_in": 111,
+   "records_out": 111,
+   "sha256": "610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "rust-reference": {
+   "bytes": 320847,
+   "excluded": {},
+   "input_sha256": "b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944",
+   "name": "rust-reference",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/rust-reference.jsonl.gz",
+   "records_in": 116,
+   "records_out": 116,
+   "sha256": "b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf",
+   "status": "BUILT",
+   "task": "pretraining"
+  },
+  "swe-gym-openhands-sft": {
+   "bytes": 6752709,
+   "excluded": {
+    "EVAL_OVERLAP_SUSPECTED": 7
+   },
+   "input_sha256": "d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9",
+   "name": "swe-gym-openhands-sft",
+   "note": "",
+   "out": "training/approved/agent/swe-gym-openhands-sft.jsonl.gz",
+   "records_in": 490,
+   "records_out": 483,
+   "sha256": "a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d",
+   "status": "BUILT",
+   "task": "agent"
+  },
+  "swe-gym-sampled": {
+   "bytes": 0,
+   "excluded": {},
+   "input_sha256": null,
+   "name": "swe-gym-sampled",
+   "note": "licence not proven (HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03)); input also not in this checkout",
+   "out": null,
+   "records_in": 0,
+   "records_out": 0,
+   "sha256": null,
+   "status": "QUARANTINED_LICENCE",
+   "task": "agent"
+  },
+  "swe-gym-verifier": {
+   "bytes": 0,
+   "excluded": {},
+   "input_sha256": null,
+   "name": "swe-gym-verifier",
+   "note": "licence not proven (HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03)); input also not in this checkout",
+   "out": null,
+   "records_in": 0,
+   "records_out": 0,
+   "sha256": null,
+   "status": "QUARANTINED_LICENCE",
+   "task": "agent"
+  },
+  "twelve-factor": {
+   "bytes": 13067,
+   "excluded": {},
+   "input_sha256": "7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3",
+   "name": "twelve-factor",
+   "note": "documents for continued pre-training",
+   "out": "training/approved/pretraining/twelve-factor.jsonl.gz",
+   "records_in": 15,
+   "records_out": 15,
+   "sha256": "5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b",
+   "status": "BUILT",
+   "task": "pretraining"
+  }
+ }
+}

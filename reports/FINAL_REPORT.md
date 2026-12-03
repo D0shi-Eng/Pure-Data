@@ -1,6 +1,6 @@
 # Pure-Data — Final Report
 
-Generated: 2026-12-03T18:29:30+00:00 · Project status: **INCOMPLETE**
+Generated: 2026-12-03T21:42:20+00:00 · Project status: **INCOMPLETE**
 
 All figures are read from `manifests/*.json` and `reports/*.json` by `pure_data.reporting.final`.
 
@@ -9,15 +9,149 @@ All figures are read from `manifests/*.json` and `reports/*.json` by `pure_data.
 | Metric | Value |
 |---|---|
 | Sources required | 189 |
-| Complete (DOWNLOADED/VERIFIED) | 140 |
-| Verified | 139 |
-| Bytes downloaded (Tier 2) | 34.0 GiB |
-| Download status | {'DOWNLOADED': 140, 'FAILED': 24, 'PARTIAL': 14, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2} |
-| Verification status | {'VERIFIED': 139, 'FAILED': 27, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 6, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2} |
-| Exports published via git / LFS / kept in Tier 2 | 32 / 4 / 20 |
-| Published bytes by route | {'git': 88561831, 'lfs': 3615930967, 'tier2': 10221475314} |
+| Complete (DOWNLOADED/VERIFIED) | 145 |
+| Verified | 145 |
+| Bytes downloaded (Tier 2) | 35.6 GiB |
+| Download status | {'DOWNLOADED': 145, 'FAILED': 20, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2} |
+| Verification status | {'VERIFIED': 145, 'FAILED': 20, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2} |
+| Exports published via git / LFS / kept in Tier 2 | 74 / 7 / 3 |
+| Published bytes by route | {'git': 117949561, 'lfs': 5991374561, 'tier2': 1209685177} |
 
-## Deduplication
+## Correction of the previous report
+
+The previous summary said 6 gates were PARTIAL while its own table listed 7 PARTIAL and 5 PASS. The table was right; the prose count was typed by hand. Counts are now computed from the gate rows (`gate_tally`, tested in tests/unit/test_final_report.py).
+
+## Approved training sets (`training/approved/`)
+
+| Job | Task | Status | In | Approved | Withheld (reason: n) | Bytes | SHA-256 |
+|---|---|---|---|---|---|---|---|
+| `nebius-swe-rebench-traj` | agent | MISSING_INPUT | 0 | 0 | — | — | — |
+| `nvidia-swe-hero` | agent | SKIPPED_UNCHANGED | 34147 | 33860 | EVAL_OVERLAP_SUSPECTED: 287 | 1209624813 | acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697 |
+| `swe-gym-openhands-sft` | agent | BUILT | 490 | 483 | EVAL_OVERLAP_SUSPECTED: 7 | 6752709 | a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d |
+| `swe-gym-sampled` | agent | QUARANTINED_LICENCE | 0 | 0 | — | — | — |
+| `swe-gym-verifier` | agent | QUARANTINED_LICENCE | 0 | 0 | — | — | — |
+| `codata-counterfactual` | counterfactual | QUARANTINED_LICENCE | 0 | 0 | — | — | — |
+| `cwe-counterfactual` | counterfactual | BUILT | 984 | 984 | — | 58070 | bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a |
+| `codata-atoms` | knowledge-atoms | QUARANTINED_LICENCE | 355 | 0 | LICENSE_UNPROVEN: 355 | — | — |
+| `cwe-atoms` | knowledge-atoms | BUILT | 7309 | 7308 | EXACT_DUPLICATE_SAME_VERSION: 1 | 755039 | 4b17e64f3bbcce8256f08bf1ea4ac040f635443eaf2db5fe61288a95f233d93c |
+| `cpython` | pretraining | BUILT | 557 | 548 | EVAL_OVERLAP_SUSPECTED: 9 | 3683802 | d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9 |
+| `google-eng-practices` | pretraining | BUILT | 14 | 14 | — | 25903 | df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25 |
+| `google-styleguide` | pretraining | BUILT | 22 | 22 | — | 427847 | ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc |
+| `mcp-spec` | pretraining | BUILT | 367 | 367 | — | 1710322 | f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639 |
+| `opentelemetry-docs` | pretraining | BUILT | 20 | 20 | — | 42924 | a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672 |
+| `owasp-asvs` | pretraining | BUILT | 27 | 27 | — | 81522 | f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39 |
+| `owasp-cheatsheets` | pretraining | BUILT | 141 | 141 | — | 886633 | 965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218 |
+| `rust-book` | pretraining | BUILT | 111 | 111 | — | 368402 | 610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5 |
+| `rust-reference` | pretraining | BUILT | 116 | 116 | — | 320847 | b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf |
+| `twelve-factor` | pretraining | BUILT | 15 | 15 | — | 13067 | 5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b |
+| `commitpackft-chat` | sft | SKIPPED_UNCHANGED | 701788 | 686500 | EVAL_OVERLAP_SUSPECTED: 29, EXACT_DUPLICATE_SAME_VERSION: 15259 | 238285266 | a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e |
+| `commitpackft-instruction` | sft | SKIPPED_UNCHANGED | 701788 | 686500 | EVAL_OVERLAP_SUSPECTED: 29, EXACT_DUPLICATE_SAME_VERSION: 15259 | 322983149 | 804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a |
+| `mcp-registry-tools` | tool-calling | QUARANTINED_LICENCE | 0 | 0 | — | — | — |
+| `nvidia-open-swe-traces` | tool-calling | SKIPPED_UNCHANGED | 28831 | 28710 | EVAL_OVERLAP_SUSPECTED: 121 | 1814175179 | 0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6 |
+
+Total approved records: **1445726**. Ledgers of withheld ids (no content): `training/quarantine/`. `MISSING_INPUT` = the normalized export lived only in the previous session's local store; it is regenerated by `pure-data export` + `pure-data approve`.
+
+## Decontamination review
+
+Flag entries: 1049 (1047 unique ids). Classes: {'SAME_INSTANCE': 0, 'EXACT_OR_NEAR': 0, 'SAME_REPO_OVERLAP': 6, 'STRONG_NGRAM': 5, 'WEAK_NGRAM': 1038}. Hit methods: {'13-gram': 1689}. Decision: all suspects withheld from training/approved; cleared by human review: 0. Details: `reports/decontamination/review.json(l)`.
+
+## Near-duplicate review (234 pairs)
+
+{'SAME_DOCUMENT_DIFFERENT_SPEC_VERSION': 159, 'DIFFERENT_DOCUMENT_DIFFERENT_VERSION': 75}; kept 234, removed 0. All 234 pairs are mcp-spec pages of different specification versions (dated directories). Version is part of meaning, so every record is kept; the approval engine keys exact duplicates on content + version and removed none of them. Exact duplicates removed by the approval engine are only records identical in every field except id/provenance *and* in version: CWE atoms 1 (the Mitigation element appears twice, byte-identical, in CWE-1427 of cwec_v5.0.xml), commitpackft 15,259 per view. 168 former CWE 'duplicates' were relations under different views and mitigations with different phase/strategy: the exporter now keeps those attributes as `conditions` and all 168 are kept.
+
+## Licence evidence
+
+| Source | Verdict | Licence | Evidence |
+|---|---|---|---|
+| `commitpackft` | PROVEN | mit | Hugging Face API cardData.license = 'mit' for datasets/bigcode/commitpackft at sha fc56fe33c030c6daa414c2b112c932b8eed085e6 (checked 2026-12-03) |
+| `cpython` | PROVEN | PSF-2.0 | 2026-12-03T15:22:44+00:00 licence PSF-2.0 identified from local file LICENSE at revision 18be993e07281707b549c9e933700b6931d77d59 (publisher API unavailable) |
+| `google-eng-practices` | PROVEN | CC-BY-3.0 | 2026-12-03T15:22:44+00:00 licence CC-BY-3.0 identified from local file LICENSE at revision 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c (publisher API unavailable) |
+| `google-styleguide` | PROVEN | CC-BY-3.0 | 2026-12-03T15:22:44+00:00 licence CC-BY-3.0 identified from local file LICENSE at revision 8d6165bd9ae44050c99c5f093d51d8e4a29491a1 (publisher API unavailable) |
+| `gsm8k` | PROVEN | MIT | LICENSE at the pinned revision 3101c7d is the MIT License (fetched 2026-12-03). Evaluation only: never in training/approved. |
+| `humaneval` | PROVEN | MIT | LICENSE at the pinned revision b9453e8 is the MIT License (fetched 2026-12-03). Evaluation only: never in training/approved. |
+| `ifeval` | PROVEN | Apache-2.0 | Repository root LICENSE at the pinned revision d1d2e909 is the Apache License 2.0 (fetched 2026-12-03); instruction_following_eval/ has no own LICENSE (HTTP 404), so the repository licence applies |
+| `mcp-registry` | UNPROVEN | — | Registry entries describe third-party servers; the API returns no licence per entry and no licence for the listing as a whole. |
+| `mcp-spec` | PROVEN | Apache-2.0 | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b (publisher API unavailable) |
+| `mitre-cwe` | PROVEN | CWE Terms of Use (MITRE) | Fetched 2026-12-03: 'The MITRE Corporation hereby grants you a non-exclusive, royalty-free license to use CWE for research, development, and commercial purposes. Any copy you make for such purposes is authorized on the condition that you reproduce MITRE's copy |
+| `nebius-swe-rebench-traj` | PROVEN | cc-by-4.0 | Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nebius/SWE-rebench-openhands-trajectories at sha 35455389ab51bf5e2306bfd436ef72d0f98bf882 (checked 2026-12-03) |
+| `nist-codata` | UNPROVEN | — | physics.nist.gov/cuu/Constants links its terms to www.nist.gov/pml/database-disclaimer; www.nist.gov is blocked by this session's egress policy (2026-12-03). NIST Standard Reference Data can be protected under the Standard Reference Data Act (15 U.S.C. 290e),  |
+| `nvidia-open-swe-traces` | PROVEN | cc-by-4.0 | Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nvidia/Open-SWE-Traces at sha 4fa4c2ae9afc6b397bc50391d43450c79993c138 (checked 2026-12-03) |
+| `nvidia-swe-hero` | PROVEN | cc-by-4.0 | Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nvidia/SWE-Hero-openhands-trajectories at sha 150bc119e52c647216fce285fd801f16b6fd745b (checked 2026-12-03) |
+| `opentelemetry-docs` | PROVEN | CC-BY-4.0 | 2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 9cbfc975ad96803e66c7e29553441819c255cd38 (publisher API unavailable) |
+| `owasp-asvs` | PROVEN | CC-BY-SA-4.0 | 2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file LICENSE.md at revision 621f8e2cce5c2eabaf626d4f3608585938fa1831 (publisher API unavailable) |
+| `owasp-cheatsheets` | PROVEN | CC-BY-SA-4.0 | 2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file LICENSE.md at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe (publisher API unavailable) |
+| `rust-book` | PROVEN | Apache-2.0 | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file COPYRIGHT at revision c976903459e37407cfa6964530ea3469957b3549 (publisher API unavailable) |
+| `rust-reference` | PROVEN | Apache-2.0 | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE-APACHE at revision c4b085f522ff985974ce663697f9b2049bb93891 (publisher API unavailable) |
+| `swe-bench-verified` | UNPROVEN | — | HF API cardData.license = null, README has no licence mention (checked 2026-12-03); used only as a local decontamination reference, never published |
+| `swe-gym` | PROVEN | mit | manifest licence 'mit' recorded from the dataset card at the pinned revision |
+| `swe-gym-openhands-sft` | PROVEN | mit | Hugging Face API cardData.license = 'mit' for datasets/SWE-Gym/OpenHands-SFT-Trajectories at sha 4aaa5a4a4b5861f4799d2336908760c190ac3b17 (checked 2026-12-03) |
+| `swe-gym-raw` | UNPROVEN | — | HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03) |
+| `swe-gym-sampled` | UNPROVEN | — | HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03) |
+| `swe-gym-verifier` | UNPROVEN | — | HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03) |
+| `twelve-factor` | PROVEN | MIT | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 5d2c4da9b8886d5284000c273fac40cacc4f31a1 (publisher API unavailable) |
+
+## Training readiness (no model trained)
+
+Tokenizer: Qwen/Qwen2.5-0.5B-Instruct tokenizer.json @ 7ae557604adf67be50417f59c2c2f167def9a775 (apache-2.0). LoRA/QLoRA consume the SFT data unchanged; their gates equal the SFT data gate. PASS means: full-pass schema valid, isolated, licensed, tokenizable, and real batches collate. It is not a training result.
+
+| File | Records | Schema errors | Isolation violations | No licence | Tool-call errors | Batches collated | Tokens p50/p90/p99/max | Ready |
+|---|---|---|---|---|---|---|---|---|
+| `training/approved/agent/nvidia-swe-hero.jsonl.gz` | 33860 | 0 | 0 | 0 | 0 | 4 | 47116/70749/101423/179579 | True |
+| `training/approved/agent/swe-gym-openhands-sft.jsonl.gz` | 483 | 0 | 0 | 0 | 0 | 4 | 15979/25183/62776/66954 | True |
+| `training/approved/counterfactual/cwe.counterfactual.jsonl.gz` | 984 | 0 | 0 | 0 | 0 | 4 | 42/46/49/49 | True |
+| `training/approved/knowledge-atoms/cwe.atoms.jsonl.gz` | 7308 | 0 | 0 | 0 | 0 | 4 | 26/58/205/232 | True |
+| `training/approved/pretraining/cpython.jsonl.gz` | 548 | 0 | 0 | 0 | 0 | 4 | 2882/5958/52375/57533 | True |
+| `training/approved/pretraining/google-eng-practices.jsonl.gz` | 14 | 0 | 0 | 0 | 0 | 1 | 349/349/349/349 | True |
+| `training/approved/pretraining/google-styleguide.jsonl.gz` | 22 | 0 | 0 | 0 | 0 | 2 | 626/626/626/626 | True |
+| `training/approved/pretraining/mcp-spec.jsonl.gz` | 367 | 0 | 0 | 0 | 0 | 4 | 2017/4786/9679/10223 | True |
+| `training/approved/pretraining/opentelemetry-docs.jsonl.gz` | 20 | 0 | 0 | 0 | 0 | 2 | 65/65/65/65 | True |
+| `training/approved/pretraining/owasp-asvs.jsonl.gz` | 27 | 0 | 0 | 0 | 0 | 3 | 519/519/519/519 | True |
+| `training/approved/pretraining/owasp-cheatsheets.jsonl.gz` | 141 | 0 | 0 | 0 | 0 | 4 | 1635/4963/5711/5795 | True |
+| `training/approved/pretraining/rust-book.jsonl.gz` | 111 | 0 | 0 | 0 | 0 | 4 | 2377/5773/6537/6622 | True |
+| `training/approved/pretraining/rust-reference.jsonl.gz` | 116 | 0 | 0 | 0 | 0 | 4 | 1380/6836/8063/8200 | True |
+| `training/approved/pretraining/twelve-factor.jsonl.gz` | 15 | 0 | 0 | 0 | 0 | 1 | 463/463/463/463 | True |
+| `training/approved/sft/commitpackft.chat.jsonl.gz` | 686500 | 0 | 0 | 0 | 0 | 4 | 421/687/801/927 | True |
+| `training/approved/sft/commitpackft.instruction.jsonl.gz` | 686500 | 0 | 0 | 0 | 0 | 4 | 419/685/799/925 | True |
+| `training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz` | 28710 | 0 | 0 | 0 | 0 | 4 | 33797/78654/131137/179239 | True |
+
+Gates: {'SFT': 'PASS', 'LoRA': 'PASS', 'QLoRA': 'PASS', 'Counterfactual': 'PASS', 'Tool-Calling': 'PASS', 'Agent': 'PASS', 'Knowledge-Atoms': 'PASS', 'Continued-Pretraining': 'PASS', 'ANA-ECC_v0.3': 'BLOCKED: specification not available to this session (ana-ecc/spec/README.md)', 'ANA-ECC_v0.4': 'BLOCKED: specification not available to this session (ana-ecc/spec/README.md)'}
+
+- Caveat `training/approved/agent/nvidia-swe-hero.jsonl.gz`: 88.6% of sampled records exceed 32,768 tokens (p50 47116); train with long context or split into turn windows — plain truncation drops supervised turns
+- Caveat `training/approved/agent/swe-gym-openhands-sft.jsonl.gz`: 10.0% of sampled records exceed 32,768 tokens (p50 15979); train with long context or split into turn windows — plain truncation drops supervised turns
+- Caveat `training/approved/pretraining/cpython.jsonl.gz`: 9.1% of sampled records exceed 32,768 tokens (p50 2882); train with long context or split into turn windows — plain truncation drops supervised turns
+- Caveat `training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz`: 53.7% of sampled records exceed 32,768 tokens (p50 33797); train with long context or split into turn windows — plain truncation drops supervised turns
+
+## ANA-ECC v0.3 / v0.4
+
+NOT CLAIMED. Every component below is BLOCKED_NO_SPEC until the v0.3/v0.4 papers are placed in ana-ecc/spec/.
+
+| Component | Conformance | Pure-Data today |
+|---|---|---|
+| Knowledge Blocks | BLOCKED_NO_SPEC | PRECURSOR: atom.block + B<nn> registry (normalization/atoms.py BLOCKS); Pure-Data's own numbering |
+| Knowledge Cells | BLOCKED_NO_SPEC | PRECURSOR: atom.cell + C<nn> in atom_id; Pure-Data's own |
+| Stem Cells | BLOCKED_NO_SPEC | PRECURSOR: atom.stem_cell + S<nn> in atom_id; Pure-Data uses it as a fact-kind group, ANA-ECC semantics unknown |
+| Addressable Knowledge Atoms | BLOCKED_NO_SPEC | PRECURSOR: atom_id B.C.S.A, deterministic append-only allocation, sha256 seal |
+| Hierarchical Routing | BLOCKED_NO_SPEC | NONE: no routing metadata exists; the routing function/keys are defined only in the papers |
+| Positive Atoms | BLOCKED_NO_SPEC | PRECURSOR: status=active atoms with source_verified=true are true claims; polarity field not defined |
+| Negative Atoms | BLOCKED_NO_SPEC | PRECURSOR: training/approved/counterfactual records are false claims (label=false) linked to the refuting atom; not encoded as atoms |
+| Empty Atomic Slots | BLOCKED_NO_SPEC | NONE: no slot reservation exists |
+| DBAM | BLOCKED_NO_SPEC | NONE: acronym not defined anywhere available to this session |
+| K-DNA | BLOCKED_NO_SPEC | NONE: not defined anywhere available to this session |
+| KDAC | BLOCKED_NO_SPEC | NONE: not defined anywhere available to this session |
+| AADC | BLOCKED_NO_SPEC | NONE: not defined anywhere available to this session |
+| Knowledge Provenance | BLOCKED_NO_SPEC | PRECURSOR: source_id/url/revision/licence/location/provenance_type on every atom and record |
+| Knowledge Versioning | BLOCKED_NO_SPEC | PRECURSOR: atom.version (1, or 2 when conditions were added); no version chain/parent pointer |
+| Verification Rings | BLOCKED_NO_SPEC | PRECURSOR: single-level verification object {source_verified,test_executed,test_passed,evidence}; ring structure unknown |
+| Repair Transactions | BLOCKED_NO_SPEC | NONE: no transaction log |
+| Migration and Reactivation | BLOCKED_NO_SPEC | PRECURSOR: status enum includes dormant/quarantine/active; no migration records |
+| Rollback | BLOCKED_NO_SPEC | NONE: no rollback log (git history only) |
+| Counterfactual Training | BLOCKED_NO_SPEC | PRECURSOR: training/approved/counterfactual/cwe.counterfactual.jsonl.gz (984 synthetic false claims) |
+| KEI and Leak evaluation | BLOCKED_NO_SPEC | NONE: KEI metric definition and leak protocol are in the papers only |
+| Knowledge and Skill Retention | BLOCKED_NO_SPEC | NONE: no retention probe sets |
+
+Search log: 2026-12-03: no file attached to the session (/mnt/user-data/uploads, /mnt/attach empty); 2026-12-03: Google Drive connector failed (auth server does not support dynamic client registration); 2026-12-03: git history of D0shi-Eng/Pure-Data (all branches): no ANA-ECC paper; 2026-12-03: public web search for ANA-ECC/DBAM/K-DNA/KDAC/AADC: no matching specification
+
+## Deduplication (previous session, normalized exports)
 
 ```json
 {
@@ -46,9 +180,13 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
  "SFT": "PASS",
  "LoRA": "PASS",
  "QLoRA": "PASS",
- "knowledge_atoms_schema": "PASS",
- "ANA-ECC_v0.3": "BLOCKED: no v0.3 specification available to validate against",
- "ANA-ECC_v0.4": "BLOCKED: no v0.4 specification available to validate against"
+ "Counterfactual": "PASS",
+ "Tool-Calling": "PASS",
+ "Agent": "PASS",
+ "Knowledge-Atoms": "PASS",
+ "Continued-Pretraining": "PASS",
+ "ANA-ECC_v0.3": "BLOCKED: specification not available to this session (ana-ecc/spec/README.md)",
+ "ANA-ECC_v0.4": "BLOCKED: specification not available to this session (ana-ecc/spec/README.md)"
 }
 ```
 
@@ -71,81 +209,111 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 
 ## Acceptance gates
 
+Gate tally (computed from the table below): PASS 7, PARTIAL 4, BLOCKED 1 (of 12)
+
 | Gate | Name | Status | Evidence |
 |---|---|---|---|
 | GATE 01 | Source Discovery | **PASS** | 189 sources registered in DATA_SOURCES.json with one manifest each; 13 categories (tests/unit/test_registry.py, test_manifest.py). |
-| GATE 02 | Actual Acquisition | **PARTIAL** | 140/189 complete, 34.0 GiB downloaded; statuses {'DOWNLOADED': 140, 'FAILED': 24, 'PARTIAL': 14, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2}. Incomplete sources are listed with causes below. |
-| GATE 03 | Data Integrity | **PARTIAL** | verification {'VERIFIED': 139, 'FAILED': 27, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 6, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2}; audit: 154 sources, 0 without data, 56 LFS pointer files in raw, 0 corrupt exports of 28. |
-| GATE 04 | Provenance and Licensing | **PARTIAL** | 1646847 exported records: missing provenance 0, missing revision 0, missing licence 5861; per-source licences in reports/LICENSE_REPORT.md. |
+| GATE 02 | Actual Acquisition | **PARTIAL** | 145/189 complete; statuses {'DOWNLOADED': 145, 'FAILED': 20, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2}. Each incomplete source has its root cause and owner action in the per-source table (egress policy, gated datasets, storage, publisher refusal). |
+| GATE 03 | Data Integrity | **PARTIAL** | verification {'VERIFIED': 145, 'FAILED': 20, 'PARTIAL': 13, 'ACCESS_RESTRICTED': 7, 'LICENSE_RESTRICTED': 2, 'STORAGE_BLOCKED': 2} (FAILED = sources never downloaded because the host is blocked; no downloaded source fails verification). Upstream LFS pointers in raw: 56 (autogen 51, kotlin 5: LFS API refused by the session proxy). Published LFS objects: sha256 == oid for all 4 (git lfs fsck OK). |
+| GATE 04 | Provenance and Licensing | **PASS** | approved records without licence: 0 (full pass, reports/readiness.json); every approved source has a PROVEN verdict with evidence in config/licence_evidence.json; unproven sources withheld from training and publication: mcp-registry, nist-codata, swe-bench-verified, swe-gym-raw, swe-gym-sampled, swe-gym-verifier (355 records quarantined here; the rest are not in this checkout). The former 5,861 licence-less records were mcp-registry 5,000 (withheld), codata counterfactual 320 (withheld) and IFEval 541 (licence now proven: Apache-2.0). |
 | GATE 05 | Data Classification | **PASS** | every source carries category, role and provenance class: {'01-real-source-code': 5, '02-software-engineering': 8, '03-language-documentation': 40, '04-clean-code-architecture': 13, '05-agent-training-datasets': 8, '06-agent-frameworks': 10, '07-mcp-tool-calling': 15, '08-complex-systems': 18, '09-cybersecurity': 12, '10-mathematics-logic': 12, '11-ai-ml-engineering': 19, '12-scientific-general-knowledge': 14, '13-evaluation-benchmarks': 15} |
-| GATE 06 | Training Isolation | **PARTIAL** | evaluation exports only under evaluation/, synthetic only under counterfactual/ (tests/data_integrity); decontamination: 1049 of 1552075 training records flagged against 20108 eval items (reports/decontamination/). |
-| GATE 07 | ANA-ECC Compatibility | **PARTIAL** | atom schema + exporters tested (PASS); v0.3: BLOCKED: no v0.3 specification available to validate against; v0.4: BLOCKED: no v0.4 specification available to validate against. |
-| GATE 08 | Visual Identity | **PARTIAL** | files created: {'banner.png': True, 'social-preview.png': True, 'logo.png': True, 'logo.svg': True, 'architecture.svg': True}. Repository social-preview/description could not be set: the session proxy refuses repository-settings writes (must be set by the owner in Settings). |
-| GATE 09 | Bilingual Documentation | **PASS** | README.md and README_AR.md generated with all 26 sections and EN/AR badges linking to each other. |
-| GATE 10 | Actual Upload | **PASS** | remote check: 36 of 36 published files verified on GitHub (git blobs by sha, LFS objects by oid via LFS batch API); local HEAD == remote HEAD: True. |
+| GATE 06 | Training Isolation | **PASS** | 1049 flag entries (1047 unique ids) against 20108 eval items + 500 SWE-bench Verified instance ids; review classes {'SAME_INSTANCE': 0, 'EXACT_OR_NEAR': 0, 'SAME_REPO_OVERLAP': 6, 'STRONG_NGRAM': 5, 'WEAK_NGRAM': 1038}; all withheld (482 records withheld in this checkout's approved builds); violations found by the full readiness pass over training/approved: 0. Raw/staging data untouched. |
+| GATE 07 | ANA-ECC Compatibility | **BLOCKED** | 21/21 required components BLOCKED_NO_SPEC: the v0.3/v0.4 papers were not available (not attached, Drive connector failed, not in git, not public). No conformance is claimed (tests/data_integrity/test_ana_ecc_claims.py). Atom schema/approved atoms: PASS. |
+| GATE 08 | Visual Identity | **PARTIAL** | asset files present: {'banner.png': True, 'social-preview.png': True, 'logo.png': True, 'logo.svg': True, 'architecture.svg': True}; README images/links checked by tests/unit/test_readme.py. Live repo (reports/repo_settings.json): description set=True, 15 topics. Social preview: NOT VERIFIABLE/SETTABLE via REST API (GitHub exposes no endpoint); owner step: Settings -> General -> Social preview -> Edit -> Upload assets/social-preview.png (1280x640). |
+| GATE 09 | Bilingual Documentation | **PASS** | README.md and README_AR.md generated from evidence, 26 sections each, EN/AR badges link to each other (tests/unit/test_readme.py). |
+| GATE 10 | Actual Upload | **PASS** | remote check on branch claude/beautiful-mendel-wadiqf: 36 of 36 published files verified on GitHub (git blob sha / LFS oid on the LFS server); local HEAD == remote HEAD: True. |
 | GATE 11 | Testing and CI | **PASS** | local: 58 passed in 149.64s (0:02:29); GitHub Actions on pushed HEAD: success. |
-| GATE 12 | Final Audit | **PARTIAL** | every claim in this report is generated from manifests/ and reports/*.json; gates not PASS are listed above with their blocking cause. |
+| GATE 12 | Final Audit | **PARTIAL** | every figure in this report is generated from manifests/, config/ and reports/*.json; the gate tally is computed from this table; gates not PASS are listed with their blocking cause. |
 
 ## Exports
 
 | File | Route | Bytes | SHA-256 | Source | Licence | Reason |
 |---|---|---|---|---|---|---|
-| `ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz` | git | 28741 | c29f7c774633ab64cedb4c214822cbc6965c8ccf4a2cf7509b5f299d4c67cac2 | nist-codata | NIST (US Government work) | <= 50 MB (GitHub blob warning threshold) |
-| `ana-ecc/knowledge-atoms/codata.atoms.parquet` | git | 31623 | f3bc49c05ef938d5957b58779b00e1b16d20a7d2a45ea6f4ff0a7b610803521d | nist-codata | NIST (US Government work) | <= 50 MB (GitHub blob warning threshold) |
-| `ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz` | git | 726048 | 4ca65db7003fd8705472b77fb2b7b37abfbfb5e2783589cb037673c3b10242d3 | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
-| `ana-ecc/knowledge-atoms/cwe.atoms.parquet` | git | 516713 | 5fb4c08199b3b44b7feeedf7090fc39318ceff720b98912a427cf83effe34461 | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
-| `datasets/02-software-engineering/software-patches/swe-gym-raw.linked.jsonl.gz` | tier2 | 448798040 | — | swe-gym-raw | unspecified-on-card | licence not cleared for redistribution |
-| `datasets/02-software-engineering/software-patches/swe-gym-raw.linked.parquet` | tier2 | 434080236 | — | swe-gym-raw | unspecified-on-card | licence not cleared for redistribution |
+| `ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz` | git | 755057 | 3cb778bb369421c319b1ced7ea7609ed2942298553623cd1d8c8aac6d6279db3 | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
+| `ana-ecc/knowledge-atoms/cwe.atoms.parquet` | git | 532809 | e5c6770bbfc1edb49346d89d38f69139c389d94be7e300e73158202d795814ff | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
 | `datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz` | git | 22384337 | bb75e4671314ad1425d1b329849b09e0a43f1539ccf7afdae4bcb8d73fb23ed2 | swe-gym | mit | <= 50 MB (GitHub blob warning threshold) |
 | `datasets/02-software-engineering/software-patches/swe-gym.linked.parquet` | git | 25366220 | 0f0c5a2ad62ebf611d0e5cdb52b3c6b02f26232cd9479f6e37f6ec7ca932df23 | swe-gym | mit | <= 50 MB (GitHub blob warning threshold) |
 | `evaluation/coding/humaneval/normalized/items.jsonl.gz` | git | 49919 | 5dfc94e633a72b742ca17eee48a011009ffc3fb30bed961d5bccc5b515296563 | humaneval | MIT | <= 50 MB (GitHub blob warning threshold) |
 | `evaluation/coding/humaneval/normalized/items.parquet` | git | 89577 | 0d0cf5cdf7c1c24d0b5bf8920e0430714eba2b99c18b604a8ec124c44725e599 | humaneval | MIT | <= 50 MB (GitHub blob warning threshold) |
 | `evaluation/mathematics/gsm8k/normalized/items.jsonl.gz` | git | 4540716 | a8a15dbe6dc6198a7c7bdc45ae1925e46642daf1d0d35d821fbf80ba2f6bba06 | gsm8k | MIT | <= 50 MB (GitHub blob warning threshold) |
 | `evaluation/mathematics/gsm8k/normalized/items.parquet` | git | 6583502 | eed3f7efa927bd76005106a51cd8a3cc518c1659f6f912bc172433b5fdc20a46 | gsm8k | MIT | <= 50 MB (GitHub blob warning threshold) |
-| `evaluation/reasoning/ifeval/normalized/items.jsonl.gz` | tier2 | 62740 | — | ifeval | — | licence not cleared for redistribution |
-| `evaluation/reasoning/ifeval/normalized/items.parquet` | tier2 | 107649 | — | ifeval | — | licence not cleared for redistribution |
-| `evaluation/software-engineering/swe-bench-verified/normalized/items.jsonl.gz` | tier2 | 1423984 | — | swe-bench-verified | unspecified-on-card | licence not cleared for redistribution |
-| `evaluation/software-engineering/swe-bench-verified/normalized/items.parquet` | tier2 | 1629171 | — | swe-bench-verified | unspecified-on-card | licence not cleared for redistribution |
-| `training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz` | tier2 | 3041738059 | — | nebius-swe-rebench-traj | cc-by-4.0 | > 2 GB Git LFS per-file limit (GitHub Free) |
-| `training/agent-trajectories/nebius-swe-rebench-traj.parquet` | tier2 | 2298946374 | — | nebius-swe-rebench-traj | cc-by-4.0 | > 2 GB Git LFS per-file limit (GitHub Free) |
-| `training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz` | lfs | 1822442350 | 10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5 | nvidia-open-swe-traces | cc-by-4.0 | 50 MB-2 GB: Git LFS within included quota |
-| `training/agent-trajectories/nvidia-open-swe-traces.parquet` | tier2 | 1925370397 | — | nvidia-open-swe-traces | cc-by-4.0 | LFS budget 3529 MB would be exceeded (used 3448 MB) |
-| `training/agent-trajectories/nvidia-swe-hero.jsonl.gz` | lfs | 1219146979 | a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b | nvidia-swe-hero | cc-by-4.0 | 50 MB-2 GB: Git LFS within included quota |
-| `training/agent-trajectories/nvidia-swe-hero.parquet` | tier2 | 1054610931 | — | nvidia-swe-hero | cc-by-4.0 | LFS budget 3529 MB would be exceeded (used 3448 MB) |
-| `training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz` | git | 6840620 | d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9 | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
-| `training/agent-trajectories/swe-gym-openhands-sft.parquet` | git | 5612124 | f7bffbb598c9705a40f27e2600856f8da2a8da583b05783e4f479ccdb572d78d | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
-| `training/agent-trajectories/swe-gym-sampled.jsonl.gz` | tier2 | 78155949 | — | swe-gym-sampled | unspecified-on-card | licence not cleared for redistribution |
-| `training/agent-trajectories/swe-gym-sampled.parquet` | tier2 | 67149494 | — | swe-gym-sampled | unspecified-on-card | licence not cleared for redistribution |
-| `training/agent-trajectories/swe-gym-verifier.jsonl.gz` | tier2 | 77901767 | — | swe-gym-verifier | unspecified-on-card | licence not cleared for redistribution |
-| `training/agent-trajectories/swe-gym-verifier.parquet` | tier2 | 61995747 | — | swe-gym-verifier | unspecified-on-card | licence not cleared for redistribution |
-| `training/counterfactual/codata.counterfactual.jsonl.gz` | tier2 | 15443 | — | nist-codata | — | licence not cleared for redistribution |
-| `training/counterfactual/codata.counterfactual.parquet` | tier2 | 19084 | — | nist-codata | — | licence not cleared for redistribution |
-| `training/pretraining/cpython.jsonl.gz` | git | 3832614 | 38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/cpython.parquet` | git | 4141088 | a56322db36c07ddc000c7114eaa15f3bffb04b9c1d5b71f4eefebf60fbbcc34a | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/google-eng-practices.jsonl.gz` | git | 25918 | 55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/google-eng-practices.parquet` | git | 36459 | 3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/google-styleguide.jsonl.gz` | git | 427859 | 31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/google-styleguide.parquet` | git | 464755 | 1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367 | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/mcp-spec.jsonl.gz` | git | 1710325 | f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/mcp-spec.parquet` | git | 1516601 | 996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782 | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/opentelemetry-docs.jsonl.gz` | git | 42937 | ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/opentelemetry-docs.parquet` | git | 54386 | f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/owasp-asvs.jsonl.gz` | git | 81527 | a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/owasp-asvs.parquet` | git | 92168 | 4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/owasp-cheatsheets.jsonl.gz` | git | 886645 | 86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64 | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/owasp-cheatsheets.parquet` | git | 984524 | 3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/rust-book.jsonl.gz` | git | 368406 | 2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/rust-book.parquet` | git | 404959 | 02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66 | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/rust-reference.jsonl.gz` | git | 320856 | b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944 | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/rust-reference.parquet` | git | 363923 | d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/twelve-factor.jsonl.gz` | git | 13075 | 7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3 | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
-| `training/pretraining/twelve-factor.parquet` | git | 22666 | bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303 | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
-| `training/sft/commitpackft.chat.jsonl.gz` | lfs | 242848914 | 0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038 | commitpackft | mit | 50 MB-2 GB: Git LFS within included quota |
-| `training/sft/commitpackft.chat.parquet` | tier2 | 258837990 | — | commitpackft | mit | LFS budget 3529 MB would be exceeded (used 3448 MB) |
-| `training/sft/commitpackft.instruction.jsonl.gz` | lfs | 331492724 | a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0 | commitpackft | mit | 50 MB-2 GB: Git LFS within included quota |
-| `training/sft/commitpackft.instruction.parquet` | tier2 | 470139450 | — | commitpackft | mit | LFS budget 3529 MB would be exceeded (used 3448 MB) |
-| `training/tool-calling/mcp-registry.tools.jsonl.gz` | tier2 | 238852 | — | mcp-registry | — | licence not cleared for redistribution |
-| `training/tool-calling/mcp-registry.tools.parquet` | tier2 | 253957 | — | mcp-registry | — | licence not cleared for redistribution |
+| `staging/normalized/ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz` | tier2 | 28741 | c29f7c774633ab64cedb4c214822cbc6965c8ccf4a2cf7509b5f299d4c67cac2 | nist-codata | NIST (US Government work) | licence not proven (config/licence_evidence.json) |
+| `staging/normalized/ana-ecc/knowledge-atoms/codata.atoms.parquet` | tier2 | 31623 | f3bc49c05ef938d5957b58779b00e1b16d20a7d2a45ea6f4ff0a7b610803521d | nist-codata | NIST (US Government work) | licence not proven (config/licence_evidence.json) |
+| `staging/normalized/training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz` | lfs | 1822442350 | 10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5 | nvidia-open-swe-traces | cc-by-4.0 | Git LFS object already stored (no new storage) |
+| `staging/normalized/training/agent-trajectories/nvidia-swe-hero.jsonl.gz` | lfs | 1219146979 | a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b | nvidia-swe-hero | cc-by-4.0 | Git LFS object already stored (no new storage) |
+| `staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz` | git | 6840620 | d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9 | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.parquet` | git | 5612124 | f7bffbb598c9705a40f27e2600856f8da2a8da583b05783e4f479ccdb572d78d | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/cpython.jsonl.gz` | git | 3832614 | 38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/cpython.parquet` | git | 4141088 | a56322db36c07ddc000c7114eaa15f3bffb04b9c1d5b71f4eefebf60fbbcc34a | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/google-eng-practices.jsonl.gz` | git | 25918 | 55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/google-eng-practices.parquet` | git | 36459 | 3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/google-styleguide.jsonl.gz` | git | 427859 | 31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/google-styleguide.parquet` | git | 464755 | 1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367 | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/mcp-spec.jsonl.gz` | git | 1710325 | f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/mcp-spec.parquet` | git | 1516601 | 996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782 | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/opentelemetry-docs.jsonl.gz` | git | 42937 | ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/opentelemetry-docs.parquet` | git | 54386 | f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/owasp-asvs.jsonl.gz` | git | 81527 | a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/owasp-asvs.parquet` | git | 92168 | 4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/owasp-cheatsheets.jsonl.gz` | git | 886645 | 86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64 | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/owasp-cheatsheets.parquet` | git | 984524 | 3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/rust-book.jsonl.gz` | git | 368406 | 2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/rust-book.parquet` | git | 404959 | 02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66 | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/rust-reference.jsonl.gz` | git | 320856 | b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944 | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/rust-reference.parquet` | git | 363923 | d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/twelve-factor.jsonl.gz` | git | 13075 | 7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3 | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/pretraining/twelve-factor.parquet` | git | 22666 | bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303 | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
+| `staging/normalized/training/sft/commitpackft.chat.jsonl.gz` | lfs | 242848914 | 0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038 | commitpackft | mit | Git LFS object already stored (no new storage) |
+| `staging/normalized/training/sft/commitpackft.instruction.jsonl.gz` | lfs | 331492724 | a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0 | commitpackft | mit | Git LFS object already stored (no new storage) |
+| `training/approved/agent/nvidia-swe-hero.jsonl.gz` | tier2 | 1209624813 | acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697 | nvidia-swe-hero | cc-by-4.0 | total LFS storage cap 6144 MB would be exceeded (stored 3448 MB + new 2265 MB + 1153 MB); reproducible with `pure-data approve` |
+| `training/approved/agent/swe-gym-openhands-sft.jsonl.gz` | git | 6752709 | a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/agent/swe-gym-openhands-sft.parquet` | git | 5539986 | 487fbdf1f6a3e72783398bb1e020cd5086c859bf39adfe5e2674c9fca82da283 | swe-gym-openhands-sft | mit | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/counterfactual/cwe.counterfactual.jsonl.gz` | git | 58070 | bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/counterfactual/cwe.counterfactual.parquet` | git | 63819 | a769d295ce1ef0b2e72fb3d393e69807ef79c5775a3be1af08f7a12be7d07f11 | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/knowledge-atoms/cwe.atoms.jsonl.gz` | git | 755039 | 4b17e64f3bbcce8256f08bf1ea4ac040f635443eaf2db5fe61288a95f233d93c | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/knowledge-atoms/cwe.atoms.parquet` | git | 532068 | 2aee92c6424c0eafed5dc11ebbc3b7257e760dbd6d563a7cb415eea232a8d044 | mitre-cwe | CWE Terms of Use (MITRE) | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/cpython.jsonl.gz` | git | 3683802 | d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9 | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/cpython.parquet` | git | 3982220 | 321a14f04480b3b82529cd3fd0f2378ca75720e844e95ae1f67b5ba9518278f3 | cpython | PSF-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/google-eng-practices.jsonl.gz` | git | 25903 | df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/google-eng-practices.parquet` | git | 36459 | 3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474 | google-eng-practices | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/google-styleguide.jsonl.gz` | git | 427847 | ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/google-styleguide.parquet` | git | 464755 | 1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367 | google-styleguide | CC-BY-3.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/mcp-spec.jsonl.gz` | git | 1710322 | f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639 | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/mcp-spec.parquet` | git | 1516601 | 996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782 | mcp-spec | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/opentelemetry-docs.jsonl.gz` | git | 42924 | a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/opentelemetry-docs.parquet` | git | 54386 | f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2 | opentelemetry-docs | CC-BY-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/owasp-asvs.jsonl.gz` | git | 81522 | f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/owasp-asvs.parquet` | git | 92168 | 4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8 | owasp-asvs | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/owasp-cheatsheets.jsonl.gz` | git | 886633 | 965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218 | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/owasp-cheatsheets.parquet` | git | 984524 | 3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf | owasp-cheatsheets | CC-BY-SA-4.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/rust-book.jsonl.gz` | git | 368402 | 610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5 | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/rust-book.parquet` | git | 404959 | 02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66 | rust-book | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/rust-reference.jsonl.gz` | git | 320847 | b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/rust-reference.parquet` | git | 363923 | d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc | rust-reference | Apache-2.0 | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/twelve-factor.jsonl.gz` | git | 13067 | 5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/pretraining/twelve-factor.parquet` | git | 22666 | bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303 | twelve-factor | MIT | <= 50 MB (GitHub blob warning threshold) |
+| `training/approved/sft/commitpackft.chat.jsonl.gz` | lfs | 238285266 | a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e | commitpackft | mit | 50 MB-2 GB: Git LFS within the total storage cap |
+| `training/approved/sft/commitpackft.instruction.jsonl.gz` | lfs | 322983149 | 804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a | commitpackft | mit | 50 MB-2 GB: Git LFS within the total storage cap |
+| `training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz` | lfs | 1814175179 | 0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6 | nvidia-open-swe-traces | cc-by-4.0 | 50 MB-2 GB: Git LFS within the total storage cap |
+| `training/quarantine/codata-atoms.licence.ids.jsonl.gz` | git | 1014 | 12a21314b822f206daec1ddaae5224d44651871380d40509c6894ffbe61a33ed | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/commitpackft-chat.ids.jsonl.gz` | git | 105858 | 633a5ef5a471690aa9d3ac3e689e951f4920787a12f7672acdc1f487dbdb5905 | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/commitpackft-instruction.ids.jsonl.gz` | git | 105865 | 7e0f82a1b253887f36b2759085fa55685baffb1f2e72827bcd35ee07bd9a6601 | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/cpython.ids.jsonl.gz` | git | 379 | c609aa231cf98aabe36964fabb8695ed9cb08566e3a93e8ce59760c1b83a98c6 | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/cwe-atoms.ids.jsonl.gz` | git | 134 | 079ec89c1c9a47347882660774b85b3967c11ef7819b7a6db7233a0d02c95f2b | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/cwe-counterfactual.ids.jsonl.gz` | git | 61 | 50ff79c8e7f4be7b5bdcb1cecaee95251552cd4d6c31e5759155e0be1823da42 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/google-eng-practices.ids.jsonl.gz` | git | 63 | a1e83b80b80062f1c4120064f6cee29155e8f65f56c458b4d338bf8ca33a3ed5 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/google-styleguide.ids.jsonl.gz` | git | 60 | 187b425e5ab11f20856b19d793689e133f327ecdaa66207c907550e94e2bf143 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/mcp-spec.ids.jsonl.gz` | git | 51 | 80a053cb0950289268a67b2d3e407c1e2778bb5491a211c618f6875773df6a49 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/nvidia-open-swe-traces.ids.jsonl.gz` | git | 1153 | 32c81391abbe74d2cbe02334380511fb2b43b42ac906f0991f8e09278475496a | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/nvidia-swe-hero.ids.jsonl.gz` | git | 2126 | 31b1ce18b3ffeeab4887f40701f2a7f1f15ae5323d6ab9fab4ec3d3645625a16 | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/opentelemetry-docs.ids.jsonl.gz` | git | 61 | 2f65b6545cee100e100bb3165764f158a845d8c72bc76c4bb80de4c2e1b87039 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/owasp-asvs.ids.jsonl.gz` | git | 53 | 18e9d20ccd446580c23cbfd2f823fa828679b9b168435db9eb81708bf059fbf0 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/owasp-cheatsheets.ids.jsonl.gz` | git | 60 | 8c787f622c1ef8a8fa94bca58d1fabd5bcddc1a9527eb75222d1b886912bb903 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/rust-book.ids.jsonl.gz` | git | 52 | 767bfa8a664b6b1cdb0867aa0eb4fe2feb7b9bcf7bcaf141eb175ee7354f65e4 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/rust-reference.ids.jsonl.gz` | git | 57 | b931a9e1fdc10f547c59ae1388f26bdc84f431d6434ff1956ba14aa1541841d7 | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/swe-gym-openhands-sft.ids.jsonl.gz` | git | 265 | e24576bc76b433537e82a8d8c52344a1350ccc8a89be129df7e8ba7295e9befb | pure-data | Apache-2.0 (ids only) | <= 50 MB (GitHub blob warning threshold) |
+| `training/quarantine/twelve-factor.ids.jsonl.gz` | git | 56 | 2838d705a201d8f878aa603230b38d1b2703da31eb33b4cd77ab8c1d166711aa | pure-data | Apache-2.0 (empty) | <= 50 MB (GitHub blob warning threshold) |
 
 ## Per-source table
 
@@ -162,8 +330,8 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `swe-gym` | https://huggingface.co/datasets/SWE-Gym/SWE-Gym | bb94ed9e39bbeb96a7fcbfb533b80f25a7fd59cb | mit | 41.6 MiB | 41.6 MiB | DOWNLOADED | VERIFIED | TIER1_GIT | 2026-12-03T09:43:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `software-heritage` | https://archive.softwareheritage.org/ | counters@2026-12-03T08:55:31+00:00 | — | — | 236 B | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | Only archive statistics captured. Bulk content requires the SWH S3/graph datasets or an authenticated API token; The Stack v2 blob resolution is blocked until bigcode ids are accessible. |
 | `gh-archive` | https://www.gharchive.org/ | window:2024-01-01T00..23Z | — | — | 1.7 GiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:50:45+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
-| `github-rest-api` | https://docs.github.com/en/rest | api-snapshot:fastapi/fastapi@2026-12-03T08:55:31+00:00 | — | — | 0 B | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 3 errors; first: https://api.github.com/repos/fastapi/fastapi/issues?state=closed&per_page=100&page=1: HTTP 403 |
-| `stackexchange-dumps` | https://archive.org/details/stackexchange | archive.org item stackexchange, updated 2014-01-21 18:54:32 | CC-BY-SA-4.0 | 92.3 GiB | 0 B | FAILED | FAILED | METADATA_ONLY | 1 errors; first: network policy blocked host archive.org (egress proxy refused tunnel) |
+| `github-rest-api` | https://docs.github.com/en/rest | api-snapshot:fastapi/fastapi@2026-12-03T21:13:12+00:00 | — | — | 0 B | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 2026-12-03T21:20:53+00:00: re-tried: api.github.com returns HTTP 403 for repositories outside this session's GitHub scope (fastapi/fastapi). Not bypassed. Owner action: run `pure-data download --source github-rest-api` w |
+| `stackexchange-dumps` | https://archive.org/details/stackexchange | archive.org item stackexchange, updated 2014-01-21 18:54:32 | CC-BY-SA-4.0 | 92.3 GiB | 0 B | FAILED | FAILED | METADATA_ONLY | 2026-12-03T21:22:01+00:00: root cause re-checked: archive.org/metadata/stackexchange answers 200, but every /download/ URL redirects (302) to storage nodes dn720201.ca.archive.org / dn760107.eu.archive.org, which the ses |
 | `python-docs` | https://docs.python.org/3/ | 18be993e07281707b549c9e933700b6931d77d59 | PSF-2.0 | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence PSF-2.0 identified from local file LICENSE at revision 18be993e07281707b549c9e933700b6931d77d59 (publisher API unavailable) |
 | `cpython` | https://github.com/python/cpython | 18be993e07281707b549c9e933700b6931d77d59 | PSF-2.0 | — | 123.6 MiB | DOWNLOADED | VERIFIED | TIER1_GIT | 2026-12-03T15:22:44+00:00 licence PSF-2.0 identified from local file LICENSE at revision 18be993e07281707b549c9e933700b6931d77d59 (publisher API unavailable) |
 | `rust-docs` | https://doc.rust-lang.org/ | a8e6cff860164451493592a5cd65861d84a47218 | Apache-2.0 | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file COPYRIGHT at revision a8e6cff860164451493592a5cd65861d84a47218 (publisher API unavailable) |
@@ -185,28 +353,28 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `java-docs` | https://docs.oracle.com/en/java/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='docs.oracle.com', port=443): Max retries exceeded with url: /en/java/ (Caused by ProxyError('Unable to connect  |
 | `openjdk` | https://github.com/openjdk/jdk | 2c5d038a92f5684fdebaee10d18b74fa89f4c96f | GPL-2.0 | — | 670.9 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence GPL-2.0 identified from local file LICENSE at revision 2c5d038a92f5684fdebaee10d18b74fa89f4c96f (publisher API unavailable) |
 | `kotlin-docs` | https://kotlinlang.org/docs/home.html | 405bcf2186dbdca16bd9bb8c849ec3df2243d82e | Apache-2.0 | — | 324.2 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 405bcf2186dbdca16bd9bb8c849ec3df2243d82e (publisher API unavailable) |
-| `kotlin` | https://github.com/JetBrains/kotlin | 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6 | — | — | 324.8 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 5 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected. |
+| `kotlin` | https://github.com/JetBrains/kotlin | 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6 | — | — | 324.8 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 2026-12-03T21:20:53+00:00: re-attempted the 5 upstream Git LFS objects at revision 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6 (blobless clone, `git lfs pull`): the LFS batch API was refused by the session git proxy ('JetBr |
 | `swift-docs` | https://www.swift.org/documentation/ | — | — | — | 0 B | LICENSE_RESTRICTED | LICENSE_RESTRICTED | METADATA_ONLY | No machine-readable redistribution licence for bulk mirroring was established; site was not crawled. Manual licence review required before acquisition. |
 | `swift` | https://github.com/swiftlang/swift | 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a | Apache-2.0 | — | 211.3 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE.txt at revision 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a (publisher API unavailable) |
 | `php-docs` | https://www.php.net/docs.php | c3020fde9f8101f72fec121f96873d7eb3e0f6a2 | — | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T10:06:34+00:00 normalized file index: 11826 files, 0 non-UTF-8 text files |
 | `php-doc-en` | https://github.com/php/doc-en | c3020fde9f8101f72fec121f96873d7eb3e0f6a2 | — | — | 38.1 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T10:06:35+00:00 normalized file index: 11826 files, 0 non-UTF-8 text files |
 | `ruby-docs` | https://www.ruby-lang.org/en/documentation/ | 75078c9cc813acc3e097cde5614e37455c775ca4 | Ruby | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Ruby identified from local file COPYING at revision 75078c9cc813acc3e097cde5614e37455c775ca4 (publisher API unavailable) |
 | `ruby` | https://github.com/ruby/ruby | 75078c9cc813acc3e097cde5614e37455c775ca4 | Ruby | — | 74.9 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Ruby identified from local file COPYING at revision 75078c9cc813acc3e097cde5614e37455c775ca4 (publisher API unavailable) |
-| `lua-docs` | https://www.lua.org/docs.html | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='www.lua.org', port=443): Max retries exceeded with url: /docs.html (Caused by ProxyError('Unable to connect to  |
-| `lua` | https://github.com/lua/lua | 361c09007a04442bbce370f4a80d4f4b1357ae87 | — | — | 1.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T10:06:43+00:00 normalized file index: 111 files, 1 non-UTF-8 text files |
+| `lua-docs` | https://www.lua.org/docs.html | 84f4a3763ce47e4a517e719d821275ce2625b20b | MIT | — | 0 B | DOWNLOADED | VERIFIED | METADATA_ONLY | 2026-12-03T21:20:37+00:00 licence MIT: content held by git source lua; notice in lua.h at revision 84f4a3763ce47e4a517e719d821275ce2625b20b |
+| `lua` | https://github.com/lua/lua | 84f4a3763ce47e4a517e719d821275ce2625b20b | MIT | — | 1.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T21:20:37+00:00 licence MIT identified from the copyright/permission notice at the end of lua.h (lines 524-545) at revision 84f4a3763ce47e4a517e719d821275ce2625b20b |
 | `dart-docs` | https://dart.dev/guides | 4df9c2e56ecbbf33be680f14b545966b67c76c61 | BSD-3-Clause | — | 148.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 4df9c2e56ecbbf33be680f14b545966b67c76c61 (publisher API unavailable) |
 | `dart-sdk` | https://github.com/dart-lang/sdk | 26e710e81d93c0695e3b5181638e846a1d26fc20 | BSD-3-Clause | — | 307.1 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 26e710e81d93c0695e3b5181638e846a1d26fc20 (publisher API unavailable) |
 | `zig-docs` | https://ziglang.org/documentation/ | 738d2be9d6b6ef3ff3559130c05159ef53336224 | MIT | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 738d2be9d6b6ef3ff3559130c05159ef53336224 (publisher API unavailable) |
 | `zig` | https://github.com/ziglang/zig | 738d2be9d6b6ef3ff3559130c05159ef53336224 | MIT | — | 214.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 738d2be9d6b6ef3ff3559130c05159ef53336224 (publisher API unavailable) |
 | `powershell-docs` | https://learn.microsoft.com/en-us/powershell/ | c142a568eefad9841eb4beb39b0265ffff9a182c | MIT | — | 55.8 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE-CODE.md at revision c142a568eefad9841eb4beb39b0265ffff9a182c (publisher API unavailable) |
 | `powershell` | https://github.com/PowerShell/PowerShell | a9cd0454d4d8e47d158b36b913dd3b73638ed01c | MIT | — | 66.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.txt at revision a9cd0454d4d8e47d158b36b913dd3b73638ed01c (publisher API unavailable) |
-| `bash-manual` | https://www.gnu.org/software/bash/manual/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='www.gnu.org', port=443): Max retries exceeded with url: /software/bash/manual/ (Caused by ProxyError('Unable to |
-| `bash-source` | https://www.gnu.org/software/bash/ | bash-5.3 sha256=0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba | GPL-3.0-or-later | — | 10.8 MiB | DOWNLOADED | FAILED | TIER2_LOCAL_ONLY | 3 files / 11355949 bytes fetched on 2026-12-03T10:02:17+00:00; expected 3 files / None bytes |
+| `bash-manual` | https://www.gnu.org/software/bash/manual/ | bash-5.3 sha256=0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba | GFDL-1.3-or-later | — | 2.4 MiB | DOWNLOADED | VERIFIED | METADATA_ONLY | 2026-12-03T21:21:31+00:00 licence GFDL-1.3-or-later stated in bashref.texi lines 20-25 |
+| `bash-source` | https://www.gnu.org/software/bash/ | bash-5.3 sha256=0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba | GPL-3.0-or-later | — | 10.8 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T21:16:03+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `wasm-spec-site` | https://webassembly.github.io/spec/ | 0a38e3e27f2e92f6baac48ec479c33b47941f34d | CC-BY-4.0 | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 0a38e3e27f2e92f6baac48ec479c33b47941f34d (publisher API unavailable) |
 | `wasm-spec` | https://github.com/WebAssembly/spec | 0a38e3e27f2e92f6baac48ec479c33b47941f34d | CC-BY-4.0 | — | 47.4 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 0a38e3e27f2e92f6baac48ec479c33b47941f34d (publisher API unavailable) |
 | `google-eng-practices` | https://github.com/google/eng-practices | 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c | CC-BY-3.0 | — | 89.5 KiB | DOWNLOADED | VERIFIED | TIER1_GIT | CC-BY-3.0 (attribution required): redistribution and derivative use permitted with attribution |
 | `google-styleguide` | https://github.com/google/styleguide | 8d6165bd9ae44050c99c5f093d51d8e4a29491a1 | CC-BY-3.0 | — | 2.1 MiB | DOWNLOADED | VERIFIED | TIER1_GIT | CC-BY-3.0 (attribution required): redistribution and derivative use permitted with attribution |
-| `azure-architecture-center` | https://github.com/MicrosoftDocs/architecture-center | — | — | — | 0 B | ACCESS_RESTRICTED | FAILED | METADATA_ONLY | 2026-12-03T10:03:00+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled |
+| `azure-architecture-center` | https://github.com/MicrosoftDocs/architecture-center | — | — | — | 0 B | ACCESS_RESTRICTED | ACCESS_RESTRICTED | METADATA_ONLY | 2026-12-03T21:20:53+00:00: root cause re-checked: `git ls-remote https://github.com/MicrosoftDocs/architecture-center` asks for credentials, i.e. the repository is not publicly readable any more (private, renamed or remo |
 | `aws-architecture-center` | https://aws.amazon.com/architecture/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='aws.amazon.com', port=443): Max retries exceeded with url: /architecture/ (Caused by ProxyError('Unable to conn |
 | `aws-builders-library` | https://aws.amazon.com/builders-library/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='aws.amazon.com', port=443): Max retries exceeded with url: /builders-library/ (Caused by ProxyError('Unable to  |
 | `google-sre-books` | https://sre.google/books/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='sre.google', port=443): Max retries exceeded with url: /books/ (Caused by ProxyError('Unable to connect to prox |
@@ -228,7 +396,7 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `openhands` | https://github.com/All-Hands-AI/OpenHands | 2a1ad897a372972500bd3e5c47d2b5d643509d56 | MIT | — | 30.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 2a1ad897a372972500bd3e5c47d2b5d643509d56 (publisher API unavailable) |
 | `swe-agent` | https://github.com/SWE-agent/SWE-agent | 3ea751c087f32b16e039a2233dd6eefecef325d5 | MIT | — | 34.4 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 3ea751c087f32b16e039a2233dd6eefecef325d5 (publisher API unavailable) |
 | `openai-agents-python` | https://github.com/openai/openai-agents-python | be61950b1fab7b153d396f78f117904de9bcfe90 | MIT | — | 26.6 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision be61950b1fab7b153d396f78f117904de9bcfe90 (publisher API unavailable) |
-| `autogen` | https://github.com/microsoft/autogen | 8390985108cb1e3881f5f7297765758d8ad2540c | CC-BY-4.0 | — | 46.1 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 51 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected. |
+| `autogen` | https://github.com/microsoft/autogen | 8390985108cb1e3881f5f7297765758d8ad2540c | CC-BY-4.0 | — | 46.1 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 2026-12-03T21:20:53+00:00: re-attempted the 51 upstream Git LFS objects at revision 8390985108cb1e3881f5f7297765758d8ad2540c (blobless clone, `git lfs pull`): the LFS batch API was refused by the session git proxy ('micr |
 | `semantic-kernel` | https://github.com/microsoft/semantic-kernel | daed0790ae666135a0c9945113d33f5b5f2d330d | MIT | — | 45.6 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision daed0790ae666135a0c9945113d33f5b5f2d330d (publisher API unavailable) |
 | `langgraph` | https://github.com/langchain-ai/langgraph | ed12195265e10ec7c7adb7f44234120bc9a09db0 | MIT | — | 13.5 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision ed12195265e10ec7c7adb7f44234120bc9a09db0 (publisher API unavailable) |
 | `crewai` | https://github.com/crewAIInc/crewAI | ae7e4dc6f9607f254cc75d6aa2900e6121be4755 | MIT | — | 578.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision ae7e4dc6f9607f254cc75d6aa2900e6121be4755 (publisher API unavailable) |
@@ -245,7 +413,7 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `openapi-spec` | https://github.com/OAI/OpenAPI-Specification | 4f86429f134f7e48b6351563549b4502fc69de52 | Apache-2.0 | — | 2.4 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 4f86429f134f7e48b6351563549b4502fc69de52 (publisher API unavailable) |
 | `asyncapi-spec` | https://github.com/asyncapi/spec | f98baaf014502fbcb73e75a28800f01d145c5758 | Apache-2.0 | — | 1.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision f98baaf014502fbcb73e75a28800f01d145c5758 (publisher API unavailable) |
 | `protobuf` | https://github.com/protocolbuffers/protobuf | e5bed28d750c106809c00ab179f56ed5826474b0 | BSD-3-Clause | — | 102.6 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision e5bed28d750c106809c00ab179f56ed5826474b0 (publisher API unavailable) |
-| `mcp-registry` | https://registry.modelcontextprotocol.io/ | api-snapshot@2026-12-03T08:55:33+00:00 | — | — | 5.6 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | Snapshot of the live registry listing (pagination incomplete). |
+| `mcp-registry` | https://registry.modelcontextprotocol.io/ | api-snapshot@2026-12-03T21:12:37+00:00 | — | — | 336.1 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T21:16:03+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `json-schema` | https://json-schema.org/ | 6c537d36f4781f48c27015e7f2bddaf7bcac0308 | BSD-3-Clause | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 6c537d36f4781f48c27015e7f2bddaf7bcac0308 (publisher API unavailable) |
 | `json-schema-spec` | https://github.com/json-schema-org/json-schema-spec | 6c537d36f4781f48c27015e7f2bddaf7bcac0308 | BSD-3-Clause | — | 755.3 KiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 6c537d36f4781f48c27015e7f2bddaf7bcac0308 (publisher API unavailable) |
 | `json-rpc` | https://www.jsonrpc.org/specification | sha256:8fe1edfdca511d309e712e47447457ea5159b728ec02071a84593aed692aefeb | — | 23.9 KiB | 23.9 KiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:49:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
@@ -286,7 +454,7 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `rocq` | https://github.com/rocq-prover/rocq | 39bde8007238f7673031fe5d6b3829dd84aef791 | LGPL-2.1 | — | 24.8 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence LGPL-2.1 identified from local file LICENSE at revision 39bde8007238f7673031fe5d6b3829dd84aef791 (publisher API unavailable) |
 | `sympy` | https://github.com/sympy/sympy | db88e21291aeabc2ec3ca58953e3ad9669f867cb | BSD-3-Clause | — | 32.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision db88e21291aeabc2ec3ca58953e3ad9669f867cb (publisher API unavailable) |
 | `z3` | https://github.com/Z3Prover/z3 | c1b7dc0ec9e7d94b133b71793786959e6e80d723 | MIT | — | 67.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.txt at revision c1b7dc0ec9e7d94b133b71793786959e6e80d723 (publisher API unavailable) |
-| `isabelle-afp` | https://www.isa-afp.org/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | 2026-12-03T08:55:30+00:00: DownloadError: network policy blocked host www.isa-afp.org (egress proxy refused tunnel) |
+| `isabelle-afp` | https://www.isa-afp.org/ | e2e37a66b8c2ca03e7e21f5ffe4977b99d6789c7 | BSD-3-Clause OR LGPL-2.1 (per entry) | — | 510.5 MiB | DOWNLOADED | VERIFIED | METADATA_ONLY | 2026-12-03T21:20:37+00:00 per-entry licences from metadata/entries/*.toml at revision e2e37a66b8c2ca03e7e21f5ffe4977b99d6789c7: 1017 entries license="bsd", 26 entries license="lgpl" |
 | `proof-pile` | https://huggingface.co/datasets/hoskinson-center/proof-pile | 490b980249446f2f3bd2df3a8cf085d0f2de240a | apache-2.0 | 10.1 GiB | 2.9 GiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 17 files (8819646000 bytes) not downloaded: per-source quota 2147483648 bytes; resume with a larger quota. |
 | `numinamath-1.5` | https://huggingface.co/datasets/project-numina/NuminaMath-1.5 | 1b05109f9e5c1ad06c0663519502416c30b300f8 | apache-2.0 | 506.7 MiB | 506.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:49:19+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `numinamath-lean` | https://huggingface.co/datasets/AI-MO/NuminaMath-LEAN | 51fa67f1f647ae1ecd81eef9f19306aa8a7b3a94 | apache-2.0 | 74.8 MiB | 74.8 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:49:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
@@ -306,7 +474,7 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `bitsandbytes` | https://github.com/bitsandbytes-foundation/bitsandbytes | aedd0e3a63d8cd8c1af3b7876054225a75d83b8b | MIT | — | 1.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision aedd0e3a63d8cd8c1af3b7876054225a75d83b8b (publisher API unavailable) |
 | `cutlass` | https://github.com/NVIDIA/cutlass | 0383f97e16189dd5872503395e2f9be7dcf26c3f | BSD-3-Clause | — | 181.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE.txt at revision 0383f97e16189dd5872503395e2f9be7dcf26c3f (publisher API unavailable) |
 | `megatron-lm` | https://github.com/NVIDIA/Megatron-LM | 62bc88bff1dce16621233baaae2eeb519e76d31a | Apache-2.0 | — | 71.2 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 62bc88bff1dce16621233baaae2eeb519e76d31a (publisher API unavailable) |
-| `onnxruntime` | https://github.com/microsoft/onnxruntime | onnxruntime==1.32.0 (onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl) | MIT License | 26.5 MiB | 26.5 MiB | PARTIAL | FAILED | TIER2_LOCAL_ONLY | Scope: onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl from PyPI; 306 Python source files extracted to raw/py. Full C++ source not obtainable through permitted channels in this session. |
+| `onnxruntime` | https://github.com/microsoft/onnxruntime | onnxruntime==1.32.0 (onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl) | MIT License | 26.5 MiB | 26.5 MiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | 2026-12-03T21:20:53+00:00: re-tried full source: `git ls-remote https://github.com/microsoft/onnxruntime` is refused by the session git proxy (credential prompt) although other public repositories are served; api.github. |
 | `nvidia-cuda-docs` | https://docs.nvidia.com/cuda/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='docs.nvidia.com', port=443): Max retries exceeded with url: /cuda/ (Caused by ProxyError('Unable to connect to  |
 | `hf-learn` | https://huggingface.co/learn | 8b893f0ede6c781045692a7f892f25a0c92b4805 | Apache-2.0 | — | 0 B | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 8b893f0ede6c781045692a7f892f25a0c92b4805 (publisher API unavailable) |
 | `hf-course` | https://github.com/huggingface/course | 8b893f0ede6c781045692a7f892f25a0c92b4805 | Apache-2.0 | — | 18.7 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 8b893f0ede6c781045692a7f892f25a0c92b4805 (publisher API unavailable) |
@@ -320,9 +488,9 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `nist-codata` | https://physics.nist.gov/cuu/Constants/ | sha256:77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67 | — | — | 39.8 KiB | DOWNLOADED | VERIFIED | TIER1_GIT | 2026-12-03T09:49:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `nasa-open-data` | https://data.nasa.gov/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='data.nasa.gov', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', |
 | `nasa-ntrs` | https://ntrs.nasa.gov/ | api-snapshot@2026-12-03T08:55:32+00:00 | — | — | 59.3 KiB | PARTIAL | PARTIAL | TIER2_LOCAL_ONLY | Pinned query window only (search 'distributed systems'). |
-| `cern-open-data` | https://opendata.cern.ch/ | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='opendata.cern.ch', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to prox |
+| `cern-open-data` | https://opendata.cern.ch/ | 0bb9057d94533bcb15f37744d8abc91db4ac94fe | GPL-2.0 | — | 825.4 MiB | DOWNLOADED | VERIFIED | METADATA_ONLY | 2026-12-03T21:20:27+00:00 licence GPL-2.0 identified from local file LICENSE at revision 0bb9057d94533bcb15f37744d8abc91db4ac94fe (publisher API unavailable) |
 | `openstax` | https://openstax.org/subjects | — | — | — | 0 B | FAILED | FAILED | METADATA_ONLY | site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='openstax.org', port=443): Max retries exceeded with url: /subjects (Caused by ProxyError('Unable to connect to  |
-| `project-gutenberg` | https://www.gutenberg.org/ | catalog@2026-12-03 | Public domain in the USA (per-book); Project Gutenberg trademark licence | — | 0 B | FAILED | FAILED | METADATA_ONLY | 1 errors; first: https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz: HTTP 503 |
+| `project-gutenberg` | https://www.gutenberg.org/ | catalog@2026-12-03 | Public domain in the USA (per-book); Project Gutenberg trademark licence | — | 0 B | FAILED | FAILED | METADATA_ONLY | 2026-12-03T21:20:53+00:00: re-tried: www.gutenberg.org answers HTTP 503 with Retry-After: 21600 (6 h) to this client; the publisher throttles automated access. Not bypassed. Owner action: fetch https://www.gutenberg.org/ |
 | `rfc-editor` | https://www.rfc-editor.org/ | rfc-index.xml sha256=7a7bd809a4159c35 (9877 entries) | IETF Trust Legal Provisions | — | 529.2 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:52:10+00:00 secret scan: 96 pattern hits (see reports/secret_scan.json in store) |
 | `w3c-standards` | https://www.w3.org/TR/ | — | — | — | 0 B | LICENSE_RESTRICTED | LICENSE_RESTRICTED | METADATA_ONLY | No machine-readable redistribution licence for bulk mirroring was established; site was not crawled. Manual licence review required before acquisition. |
 | `humaneval` | https://github.com/openai/human-eval | b9453e8f1865df0a0057a1383767caa400acfbcf | MIT | — | 62.9 KiB | DOWNLOADED | VERIFIED | TIER1_GIT | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision b9453e8f1865df0a0057a1383767caa400acfbcf (publisher API unavailable) |
@@ -339,7 +507,7 @@ Eval items: 20108; flagged training records: 1049 of 1552075 (ids in reports/dec
 | `lm-eval-harness` | https://github.com/EleutherAI/lm-evaluation-harness | d6de81643928d653435c431bae19945d41d32520 | MIT | — | 13.3 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.md at revision d6de81643928d653435c431bae19945d41d32520 (publisher API unavailable) |
 | `swe-bench-verified` | https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified | c104f840cc67f8b6eec6f759ebc8b2693d585d4a | unspecified-on-card | 2.0 MiB | 2.0 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T09:49:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store) |
 | `bfcl` | https://gorilla.cs.berkeley.edu/leaderboard | 6ea57973c7a6097fd7c5915698c54c17c5b1b6c8 | Apache-2.0 | — | 178.9 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 6ea57973c7a6097fd7c5915698c54c17c5b1b6c8 (publisher API unavailable) |
-| `ifeval` | https://github.com/google-research/google-research/tree/master/instruction_following_eval | d1d2e9096da38ad36aab507a1e6ed249c61773c7 | — | — | 1.1 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T10:09:32+00:00 normalized file index: 12 files, 0 non-UTF-8 text files |
+| `ifeval` | https://github.com/google-research/google-research/tree/master/instruction_following_eval | d1d2e9096da38ad36aab507a1e6ed249c61773c7 | Apache-2.0 | — | 1.1 MiB | DOWNLOADED | VERIFIED | TIER2_LOCAL_ONLY | 2026-12-03T21:30:21+00:00 licence Apache-2.0 from the repository root LICENSE at the pinned revision d1d2e909 (instruction_following_eval/ has no own LICENSE: HTTP 404) |
 
 ## GitHub repository settings (owner action required)
 

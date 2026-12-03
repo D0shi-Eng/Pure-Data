@@ -39,6 +39,7 @@
   ],
   "known_limitations": [
     "51 files are Git-LFS pointers, not content (LFS smudge skipped).",
-    "51 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected."
+    "51 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected.",
+    "2026-12-03T21:20:53+00:00: re-attempted the 51 upstream Git LFS objects at revision 8390985108cb1e3881f5f7297765758d8ad2540c (blobless clone, `git lfs pull`): the LFS batch API was refused by the session git proxy ('microsoft/autogen is not in this session's authorized repository set'); the anonymous git lane serves git objects but not LFS. Attaching the repository was refused by the session's permission policy. Not bypassed. Owner action: in a session/environment that may read microsoft/autogen LFS (or on a local machine), run `git clone --filter=blob:none https://github.com/microsoft/autogen && git -C autogen checkout 8390985108cb1e3881f5f7297765758d8ad2540c && git -C autogen lfs pull` and compare each file's sha256 with `git lfs ls-files -l`."
   ]
 }

@@ -16,7 +16,7 @@
   "revision": "onnxruntime==1.32.0 (onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl)",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:52:50+00:00",
-  "download_completed_at": "2026-12-03T10:02:52+00:00",
+  "download_completed_at": "2026-12-03T21:19:03+00:00",
   "expected_file_count": 2,
   "downloaded_file_count": 2,
   "expected_bytes": 27780211,
@@ -26,15 +26,18 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/onnxruntime/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "PARTIAL",
-  "verification_status": "FAILED",
+  "verification_status": "PARTIAL",
   "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl sha256 99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8 matches PyPI digest (27780211 bytes)",
-    "2 files / 27780211 bytes fetched on 2026-12-03T10:02:52+00:00; expected 2 files / 27780211 bytes"
+    "2 files / 27780211 bytes fetched on 2026-12-03T21:19:03+00:00; expected 2 files / 27780211 bytes",
+    "2026-12-03T21:19:03+00:00 integrity: 308 files hashed; 0 partial (.part) files present",
+    "2026-12-03T21:19:03+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "Scope: onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl from PyPI; 306 Python source files extracted to raw/py. Full C++ source not obtainable through permitted channels in this session."
+    "Scope: onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl from PyPI; 306 Python source files extracted to raw/py. Full C++ source not obtainable through permitted channels in this session.",
+    "2026-12-03T21:20:53+00:00: re-tried full source: `git ls-remote https://github.com/microsoft/onnxruntime` is refused by the session git proxy (credential prompt) although other public repositories are served; api.github.com 403. Scope stays the verified PyPI wheel. Owner action: clone the repository from an unrestricted network and rerun `pure-data download --source onnxruntime` with a git locator."
   ]
 }

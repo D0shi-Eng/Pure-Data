@@ -13,10 +13,10 @@
   "license_url": null,
   "redistribution_allowed": null,
   "training_use_allowed": null,
-  "revision": "api-snapshot:fastapi/fastapi@2026-12-03T08:55:31+00:00",
+  "revision": "api-snapshot:fastapi/fastapi@2026-12-03T21:13:12+00:00",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:55:30+00:00",
-  "download_completed_at": "2026-12-03T08:55:31+00:00",
+  "download_completed_at": "2026-12-03T21:13:12+00:00",
   "expected_file_count": null,
   "downloaded_file_count": 3,
   "expected_bytes": null,
@@ -31,13 +31,13 @@
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "3 files / 0 bytes fetched on 2026-12-03T08:55:31+00:00; expected None files / None bytes",
-    "2026-12-03T09:52:10+00:00 integrity: 3 files hashed; 0 partial (.part) files present",
-    "2026-12-03T09:52:10+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "3 files / 0 bytes fetched on 2026-12-03T21:13:12+00:00; expected None files / None bytes",
+    "2026-12-03T21:13:12+00:00 integrity: 3 files hashed; 0 partial (.part) files present",
+    "2026-12-03T21:13:12+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "Live service; rate limited.",
     "Pinned query window: newest 300 closed issues, 300 closed PRs and 300 review comments of fastapi/fastapi. The GitHub API is a live service, not a finite dataset.",
-    "3 errors; first: https://api.github.com/repos/fastapi/fastapi/issues?state=closed&per_page=100&page=1: HTTP 403"
+    "3 errors; first: https://api.github.com/repos/fastapi/fastapi/issues?state=closed&per_page=100&page=1: HTTP 403",
+    "2026-12-03T21:20:53+00:00: re-tried: api.github.com returns HTTP 403 for repositories outside this session's GitHub scope (fastapi/fastapi). Not bypassed. Owner action: run `pure-data download --source github-rest-api` with GITHUB_TOKEN set in an environment allowed to read fastapi/fastapi."
   ]
 }

@@ -1,0 +1,54 @@
+{
+ "suspects": 1049,
+ "classes": {
+  "SAME_INSTANCE": 0,
+  "EXACT_OR_NEAR": 0,
+  "SAME_REPO_OVERLAP": 6,
+  "STRONG_NGRAM": 5,
+  "WEAK_NGRAM": 1038
+ },
+ "hit_methods": {
+  "13-gram": 1689
+ },
+ "per_file": {
+  "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz": {
+   "WEAK_NGRAM": 460
+  },
+  "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz": {
+   "WEAK_NGRAM": 121
+  },
+  "training/agent-trajectories/nvidia-swe-hero.jsonl.gz": {
+   "WEAK_NGRAM": 281,
+   "SAME_REPO_OVERLAP": 6
+  },
+  "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz": {
+   "WEAK_NGRAM": 7
+  },
+  "training/agent-trajectories/swe-gym-sampled.jsonl.gz": {
+   "WEAK_NGRAM": 45
+  },
+  "training/agent-trajectories/swe-gym-verifier.jsonl.gz": {
+   "WEAK_NGRAM": 89
+  },
+  "training/pretraining/cpython.jsonl.gz": {
+   "WEAK_NGRAM": 9
+  },
+  "training/sft/commitpackft.chat.jsonl.gz": {
+   "WEAK_NGRAM": 25,
+   "STRONG_NGRAM": 4
+  },
+  "training/sft/commitpackft.instruction.jsonl.gz": {
+   "STRONG_NGRAM": 1,
+   "WEAK_NGRAM": 1
+  }
+ },
+ "instance_id_resolved": 408,
+ "inputs_not_in_checkout": [
+  "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz",
+  "training/agent-trajectories/swe-gym-sampled.jsonl.gz",
+  "training/agent-trajectories/swe-gym-verifier.jsonl.gz"
+ ],
+ "cleared_by_human_review": 0,
+ "decision": "all suspects withheld from training/approved",
+ "note": "Second-pass review of decontamination suspects.\n\nEvery suspect stays out of approved training whatever its class (quarantine is the default; clearing a record\nneeds a human decision recorded in ``reports/decontamination/cleared.jsonl``, which is empty). The review only\nexplains *how strong* the evidence is, so that the decision can be audited:\n\n- SAME_INSTANCE      the training record's task ``instance_id`` equals the evaluation id it matched\n- EXACT_OR_NEAR      exact normalised-text match or MinHash Jaccard >= 0.8\n- SAME_REPO_OVERLAP  13-gram overlap with an evaluation task from the same repository as the training task\n- STRONG_NGRAM       >= 20 shared 13-grams with one evaluation item\n- WEAK_NGRAM         3-19 shared 13-grams (often shared boilerplate, still withheld)"
+}

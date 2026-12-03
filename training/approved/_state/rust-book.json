@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:51+00:00",
+ "fingerprint": "801a28bced1d3bc00dbd6a119071e6f0ece8198f849c832f3e767023d7ee3f17",
+ "result": {
+  "bytes": 368402,
+  "excluded": {},
+  "input_sha256": "2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c",
+  "name": "rust-book",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/rust-book.jsonl.gz",
+  "records_in": 111,
+  "records_out": 111,
+  "sha256": "610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5"
+}

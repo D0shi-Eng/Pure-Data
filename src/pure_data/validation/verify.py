@@ -47,8 +47,12 @@ def verify_source(m: Manifest, scan_secrets: bool = True) -> Manifest:
         m.verification_status = "FAILED"
         m.limit(f"{now()}: local data missing at verification time ({raw})")
         return m
-    if m.source_type == "git-repository" or (raw / "source" / ".git").exists():
+    # Dispatch on what is on disk, not on the declared type: a source that fell back from git to a release
+    # archive/wheel keeps a stale source_type, and a git check on a directory without .git always failed.
+    if (raw / "source" / ".git").exists():
         ok, ev = _git_clean(raw / "source", m.revision or "")
+    elif m.source_type == "git-repository" and not any(raw.iterdir()):
+        ok, ev = False, "declared git-repository but no checkout and no files on disk"
     elif (raw.parent / "metadata" / "remote_files.txt").exists():
         ok, ev, _ = _hf_check(raw, raw.parent / "metadata" / "remote_files.txt")
     else:

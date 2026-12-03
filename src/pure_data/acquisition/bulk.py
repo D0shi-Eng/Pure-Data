@@ -358,7 +358,8 @@ def mcp_registry(acq, src, m):
     dest = acq.raw_dir(src)
     dest.mkdir(parents=True, exist_ok=True)
     rows, cursor, err = [], None, []
-    for _ in range(50):
+    # follow nextCursor to the end (the former 50-page cap truncated the listing at 5,000 entries)
+    for _ in range(100000):
         try:
             d = acq.http.get_json(src.locator, **({"cursor": cursor} if cursor else {}), limit=100)
         except DownloadError as e:

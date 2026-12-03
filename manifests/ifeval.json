@@ -9,8 +9,8 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "evaluation",
-  "license": null,
-  "license_url": null,
+  "license": "Apache-2.0",
+  "license_url": "https://raw.githubusercontent.com/google-research/google-research/d1d2e9096da38ad36aab507a1e6ed249c61773c7/LICENSE",
   "redistribution_allowed": null,
   "training_use_allowed": null,
   "revision": "d1d2e9096da38ad36aab507a1e6ed249c61773c7",
@@ -35,7 +35,8 @@
     "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 12 tracked files; 12 files on disk (1183981 bytes)",
     "2026-12-03T09:42:23+00:00 integrity: git HEAD=d1d2e9096da38ad36aab507a1e6ed249c61773c7 expected=d1d2e9096da38ad36aab507a1e6ed249c61773c7; working tree clean vs commit tree",
     "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:09:32+00:00 normalized file index: 12 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:09:32+00:00 normalized file index: 12 files, 0 non-UTF-8 text files",
+    "2026-12-03T21:30:21+00:00 licence Apache-2.0 from the repository root LICENSE at the pinned revision d1d2e909 (instruction_following_eval/ has no own LICENSE: HTTP 404)"
   ],
   "known_limitations": [
     "Monorepo: only the instruction_following_eval subdirectory is in scope."

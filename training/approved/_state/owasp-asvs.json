@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "d09e57f22d5dca2890527d602a010eb31d96a4cf23e86fbd93e083a0efa31014",
+ "result": {
+  "bytes": 81522,
+  "excluded": {},
+  "input_sha256": "a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091",
+  "name": "owasp-asvs",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/owasp-asvs.jsonl.gz",
+  "records_in": 27,
+  "records_out": 27,
+  "sha256": "f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39"
+}

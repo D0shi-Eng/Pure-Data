@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "87b2f35cbc9320ffec5fc80eaa925fa565d65234eed96db058ce8965dd15b077",
+ "result": {
+  "bytes": 25903,
+  "excluded": {},
+  "input_sha256": "55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864",
+  "name": "google-eng-practices",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/google-eng-practices.jsonl.gz",
+  "records_in": 14,
+  "records_out": 14,
+  "sha256": "df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25"
+}

@@ -1,0 +1,170 @@
+{
+ "spec_versions": {
+  "v0.3": {
+   "available": false
+  },
+  "v0.4": {
+   "available": false
+  }
+ },
+ "search_log": [
+  "2026-12-03: no file attached to the session (/mnt/user-data/uploads, /mnt/attach empty)",
+  "2026-12-03: Google Drive connector failed (auth server does not support dynamic client registration)",
+  "2026-12-03: git history of D0shi-Eng/Pure-Data (all branches): no ANA-ECC paper",
+  "2026-12-03: public web search for ANA-ECC/DBAM/K-DNA/KDAC/AADC: no matching specification"
+ ],
+ "conformance": "NOT CLAIMED. Every component below is BLOCKED_NO_SPEC until the v0.3/v0.4 papers are placed in ana-ecc/spec/.",
+ "levels": {
+  "PRECURSOR": "a Pure-Data field exists that may correspond; unverified against the papers",
+  "NONE": "nothing implemented, semantics unknown"
+ },
+ "components": [
+  {
+   "id": "knowledge_blocks",
+   "name": "Knowledge Blocks",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "atom.block + B<nn> registry (normalization/atoms.py BLOCKS); Pure-Data's own numbering"
+  },
+  {
+   "id": "knowledge_cells",
+   "name": "Knowledge Cells",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "atom.cell + C<nn> in atom_id; Pure-Data's own"
+  },
+  {
+   "id": "stem_cells",
+   "name": "Stem Cells",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "atom.stem_cell + S<nn> in atom_id; Pure-Data uses it as a fact-kind group, ANA-ECC semantics unknown"
+  },
+  {
+   "id": "addressable_atoms",
+   "name": "Addressable Knowledge Atoms",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "atom_id B.C.S.A, deterministic append-only allocation, sha256 seal"
+  },
+  {
+   "id": "hierarchical_routing",
+   "name": "Hierarchical Routing",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "no routing metadata exists; the routing function/keys are defined only in the papers"
+  },
+  {
+   "id": "positive_atoms",
+   "name": "Positive Atoms",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "status=active atoms with source_verified=true are true claims; polarity field not defined"
+  },
+  {
+   "id": "negative_atoms",
+   "name": "Negative Atoms",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "training/approved/counterfactual records are false claims (label=false) linked to the refuting atom; not encoded as atoms"
+  },
+  {
+   "id": "empty_atomic_slots",
+   "name": "Empty Atomic Slots",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "no slot reservation exists"
+  },
+  {
+   "id": "dbam",
+   "name": "DBAM",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "acronym not defined anywhere available to this session"
+  },
+  {
+   "id": "k_dna",
+   "name": "K-DNA",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "not defined anywhere available to this session"
+  },
+  {
+   "id": "kdac",
+   "name": "KDAC",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "not defined anywhere available to this session"
+  },
+  {
+   "id": "aadc",
+   "name": "AADC",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "not defined anywhere available to this session"
+  },
+  {
+   "id": "knowledge_provenance",
+   "name": "Knowledge Provenance",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "source_id/url/revision/licence/location/provenance_type on every atom and record"
+  },
+  {
+   "id": "knowledge_versioning",
+   "name": "Knowledge Versioning",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "atom.version (1, or 2 when conditions were added); no version chain/parent pointer"
+  },
+  {
+   "id": "verification_rings",
+   "name": "Verification Rings",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "single-level verification object {source_verified,test_executed,test_passed,evidence}; ring structure unknown"
+  },
+  {
+   "id": "repair_transactions",
+   "name": "Repair Transactions",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "no transaction log"
+  },
+  {
+   "id": "migration_reactivation",
+   "name": "Migration and Reactivation",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "status enum includes dormant/quarantine/active; no migration records"
+  },
+  {
+   "id": "rollback",
+   "name": "Rollback",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "no rollback log (git history only)"
+  },
+  {
+   "id": "counterfactual_training",
+   "name": "Counterfactual Training",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "PRECURSOR",
+   "detail": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz (984 synthetic false claims)"
+  },
+  {
+   "id": "kei_leak_eval",
+   "name": "KEI and Leak evaluation",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "KEI metric definition and leak protocol are in the papers only"
+  },
+  {
+   "id": "retention",
+   "name": "Knowledge and Skill Retention",
+   "conformance": "BLOCKED_NO_SPEC",
+   "pure_data_today": "NONE",
+   "detail": "no retention probe sets"
+  }
+ ]
+}

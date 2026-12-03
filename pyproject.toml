@@ -12,7 +12,7 @@ dependencies = ["requests>=2.31", "numpy>=1.26"]
 
 [project.optional-dependencies]
 parquet = ["pyarrow>=14"]
-dev = ["pytest>=8", "pyarrow>=14", "numpy>=1.26"]
+dev = ["pytest>=8", "pyarrow>=14", "numpy>=1.26", "jsonschema>=4.20", "tokenizers>=0.19", "datasets>=2.19"]
 
 [project.scripts]
 pure-data = "cli.main:main"
