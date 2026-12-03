@@ -1,0 +1,41 @@
+{
+  "source_id": "rfc-editor",
+  "source_name": "RFC Editor (all RFCs)",
+  "source_url": "https://www.rfc-editor.org/",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": "internet-protocols",
+  "source_type": "http-file",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "IETF Trust Legal Provisions",
+  "license_url": "https://trustee.ietf.org/license-info",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "rfc-index.xml sha256=7a7bd809a4159c35 (9877 entries)",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:29+00:00",
+  "download_completed_at": "2026-12-03T09:21:21+00:00",
+  "expected_file_count": 64,
+  "downloaded_file_count": 64,
+  "expected_bytes": null,
+  "downloaded_bytes": 15820835,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/rfc-editor/raw",
+  "repository_path": "datasets/15-scientific-knowledge",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "64 files / 15820835 bytes fetched on 2026-12-03T09:21:21+00:00; expected 64 files / None bytes"
+  ],
+  "known_limitations": [
+    "IETF Trust legal provisions.",
+    "2026-12-03T08:55:30+00:00: DownloadError: https://www.rfc-editor.org/in-notes/tar/RFC-all.tar.gz: HTTP 404",
+    "Scope: all 63 RFCs listed with a TEXT format in rfc-index.xml."
+  ]
+}

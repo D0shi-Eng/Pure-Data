@@ -1,0 +1,40 @@
+{
+  "source_id": "commitpackft",
+  "source_name": "CommitPackFT",
+  "source_url": "https://huggingface.co/datasets/bigcode/commitpackft",
+  "resolved_url": "https://huggingface.co/datasets/bigcode/commitpackft",
+  "publisher": "bigcode",
+  "category": "02-software-engineering",
+  "subcategory": null,
+  "source_type": "huggingface-dataset",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "mit",
+  "license_url": "https://huggingface.co/datasets/bigcode/commitpackft",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "fc56fe33c030c6daa414c2b112c932b8eed085e6",
+  "snapshot_date": "2023-08-20",
+  "download_started_at": "2026-12-03T08:51:55+00:00",
+  "download_completed_at": "2026-12-03T08:55:40+00:00",
+  "expected_file_count": 282,
+  "downloaded_file_count": 282,
+  "expected_bytes": 1580515642,
+  "downloaded_bytes": 1580515642,
+  "record_count": null,
+  "sha256_manifest": "a4b502c9da92e259d3ec9a8b0a6628196dbd26885eaec088cf6bd28190ced709",
+  "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/commits/commitpackft/raw",
+  "repository_path": "datasets/02-software-engineering/commits",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "HF revision fc56fe33c030c6daa414c2b112c932b8eed085e6: 280/282 files, 275 verified against LFS sha256, sizes checked for all",
+    "HF revision fc56fe33c030c6daa414c2b112c932b8eed085e6: 282/282 files, 277 verified against LFS sha256, sizes checked for all"
+  ],
+  "known_limitations": [
+    "2 file errors, first: https://huggingface.co/datasets/bigcode/commitpackft/resolve/fc56fe33c030c6daa414c2b112c932b8eed085e6/data/c#/data.jsonl: HTTP 404"
+  ]
+}

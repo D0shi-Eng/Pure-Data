@@ -1,0 +1,41 @@
+{
+  "source_id": "rust-docs",
+  "source_name": "Rust documentation",
+  "source_url": "https://doc.rust-lang.org/",
+  "resolved_url": "https://github.com/rust-lang/rust",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "a8e6cff860164451493592a5cd65861d84a47218",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:05+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/rust/rust/raw",
+  "repository_path": "datasets/01-programming/languages/rust",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "Content held by git source rust at revision a8e6cff860164451493592a5cd65861d84a47218."
+  ],
+  "known_limitations": [
+    "site unreachable: HTTPSConnectionPool(host='doc.rust-lang.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+    "Not crawled: content is acquired from its official source repository rust-lang/rust (see the git source with that locator) to avoid duplicates.",
+    "site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='doc.rust-lang.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent pr"
+  ]
+}

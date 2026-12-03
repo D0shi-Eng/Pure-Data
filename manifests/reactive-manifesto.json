@@ -1,0 +1,39 @@
+{
+  "source_id": "reactive-manifesto",
+  "source_name": "Reactive Manifesto",
+  "source_url": "https://github.com/reactivemanifesto/reactivemanifesto",
+  "resolved_url": "https://github.com/reactivemanifesto/reactivemanifesto.git",
+  "publisher": null,
+  "category": "04-clean-code-architecture",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "67898b50340b4bd5e3903952cfac0d1ba64a0392",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:56+00:00",
+  "download_completed_at": "2026-12-03T08:50:57+00:00",
+  "expected_file_count": 32,
+  "downloaded_file_count": 32,
+  "expected_bytes": null,
+  "downloaded_bytes": 451152,
+  "record_count": null,
+  "sha256_manifest": "4da891b2164a17fecdc2f8fccafed5dcc10836f006f261e9264c9a8a76c7372d",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/reactive-manifesto/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 67898b50340b4bd5e3903952cfac0d1ba64a0392; 32 tracked files; 32 files on disk (451152 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/reactivemanifesto/reactivemanifesto: HTTP 403"
+  ]
+}

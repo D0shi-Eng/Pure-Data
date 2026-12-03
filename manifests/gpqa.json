@@ -1,0 +1,39 @@
+{
+  "source_id": "gpqa",
+  "source_name": "GPQA",
+  "source_url": "https://github.com/idavidrein/gpqa",
+  "resolved_url": "https://github.com/idavidrein/gpqa.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "56686c06f5e19865c153de0fdb11be3890014df7",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:14+00:00",
+  "download_completed_at": "2026-12-03T08:53:16+00:00",
+  "expected_file_count": 35,
+  "downloaded_file_count": 35,
+  "expected_bytes": null,
+  "downloaded_bytes": 12851693,
+  "record_count": null,
+  "sha256_manifest": "87560f50b04306c795841b2bf50d9b3c05632ef32e0f41217a9506085d1179c2",
+  "local_path": "/home/user/pure-data-store/evaluation/reasoning/gpqa/raw",
+  "repository_path": "evaluation/reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 56686c06f5e19865c153de0fdb11be3890014df7; 35 tracked files; 35 files on disk (12851693 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/idavidrein/gpqa: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "dotnet-docs",
+  "source_name": "dotnet/docs",
+  "source_url": "https://github.com/dotnet/docs",
+  "resolved_url": "https://github.com/dotnet/docs.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "82af630dfebe8666e4c6011c52b049f0300cf5fc",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:37+00:00",
+  "download_completed_at": "2026-12-03T08:49:56+00:00",
+  "expected_file_count": 23783,
+  "downloaded_file_count": 23783,
+  "expected_bytes": null,
+  "downloaded_bytes": 384518479,
+  "record_count": null,
+  "sha256_manifest": "d9c80aa4938100a3f6784c4da143944af2a411bec86c2dd7405e638d9d6abffa",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/csharp/dotnet-docs/raw",
+  "repository_path": "datasets/01-programming/languages/csharp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 82af630dfebe8666e4c6011c52b049f0300cf5fc; 23783 tracked files; 23783 files on disk (384518479 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/dotnet/docs: HTTP 403"
+  ]
+}

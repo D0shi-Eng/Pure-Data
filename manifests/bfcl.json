@@ -1,0 +1,39 @@
+{
+  "source_id": "bfcl",
+  "source_name": "Berkeley Function Calling Leaderboard",
+  "source_url": "https://gorilla.cs.berkeley.edu/leaderboard",
+  "resolved_url": "https://github.com/ShishirPatil/gorilla.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "mixed",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:17+00:00",
+  "download_completed_at": "2026-12-03T08:53:22+00:00",
+  "expected_file_count": 534,
+  "downloaded_file_count": 534,
+  "expected_bytes": null,
+  "downloaded_bytes": 187609399,
+  "record_count": null,
+  "sha256_manifest": "517ee37081ca7d7e10a6f6380cc321f87d3a4e2d42485a6ff5e648fabe00e41e",
+  "local_path": "/home/user/pure-data-store/evaluation/tool-calling/bfcl/raw",
+  "repository_path": "evaluation/tool-calling",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 6ea57973c7a6097fd7c5915698c54c17c5b1b6c8; 534 tracked files; 534 files on disk (187609399 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/ShishirPatil/gorilla: HTTP 403"
+  ]
+}

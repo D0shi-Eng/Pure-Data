@@ -1,0 +1,39 @@
+{
+  "source_id": "fastapi",
+  "source_name": "FastAPI",
+  "source_url": "https://github.com/fastapi/fastapi",
+  "resolved_url": "https://github.com/fastapi/fastapi.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "0f7b6fd38a70f53680cc4b78123873c41c6ae04a",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:27+00:00",
+  "download_completed_at": "2026-12-03T08:51:29+00:00",
+  "expected_file_count": 3291,
+  "downloaded_file_count": 3291,
+  "expected_bytes": null,
+  "downloaded_bytes": 35934340,
+  "record_count": null,
+  "sha256_manifest": "2b7a6fdd46d0b2c0ef63cc79c4687014ca0f0018e811f9dbb47a504fd7b3f1a6",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/fastapi/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 0f7b6fd38a70f53680cc4b78123873c41c6ae04a; 3291 tracked files; 3291 files on disk (35934340 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/fastapi/fastapi: HTTP 403"
+  ]
+}

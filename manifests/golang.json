@@ -1,0 +1,39 @@
+{
+  "source_id": "golang",
+  "source_name": "Go",
+  "source_url": "https://github.com/golang/go",
+  "resolved_url": "https://github.com/golang/go.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:33+00:00",
+  "download_completed_at": "2026-12-03T08:49:47+00:00",
+  "expected_file_count": 16596,
+  "downloaded_file_count": 16596,
+  "expected_bytes": null,
+  "downloaded_bytes": 160259894,
+  "record_count": null,
+  "sha256_manifest": "473b1843adf3b5a7297025397805fa7fecf484918cce4daaf63fa859c511d737",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/go/golang/raw",
+  "repository_path": "datasets/01-programming/languages/go",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 74f57fa2fc09dd419c7ec6e907f212c09de5edbf; 16596 tracked files; 16596 files on disk (160259894 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/golang/go: HTTP 403"
+  ]
+}

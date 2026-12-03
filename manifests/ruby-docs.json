@@ -1,0 +1,41 @@
+{
+  "source_id": "ruby-docs",
+  "source_name": "Ruby documentation",
+  "source_url": "https://www.ruby-lang.org/en/documentation/",
+  "resolved_url": "https://github.com/ruby/ruby",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "75078c9cc813acc3e097cde5614e37455c775ca4",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:05+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/ruby/ruby/raw",
+  "repository_path": "datasets/01-programming/languages/ruby",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "https://www.ruby-lang.org/en/documentation/ reachable: HTTP 200 (50835 bytes landing page) on 2026-12-03T08:59:06+00:00",
+    "https://www.ruby-lang.org/en/documentation/ reachable: HTTP 200 (50835 bytes landing page) on 2026-12-03T09:00:31+00:00",
+    "Content held by git source ruby at revision 75078c9cc813acc3e097cde5614e37455c775ca4."
+  ],
+  "known_limitations": [
+    "Not crawled: content is acquired from its official source repository ruby/ruby (see the git source with that locator) to avoid duplicates."
+  ]
+}

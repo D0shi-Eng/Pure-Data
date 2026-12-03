@@ -1,0 +1,39 @@
+{
+  "source_id": "arxiv-bulk",
+  "source_name": "arXiv bulk data",
+  "source_url": "https://info.arxiv.org/help/bulk_data.html",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": "academic-metadata",
+  "source_type": "bulk-archive",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "per-paper (metadata CC0)",
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "OAI-PMH set=cs from=2024-01-01 until=2024-01-02 (first page)",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:34+00:00",
+  "download_completed_at": "2026-12-03T09:24:37+00:00",
+  "expected_file_count": null,
+  "downloaded_file_count": 1,
+  "expected_bytes": null,
+  "downloaded_bytes": 1681431,
+  "record_count": 570,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/arxiv-bulk/raw",
+  "repository_path": "datasets/15-scientific-knowledge",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "1 files / 1681431 bytes fetched on 2026-12-03T09:24:37+00:00; expected None files / None bytes"
+  ],
+  "known_limitations": [
+    "Metadata only for a one-day cs window (first OAI page). Full texts live in requester-pays S3 (s3://arxiv) which needs a paid AWS account — not used."
+  ]
+}

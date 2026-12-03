@@ -1,0 +1,41 @@
+{
+  "source_id": "owasp-cheatsheets-site",
+  "source_name": "OWASP Cheat Sheets (site)",
+  "source_url": "https://cheatsheetseries.owasp.org/",
+  "resolved_url": "https://github.com/OWASP/CheatSheetSeries",
+  "publisher": null,
+  "category": "09-cybersecurity",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:08+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-cheatsheets/raw",
+  "repository_path": "datasets/09-cybersecurity",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "https://cheatsheetseries.owasp.org/ reachable: HTTP 200 (63967 bytes landing page) on 2026-12-03T08:59:09+00:00",
+    "https://cheatsheetseries.owasp.org/ reachable: HTTP 200 (63967 bytes landing page) on 2026-12-03T09:00:33+00:00",
+    "Content held by git source owasp-cheatsheets at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe."
+  ],
+  "known_limitations": [
+    "Not crawled: content is acquired from its official source repository OWASP/CheatSheetSeries (see the git source with that locator) to avoid duplicates."
+  ]
+}

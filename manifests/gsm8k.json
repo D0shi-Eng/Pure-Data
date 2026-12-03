@@ -1,0 +1,39 @@
+{
+  "source_id": "gsm8k",
+  "source_name": "GSM8K",
+  "source_url": "https://github.com/openai/grade-school-math",
+  "resolved_url": "https://github.com/openai/grade-school-math.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:12+00:00",
+  "download_completed_at": "2026-12-03T08:53:14+00:00",
+  "expected_file_count": 14,
+  "downloaded_file_count": 14,
+  "expected_bytes": null,
+  "downloaded_bytes": 14356149,
+  "record_count": null,
+  "sha256_manifest": "5bd89e87b0af3bde51e269c3ff616ad91583a681b452aee4db0921b1e20a4120",
+  "local_path": "/home/user/pure-data-store/evaluation/mathematics/gsm8k/raw",
+  "repository_path": "evaluation/mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 3101c7d5072418e28b9008a6636bde82a006892c; 14 tracked files; 14 files on disk (14356149 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/openai/grade-school-math: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "polars",
+  "source_name": "Polars",
+  "source_url": "https://github.com/pola-rs/polars",
+  "resolved_url": "https://github.com/pola-rs/polars.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "65322c27fe619450d9e6790fd2b0cb11df21ace7",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:41+00:00",
+  "download_completed_at": "2026-12-03T08:51:45+00:00",
+  "expected_file_count": 3770,
+  "downloaded_file_count": 3767,
+  "expected_bytes": null,
+  "downloaded_bytes": 41058312,
+  "record_count": null,
+  "sha256_manifest": "71b42883e30d8cd4e1b9071fb0415a27f3cdf6e6fc2a28ca04bc7921de7315a0",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/polars/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 65322c27fe619450d9e6790fd2b0cb11df21ace7; 3770 tracked files; 3767 files on disk (41058312 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/pola-rs/polars: HTTP 403"
+  ]
+}

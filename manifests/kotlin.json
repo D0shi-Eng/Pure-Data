@@ -1,0 +1,39 @@
+{
+  "source_id": "kotlin",
+  "source_name": "Kotlin",
+  "source_url": "https://github.com/JetBrains/kotlin",
+  "resolved_url": "https://github.com/JetBrains/kotlin.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:53+00:00",
+  "download_completed_at": "2026-12-03T08:56:13+00:00",
+  "expected_file_count": 116478,
+  "downloaded_file_count": 116477,
+  "expected_bytes": null,
+  "downloaded_bytes": 340579602,
+  "record_count": null,
+  "sha256_manifest": "990bf5cf8d48a752445f44c0a640a64f9380842aacf23038ade3aa01ae0be580",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/kotlin/kotlin/raw",
+  "repository_path": "datasets/01-programming/languages/kotlin",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 1596ed69812b8c481a43cba09e1f5f0e8f4ad7b6; 116478 tracked files; 116477 files on disk (340579602 bytes)"
+  ],
+  "known_limitations": [
+    "5 files are Git-LFS pointers, not content (LFS smudge skipped)."
+  ]
+}

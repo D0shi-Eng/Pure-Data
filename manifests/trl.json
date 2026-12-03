@@ -1,0 +1,39 @@
+{
+  "source_id": "trl",
+  "source_name": "TRL",
+  "source_url": "https://github.com/huggingface/trl",
+  "resolved_url": "https://github.com/huggingface/trl.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "45869426737a6c8a53d00a3d2f25cb8775fc365b",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:19+00:00",
+  "download_completed_at": "2026-12-03T08:52:21+00:00",
+  "expected_file_count": 728,
+  "downloaded_file_count": 725,
+  "expected_bytes": null,
+  "downloaded_bytes": 11536518,
+  "record_count": null,
+  "sha256_manifest": "b846903ae1ded8431988392afd36a485e6b65e539fd1ca1c022a05d7df5df642",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/trl/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 45869426737a6c8a53d00a3d2f25cb8775fc365b; 728 tracked files; 725 files on disk (11536518 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/trl: HTTP 403"
+  ]
+}

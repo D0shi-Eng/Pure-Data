@@ -1,0 +1,14 @@
+# Pure-Data runtime configuration. Every key can be overridden with PURE_DATA_<KEY> env vars.
+# store_root = "D:/Pure-Data-store"        # Windows example; default: ../pure-data-store next to the repo
+max_concurrent_downloads = 4
+rate_limit_bytes_per_sec = 0               # 0 = unlimited
+disk_quota_bytes = 48318382080             # 45 GiB for the whole store
+per_source_quota_bytes = 2147483648        # 2 GiB per source per run; larger sources become PARTIAL
+min_free_bytes = 8589934592                # always keep 8 GiB free
+retries = 5
+backoff_base_sec = 2.0
+timeout_sec = 120
+verify_checksums = true
+allowed_licenses = []                      # empty = record licences, filter nothing
+hf_token_env = "HF_TOKEN"
+github_token_env = "GITHUB_TOKEN"

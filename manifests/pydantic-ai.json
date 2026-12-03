@@ -1,0 +1,39 @@
+{
+  "source_id": "pydantic-ai",
+  "source_name": "Pydantic AI",
+  "source_url": "https://github.com/pydantic/pydantic-ai",
+  "resolved_url": "https://github.com/pydantic/pydantic-ai.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c131a4b8a44f3fe1db362e4bd968200b836b47d1",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:02+00:00",
+  "download_completed_at": "2026-12-03T08:51:12+00:00",
+  "expected_file_count": 7244,
+  "downloaded_file_count": 7205,
+  "expected_bytes": null,
+  "downloaded_bytes": 405643056,
+  "record_count": null,
+  "sha256_manifest": "0d6779707202850a8acc9364f076c2fe52e9f4ebf41054c7c9ae3f72ea7840c7",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/pydantic-ai/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c131a4b8a44f3fe1db362e4bd968200b836b47d1; 7244 tracked files; 7205 files on disk (405643056 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/pydantic/pydantic-ai: HTTP 403"
+  ]
+}

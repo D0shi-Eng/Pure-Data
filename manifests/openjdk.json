@@ -1,0 +1,39 @@
+{
+  "source_id": "openjdk",
+  "source_name": "OpenJDK",
+  "source_url": "https://github.com/openjdk/jdk",
+  "resolved_url": "https://github.com/openjdk/jdk.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "2c5d038a92f5684fdebaee10d18b74fa89f4c96f",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:47+00:00",
+  "download_completed_at": "2026-12-03T08:50:58+00:00",
+  "expected_file_count": 72323,
+  "downloaded_file_count": 72323,
+  "expected_bytes": null,
+  "downloaded_bytes": 703537326,
+  "record_count": null,
+  "sha256_manifest": "b8ff774807f5e57ca03f6c5be4e137322a68a070048dff1bf3f52c420bc8484a",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/java/openjdk/raw",
+  "repository_path": "datasets/01-programming/languages/java",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 2c5d038a92f5684fdebaee10d18b74fa89f4c96f; 72323 tracked files; 72323 files on disk (703537326 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/openjdk/jdk: HTTP 403"
+  ]
+}

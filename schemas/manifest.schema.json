@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/D0shi-Eng/Pure-Data/schemas/manifest.schema.json",
+  "title": "Pure-Data source manifest",
+  "type": "object",
+  "required": [
+    "source_id",
+    "source_name",
+    "source_url",
+    "download_status",
+    "verification_status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resolved_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "subcategory": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "role": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "license_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "redistribution_allowed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "training_use_allowed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "snapshot_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "download_started_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "download_completed_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expected_file_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "downloaded_file_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "expected_bytes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "downloaded_bytes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "record_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "sha256_manifest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "local_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repository_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "download_status": {
+      "enum": [
+        "ACCESS_RESTRICTED",
+        "DOWNLOADED",
+        "DOWNLOADING",
+        "FAILED",
+        "LICENSE_RESTRICTED",
+        "PARTIAL",
+        "PENDING",
+        "SOURCE_UNAVAILABLE",
+        "STORAGE_BLOCKED",
+        "VERIFIED"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "ACCESS_RESTRICTED",
+        "DOWNLOADED",
+        "DOWNLOADING",
+        "FAILED",
+        "LICENSE_RESTRICTED",
+        "PARTIAL",
+        "PENDING",
+        "SOURCE_UNAVAILABLE",
+        "STORAGE_BLOCKED",
+        "VERIFIED"
+      ]
+    },
+    "publication_status": {
+      "type": "string"
+    },
+    "contains_synthetic_data": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "contains_evaluation_data": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "verification_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "known_limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.parquet binary
+*.gz binary
+*.ps1 text eol=crlf

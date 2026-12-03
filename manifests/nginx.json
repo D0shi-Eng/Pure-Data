@@ -1,0 +1,39 @@
+{
+  "source_id": "nginx",
+  "source_name": "NGINX",
+  "source_url": "https://github.com/nginx/nginx",
+  "resolved_url": "https://github.com/nginx/nginx.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "e76b6746c92d8b1167f361977032d123f8f92393",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:27+00:00",
+  "download_completed_at": "2026-12-03T08:51:28+00:00",
+  "expected_file_count": 544,
+  "downloaded_file_count": 544,
+  "expected_bytes": null,
+  "downloaded_bytes": 8252034,
+  "record_count": null,
+  "sha256_manifest": "30b1e300a9859801916b2aef8707f40ed7d489117582f461334f09b10c4b9190",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/nginx/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == e76b6746c92d8b1167f361977032d123f8f92393; 544 tracked files; 544 files on disk (8252034 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/nginx/nginx: HTTP 403"
+  ]
+}

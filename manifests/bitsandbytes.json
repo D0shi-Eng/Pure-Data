@@ -1,0 +1,39 @@
+{
+  "source_id": "bitsandbytes",
+  "source_name": "bitsandbytes",
+  "source_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+  "resolved_url": "https://github.com/bitsandbytes-foundation/bitsandbytes.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "aedd0e3a63d8cd8c1af3b7876054225a75d83b8b",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:49+00:00",
+  "download_completed_at": "2026-12-03T08:52:50+00:00",
+  "expected_file_count": 188,
+  "downloaded_file_count": 188,
+  "expected_bytes": null,
+  "downloaded_bytes": 1812810,
+  "record_count": null,
+  "sha256_manifest": "9b2919464d2a30f364c796d7a57a451ef28aae0042ed8bc7010b057dfb61667e",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/bitsandbytes/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; 188 tracked files; 188 files on disk (1812810 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/bitsandbytes-foundation/bitsandbytes: HTTP 403"
+  ]
+}

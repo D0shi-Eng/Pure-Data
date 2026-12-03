@@ -1,0 +1,39 @@
+{
+  "source_id": "moby",
+  "source_name": "Docker Moby",
+  "source_url": "https://github.com/moby/moby",
+  "resolved_url": "https://github.com/moby/moby.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:12+00:00",
+  "download_completed_at": "2026-12-03T08:51:20+00:00",
+  "expected_file_count": 13528,
+  "downloaded_file_count": 13522,
+  "expected_bytes": null,
+  "downloaded_bytes": 112793112,
+  "record_count": null,
+  "sha256_manifest": "04127cb746f2c67fff92e270b4b36c96047b851e49f79bf09db79985284afa76",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/moby/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; 13528 tracked files; 13522 files on disk (112793112 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/moby/moby: HTTP 403"
+  ]
+}

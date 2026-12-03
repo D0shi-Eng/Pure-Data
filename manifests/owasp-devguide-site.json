@@ -1,0 +1,41 @@
+{
+  "source_id": "owasp-devguide-site",
+  "source_name": "OWASP Developer Guide (site)",
+  "source_url": "https://devguide.owasp.org/",
+  "resolved_url": "https://github.com/OWASP/www-project-developer-guide",
+  "publisher": null,
+  "category": "09-cybersecurity",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8544797b0e9cdc449549e429ffb07730532d0a08",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:09+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-devguide/raw",
+  "repository_path": "datasets/09-cybersecurity",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "Content held by git source owasp-devguide at revision 8544797b0e9cdc449549e429ffb07730532d0a08."
+  ],
+  "known_limitations": [
+    "site unreachable: HTTPSConnectionPool(host='devguide.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+    "Not crawled: content is acquired from its official source repository OWASP/www-project-developer-guide (see the git source with that locator) to avoid duplicates.",
+    "site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='devguide.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent p"
+  ]
+}

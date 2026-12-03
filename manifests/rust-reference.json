@@ -1,0 +1,39 @@
+{
+  "source_id": "rust-reference",
+  "source_name": "Rust Reference",
+  "source_url": "https://github.com/rust-lang/reference",
+  "resolved_url": "https://github.com/rust-lang/reference.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c4b085f522ff985974ce663697f9b2049bb93891",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:31+00:00",
+  "download_completed_at": "2026-12-03T08:49:32+00:00",
+  "expected_file_count": 213,
+  "downloaded_file_count": 213,
+  "expected_bytes": null,
+  "downloaded_bytes": 1622746,
+  "record_count": null,
+  "sha256_manifest": "ce07f885ef673b864401871ed2a59f05c498805c56728c45ab841453916da085",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/rust/rust-reference/raw",
+  "repository_path": "datasets/01-programming/languages/rust",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c4b085f522ff985974ce663697f9b2049bb93891; 213 tracked files; 213 files on disk (1622746 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/rust-lang/reference: HTTP 403"
+  ]
+}

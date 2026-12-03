@@ -1,0 +1,39 @@
+{
+  "source_id": "sympy",
+  "source_name": "SymPy",
+  "source_url": "https://github.com/sympy/sympy",
+  "resolved_url": "https://github.com/sympy/sympy.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "db88e21291aeabc2ec3ca58953e3ad9669f867cb",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:04+00:00",
+  "download_completed_at": "2026-12-03T08:52:08+00:00",
+  "expected_file_count": 2097,
+  "downloaded_file_count": 2097,
+  "expected_bytes": null,
+  "downloaded_bytes": 34251815,
+  "record_count": null,
+  "sha256_manifest": "b428f84e0152a2f5e1b957978eadccdf112384b39aae72b8de101c686ffd6b7a",
+  "local_path": "/home/user/pure-data-store/datasets/10-mathematics/sympy/raw",
+  "repository_path": "datasets/10-mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == db88e21291aeabc2ec3ca58953e3ad9669f867cb; 2097 tracked files; 2097 files on disk (34251815 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/sympy/sympy: HTTP 403"
+  ]
+}

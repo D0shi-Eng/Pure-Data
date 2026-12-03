@@ -1,0 +1,39 @@
+{
+  "source_id": "lean4",
+  "source_name": "Lean 4",
+  "source_url": "https://github.com/leanprover/lean4",
+  "resolved_url": "https://github.com/leanprover/lean4.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "3158840ce555275ad679a47fd224d887b45d3d88",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:55+00:00",
+  "download_completed_at": "2026-12-03T08:53:12+00:00",
+  "expected_file_count": 15752,
+  "downloaded_file_count": 15741,
+  "expected_bytes": null,
+  "downloaded_bytes": 780975876,
+  "record_count": null,
+  "sha256_manifest": "fb0a80b74eb907dad27dee082cbbfe83fb9abc863e34e9c033dfdfa3d7e99ac8",
+  "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/lean4/raw",
+  "repository_path": "datasets/11-logic-reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 3158840ce555275ad679a47fd224d887b45d3d88; 15752 tracked files; 15741 files on disk (780975876 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/leanprover/lean4: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "langgraph",
+  "source_name": "LangGraph",
+  "source_url": "https://github.com/langchain-ai/langgraph",
+  "resolved_url": "https://github.com/langchain-ai/langgraph.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "ed12195265e10ec7c7adb7f44234120bc9a09db0",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:59+00:00",
+  "download_completed_at": "2026-12-03T08:51:00+00:00",
+  "expected_file_count": 707,
+  "downloaded_file_count": 707,
+  "expected_bytes": null,
+  "downloaded_bytes": 14199734,
+  "record_count": null,
+  "sha256_manifest": "df9947a22770a335d84fec822eba2a9237ab72ce0c47e498d9065d45b2507ff2",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/langgraph/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == ed12195265e10ec7c7adb7f44234120bc9a09db0; 707 tracked files; 707 files on disk (14199734 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/langchain-ai/langgraph: HTTP 403"
+  ]
+}

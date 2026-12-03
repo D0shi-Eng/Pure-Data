@@ -1,0 +1,42 @@
+{
+  "source_id": "codesearchnet",
+  "source_name": "CodeSearchNet",
+  "source_url": "https://github.com/github/CodeSearchNet",
+  "resolved_url": "https://github.com/github/CodeSearchNet.git",
+  "publisher": null,
+  "category": "02-software-engineering",
+  "subcategory": "code-docstring",
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "106e827405c968597da938f6b373d30183918869",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:29+00:00",
+  "download_completed_at": "2026-12-03T08:49:32+00:00",
+  "expected_file_count": 162,
+  "downloaded_file_count": 162,
+  "expected_bytes": null,
+  "downloaded_bytes": 111637748,
+  "record_count": null,
+  "sha256_manifest": "208241ea8e61a7871a64a532c47c2f277d292155f7ffd311df0481f769d2441a",
+  "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/codesearchnet/raw",
+  "repository_path": "datasets/02-software-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 106e827405c968597da938f6b373d30183918869; 162 tracked files; 162 files on disk (111637748 bytes)",
+    "2026-12-03T09:24:43+00:00 integrity: git HEAD=106e827405c968597da938f6b373d30183918869 expected=106e827405c968597da938f6b373d30183918869; working tree clean vs commit tree",
+    "2026-12-03T09:24:43+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+  ],
+  "known_limitations": [
+    "The GitHub repo holds tooling; the corpus zips were hosted on S3 (s3.amazonaws.com/code-search-net) which GitHub archived.",
+    "GitHub metadata unavailable: https://api.github.com/repos/github/CodeSearchNet: HTTP 403"
+  ]
+}

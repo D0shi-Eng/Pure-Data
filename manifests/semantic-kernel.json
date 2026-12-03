@@ -1,0 +1,39 @@
+{
+  "source_id": "semantic-kernel",
+  "source_name": "Microsoft Semantic Kernel",
+  "source_url": "https://github.com/microsoft/semantic-kernel",
+  "resolved_url": "https://github.com/microsoft/semantic-kernel.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "daed0790ae666135a0c9945113d33f5b5f2d330d",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:59+00:00",
+  "download_completed_at": "2026-12-03T08:51:02+00:00",
+  "expected_file_count": 4863,
+  "downloaded_file_count": 4863,
+  "expected_bytes": null,
+  "downloaded_bytes": 47829320,
+  "record_count": null,
+  "sha256_manifest": "fb45dfd2bf0893e167e9945b804843208dadd096f45f840ce752f95ea153215e",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/semantic-kernel/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == daed0790ae666135a0c9945113d33f5b5f2d330d; 4863 tracked files; 4863 files on disk (47829320 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/microsoft/semantic-kernel: HTTP 403"
+  ]
+}

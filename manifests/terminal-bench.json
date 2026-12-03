@@ -1,0 +1,39 @@
+{
+  "source_id": "terminal-bench",
+  "source_name": "Terminal-Bench",
+  "source_url": "https://github.com/laude-institute/terminal-bench",
+  "resolved_url": "https://github.com/laude-institute/terminal-bench.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:06+00:00",
+  "download_completed_at": "2026-12-03T08:53:12+00:00",
+  "expected_file_count": 2474,
+  "downloaded_file_count": 2474,
+  "expected_bytes": null,
+  "downloaded_bytes": 170434594,
+  "record_count": null,
+  "sha256_manifest": "cd5534ac80549930bb1d094f3e347ac71657df2c83fb948bda8ce11a90207479",
+  "local_path": "/home/user/pure-data-store/evaluation/agents/terminal-bench/raw",
+  "repository_path": "evaluation/agents",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == d28711d0da2675d0bb1d56de45ae5df6082438a3; 2474 tracked files; 2474 files on disk (170434594 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/laude-institute/terminal-bench: HTTP 403"
+  ]
+}

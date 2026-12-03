@@ -1,0 +1,41 @@
+{
+  "source_id": "json-schema",
+  "source_name": "JSON Schema",
+  "source_url": "https://json-schema.org/",
+  "resolved_url": "https://github.com/json-schema-org/json-schema-spec",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:08+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/json-schema-spec/raw",
+  "repository_path": "datasets/08-tool-calling",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "https://json-schema.org/ reachable: HTTP 200 (109864 bytes landing page) on 2026-12-03T08:59:08+00:00",
+    "https://json-schema.org/ reachable: HTTP 200 (109864 bytes landing page) on 2026-12-03T09:00:33+00:00",
+    "Content held by git source json-schema-spec at revision 6c537d36f4781f48c27015e7f2bddaf7bcac0308."
+  ],
+  "known_limitations": [
+    "Not crawled: content is acquired from its official source repository json-schema-org/json-schema-spec (see the git source with that locator) to avoid duplicates."
+  ]
+}

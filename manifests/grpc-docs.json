@@ -1,0 +1,42 @@
+{
+  "source_id": "grpc-docs",
+  "source_name": "gRPC docs",
+  "source_url": "https://grpc.io/docs/",
+  "resolved_url": "https://github.com/grpc/grpc.io.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "1ab023833e329a77051bf6129234d11482283603",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:08+00:00",
+  "download_completed_at": "2026-12-03T09:00:34+00:00",
+  "expected_file_count": 392,
+  "downloaded_file_count": 391,
+  "expected_bytes": null,
+  "downloaded_bytes": 20643354,
+  "record_count": null,
+  "sha256_manifest": "001a7d6d7b79e39ba58f1070c470b909775b9d4b2b08eec7a7898e80b719c9ad",
+  "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/grpc-docs/raw",
+  "repository_path": "datasets/08-tool-calling",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 1ab023833e329a77051bf6129234d11482283603; 392 tracked files; 391 files on disk (20643354 bytes)"
+  ],
+  "known_limitations": [
+    "site unreachable: HTTPSConnectionPool(host='grpc.io', port=443): Max retries exceeded with url: /docs/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+    "Website not crawled; mirrored from its official source repository grpc/grpc.io.",
+    "Contains git submodules; submodule contents are NOT fetched (separate upstreams).",
+    "site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='grpc.io', port=443): Max retries exceeded with url: /docs/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: "
+  ]
+}

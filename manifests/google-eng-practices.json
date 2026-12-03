@@ -1,0 +1,39 @@
+{
+  "source_id": "google-eng-practices",
+  "source_name": "Google Engineering Practices",
+  "source_url": "https://github.com/google/eng-practices",
+  "resolved_url": "https://github.com/google/eng-practices.git",
+  "publisher": null,
+  "category": "04-clean-code-architecture",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:41+00:00",
+  "download_completed_at": "2026-12-03T08:50:42+00:00",
+  "expected_file_count": 17,
+  "downloaded_file_count": 17,
+  "expected_bytes": null,
+  "downloaded_bytes": 91679,
+  "record_count": null,
+  "sha256_manifest": "0f169edfa04d75721eab71bffcc9b3295918b53c0b9bf12874a32af8aeeaf8b1",
+  "local_path": "/home/user/pure-data-store/datasets/03-clean-code/google-eng-practices/raw",
+  "repository_path": "datasets/03-clean-code",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c; 17 tracked files; 17 files on disk (91679 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/google/eng-practices: HTTP 403"
+  ]
+}

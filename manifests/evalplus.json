@@ -1,0 +1,39 @@
+{
+  "source_id": "evalplus",
+  "source_name": "EvalPlus",
+  "source_url": "https://github.com/evalplus/evalplus",
+  "resolved_url": "https://github.com/evalplus/evalplus.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:03+00:00",
+  "download_completed_at": "2026-12-03T08:53:05+00:00",
+  "expected_file_count": 126,
+  "downloaded_file_count": 126,
+  "expected_bytes": null,
+  "downloaded_bytes": 932466,
+  "record_count": null,
+  "sha256_manifest": "db0958c41f64ba37f05afb5a44120600a282505729c6a480ba10ddab4ad7234e",
+  "local_path": "/home/user/pure-data-store/evaluation/coding/evalplus/raw",
+  "repository_path": "evaluation/coding",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/evalplus/evalplus: HTTP 403"
+  ]
+}

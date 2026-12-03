@@ -1,0 +1,39 @@
+{
+  "source_id": "mmlu-pro",
+  "source_name": "MMLU-Pro",
+  "source_url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+  "resolved_url": "https://github.com/TIGER-AI-Lab/MMLU-Pro.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "f418b116db00b065c2aea046518d8fcf74d39872",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:10+00:00",
+  "download_completed_at": "2026-12-03T08:53:23+00:00",
+  "expected_file_count": 71,
+  "downloaded_file_count": 71,
+  "expected_bytes": null,
+  "downloaded_bytes": 209507591,
+  "record_count": null,
+  "sha256_manifest": "a0598d3c229710a7ab900d2df2eac61dc90555844bf57772cd5db18536a5ffc6",
+  "local_path": "/home/user/pure-data-store/evaluation/general-knowledge/mmlu-pro/raw",
+  "repository_path": "evaluation/general-knowledge",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == f418b116db00b065c2aea046518d8fcf74d39872; 71 tracked files; 71 files on disk (209507591 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/TIGER-AI-Lab/MMLU-Pro: HTTP 403"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source_id": "stackexchange-dumps",
+  "source_name": "Stack Exchange Data Dumps",
+  "source_url": "https://archive.org/details/stackexchange",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "02-software-engineering",
+  "subcategory": "q-and-a",
+  "source_type": "bulk-archive",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://stackoverflow.com/help/licensing",
+  "redistribution_allowed": true,
+  "training_use_allowed": null,
+  "revision": "archive.org item stackexchange, updated 2014-01-21 18:54:32",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:33+00:00",
+  "download_completed_at": "2026-12-03T08:55:34+00:00",
+  "expected_file_count": 371,
+  "downloaded_file_count": 0,
+  "expected_bytes": 99092341190,
+  "downloaded_bytes": 0,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/stackexchange-dumps/raw",
+  "repository_path": "datasets/02-software-engineering",
+  "download_status": "FAILED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "0 files / 0 bytes fetched on 2026-12-03T08:55:34+00:00; expected 371 files / 99092341190 bytes"
+  ],
+  "known_limitations": [
+    "CC BY-SA; requires attribution.",
+    "Complete per-site 7z archives downloaded smallest-first within the per-source quota; remaining sites listed in metadata/remote_files.json.",
+    "1 errors; first: network policy blocked host archive.org (egress proxy refused tunnel)"
+  ]
+}

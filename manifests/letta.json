@@ -1,0 +1,39 @@
+{
+  "source_id": "letta",
+  "source_name": "Letta",
+  "source_url": "https://github.com/letta-ai/letta",
+  "resolved_url": "https://github.com/letta-ai/letta.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8816d3a8516893bfdc0fa14bfb1235226012e295",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:01+00:00",
+  "download_completed_at": "2026-12-03T08:51:02+00:00",
+  "expected_file_count": 12,
+  "downloaded_file_count": 12,
+  "expected_bytes": null,
+  "downloaded_bytes": 60526,
+  "record_count": null,
+  "sha256_manifest": "48f6b40687533dc365d319ee1867fb776a1d3c56b9f1d548783e70ceb7086b0b",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/letta/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 8816d3a8516893bfdc0fa14bfb1235226012e295; 12 tracked files; 12 files on disk (60526 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/letta-ai/letta: HTTP 403"
+  ]
+}

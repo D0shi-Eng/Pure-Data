@@ -1,0 +1,41 @@
+{
+  "source_id": "hf-learn",
+  "source_name": "Hugging Face Learn",
+  "source_url": "https://huggingface.co/learn",
+  "resolved_url": "https://github.com/huggingface/course",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:10+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/hf-course/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "https://huggingface.co/learn reachable: HTTP 200 (73361 bytes landing page) on 2026-12-03T08:59:10+00:00",
+    "https://huggingface.co/learn reachable: HTTP 200 (73361 bytes landing page) on 2026-12-03T09:00:34+00:00",
+    "Content held by git source hf-course at revision 8b893f0ede6c781045692a7f892f25a0c92b4805."
+  ],
+  "known_limitations": [
+    "Not crawled: content is acquired from its official source repository huggingface/course (see the git source with that locator) to avoid duplicates."
+  ]
+}

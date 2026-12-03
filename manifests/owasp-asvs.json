@@ -1,0 +1,39 @@
+{
+  "source_id": "owasp-asvs",
+  "source_name": "OWASP ASVS",
+  "source_url": "https://github.com/OWASP/ASVS",
+  "resolved_url": "https://github.com/OWASP/ASVS.git",
+  "publisher": null,
+  "category": "09-cybersecurity",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "621f8e2cce5c2eabaf626d4f3608585938fa1831",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:47+00:00",
+  "download_completed_at": "2026-12-03T08:51:53+00:00",
+  "expected_file_count": 487,
+  "downloaded_file_count": 487,
+  "expected_bytes": null,
+  "downloaded_bytes": 166668849,
+  "record_count": null,
+  "sha256_manifest": "41bfcec20ed243af35933d79ed3981bb7d43b9a11ba42d50f8bf57b3a893e60d",
+  "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-asvs/raw",
+  "repository_path": "datasets/09-cybersecurity",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 621f8e2cce5c2eabaf626d4f3608585938fa1831; 487 tracked files; 487 files on disk (166668849 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/OWASP/ASVS: HTTP 403"
+  ]
+}

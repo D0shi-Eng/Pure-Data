@@ -1,0 +1,39 @@
+{
+  "source_id": "crewai",
+  "source_name": "CrewAI",
+  "source_url": "https://github.com/crewAIInc/crewAI",
+  "resolved_url": "https://github.com/crewAIInc/crewAI.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "ae7e4dc6f9607f254cc75d6aa2900e6121be4755",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:00+00:00",
+  "download_completed_at": "2026-12-03T08:51:11+00:00",
+  "expected_file_count": 51483,
+  "downloaded_file_count": 51483,
+  "expected_bytes": null,
+  "downloaded_bytes": 606761281,
+  "record_count": null,
+  "sha256_manifest": "92fddb01362ed8f907800502d6595335c9cbe3ee260338b7216b6914e497cc33",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/crewai/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == ae7e4dc6f9607f254cc75d6aa2900e6121be4755; 51483 tracked files; 51483 files on disk (606761281 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/crewAIInc/crewAI: HTTP 403"
+  ]
+}

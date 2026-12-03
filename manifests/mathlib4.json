@@ -1,0 +1,39 @@
+{
+  "source_id": "mathlib4",
+  "source_name": "Lean Mathlib4",
+  "source_url": "https://github.com/leanprover-community/mathlib4",
+  "resolved_url": "https://github.com/leanprover-community/mathlib4.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "machine-verified",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "065b579eb34c2ff551de6ae0177932a0667ef550",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:53+00:00",
+  "download_completed_at": "2026-12-03T08:52:04+00:00",
+  "expected_file_count": 9536,
+  "downloaded_file_count": 9536,
+  "expected_bytes": null,
+  "downloaded_bytes": 106062401,
+  "record_count": null,
+  "sha256_manifest": "fa07c8035172ccaee60f3f1c28e17dd15ffeb9a9ec94fec1cd11833b4b66ab7a",
+  "local_path": "/home/user/pure-data-store/datasets/10-mathematics/mathlib4/raw",
+  "repository_path": "datasets/10-mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 065b579eb34c2ff551de6ae0177932a0667ef550; 9536 tracked files; 9536 files on disk (106062401 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/leanprover-community/mathlib4: HTTP 403"
+  ]
+}

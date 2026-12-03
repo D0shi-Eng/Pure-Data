@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e . pytest
+      # Offline: no downloads in CI. Tests use local fixtures and committed manifests only.
+      - run: pure-data doctor || true
+      - run: pytest -q tests
+      - name: Refuse oversize files
+        run: |
+          big=$(git ls-files -z | xargs -0 du -b | awk '$1 > 95*1024*1024 {print $2}')
+          test -z "$big" || { echo "files over 95 MB: $big"; exit 1; }

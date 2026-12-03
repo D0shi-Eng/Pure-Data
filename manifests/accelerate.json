@@ -1,0 +1,39 @@
+{
+  "source_id": "accelerate",
+  "source_name": "Accelerate",
+  "source_url": "https://github.com/huggingface/accelerate",
+  "resolved_url": "https://github.com/huggingface/accelerate.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "bcc1fe6c8a53945effd3987caf6ee2069148ae84",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:21+00:00",
+  "download_completed_at": "2026-12-03T08:52:23+00:00",
+  "expected_file_count": 361,
+  "downloaded_file_count": 361,
+  "expected_bytes": null,
+  "downloaded_bytes": 4159831,
+  "record_count": null,
+  "sha256_manifest": "035516b2b8a2c271ecb9a0101569b2efb580f7a0fde855db570101f0ba557632",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/accelerate/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == bcc1fe6c8a53945effd3987caf6ee2069148ae84; 361 tracked files; 361 files on disk (4159831 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/accelerate: HTTP 403"
+  ]
+}

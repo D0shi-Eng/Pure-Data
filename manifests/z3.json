@@ -1,0 +1,39 @@
+{
+  "source_id": "z3",
+  "source_name": "Z3",
+  "source_url": "https://github.com/Z3Prover/z3",
+  "resolved_url": "https://github.com/Z3Prover/z3.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c1b7dc0ec9e7d94b133b71793786959e6e80d723",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:05+00:00",
+  "download_completed_at": "2026-12-03T08:52:09+00:00",
+  "expected_file_count": 4294,
+  "downloaded_file_count": 4294,
+  "expected_bytes": null,
+  "downloaded_bytes": 70286244,
+  "record_count": null,
+  "sha256_manifest": "30d27a1444aff7fb1f2351119151be404d4048a872531635c4bd143818abe8dd",
+  "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/z3/raw",
+  "repository_path": "datasets/11-logic-reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c1b7dc0ec9e7d94b133b71793786959e6e80d723; 4294 tracked files; 4294 files on disk (70286244 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/Z3Prover/z3: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "smolagents",
+  "source_name": "Hugging Face smolagents",
+  "source_url": "https://github.com/huggingface/smolagents",
+  "resolved_url": "https://github.com/huggingface/smolagents.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "9c2cdc725b9c78e2d7778d5b513cb44a70b33154",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:00+00:00",
+  "download_completed_at": "2026-12-03T08:51:01+00:00",
+  "expected_file_count": 133,
+  "downloaded_file_count": 133,
+  "expected_bytes": null,
+  "downloaded_bytes": 2278872,
+  "record_count": null,
+  "sha256_manifest": "ab10979a72830e843507bde86f59c227ea2a6ed4bbc5c8e52182c1a51c9c0b50",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/smolagents/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 9c2cdc725b9c78e2d7778d5b513cb44a70b33154; 133 tracked files; 133 files on disk (2278872 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/smolagents: HTTP 403"
+  ]
+}

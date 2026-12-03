@@ -1,0 +1,39 @@
+{
+  "source_id": "sglang",
+  "source_name": "SGLang",
+  "source_url": "https://github.com/sgl-project/sglang",
+  "resolved_url": "https://github.com/sgl-project/sglang.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "0e2e6789b49a83004a387c22e28713e0753b43f0",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:41+00:00",
+  "download_completed_at": "2026-12-03T08:52:58+00:00",
+  "expected_file_count": 13221,
+  "downloaded_file_count": 13213,
+  "expected_bytes": null,
+  "downloaded_bytes": 186346288,
+  "record_count": null,
+  "sha256_manifest": "54066af01e8787efad49d83f6b99ec16b543c5d213473212eaa62951f56f1e07",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/sglang/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 0e2e6789b49a83004a387c22e28713e0753b43f0; 13221 tracked files; 13213 files on disk (186346288 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/sgl-project/sglang: HTTP 403"
+  ]
+}

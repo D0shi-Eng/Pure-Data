@@ -1,0 +1,39 @@
+{
+  "source_id": "mcp-python-sdk",
+  "source_name": "MCP Python SDK",
+  "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+  "resolved_url": "https://github.com/modelcontextprotocol/python-sdk.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "77001c96f9507be0f4d009b83210a384a5e08bda",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:02+00:00",
+  "download_completed_at": "2026-12-03T08:51:05+00:00",
+  "expected_file_count": 1726,
+  "downloaded_file_count": 1726,
+  "expected_bytes": null,
+  "downloaded_bytes": 15530401,
+  "record_count": null,
+  "sha256_manifest": "6bc6efb564a5ecae8b9b3a96670fd9d61a7918ce4eef703ec8435534bd748141",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-python-sdk/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 77001c96f9507be0f4d009b83210a384a5e08bda; 1726 tracked files; 1726 files on disk (15530401 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/python-sdk: HTTP 403"
+  ]
+}

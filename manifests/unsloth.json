@@ -1,0 +1,39 @@
+{
+  "source_id": "unsloth",
+  "source_name": "Unsloth",
+  "source_url": "https://github.com/unslothai/unsloth",
+  "resolved_url": "https://github.com/unslothai/unsloth.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "40762f75086a64a6f254d698a7e4fcc03fc57ebb",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:22+00:00",
+  "download_completed_at": "2026-12-03T08:52:36+00:00",
+  "expected_file_count": 13178,
+  "downloaded_file_count": 13178,
+  "expected_bytes": null,
+  "downloaded_bytes": 226593223,
+  "record_count": null,
+  "sha256_manifest": "894a31928c702c425e1039a4d615e0bc610ef12b5d330109deaf0755766505fe",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/unsloth/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 40762f75086a64a6f254d698a7e4fcc03fc57ebb; 13178 tracked files; 13178 files on disk (226593223 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/unslothai/unsloth: HTTP 403"
+  ]
+}

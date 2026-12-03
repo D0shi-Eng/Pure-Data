@@ -1,0 +1,39 @@
+{
+  "source_id": "swe-bench",
+  "source_name": "SWE-bench",
+  "source_url": "https://github.com/SWE-bench/SWE-bench",
+  "resolved_url": "https://github.com/SWE-bench/SWE-bench.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:05+00:00",
+  "download_completed_at": "2026-12-03T08:53:07+00:00",
+  "expected_file_count": 679,
+  "downloaded_file_count": 679,
+  "expected_bytes": null,
+  "downloaded_bytes": 4773181,
+  "record_count": null,
+  "sha256_manifest": "48c7b69b38de0040a2568b94b11c4c05f95fdfbbe4120aad723d439c8647bf74",
+  "local_path": "/home/user/pure-data-store/evaluation/software-engineering/swe-bench/raw",
+  "repository_path": "evaluation/software-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 02e7a74ffd0b707aab73d203fe87bdc7c76afc8e; 679 tracked files; 679 files on disk (4773181 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/SWE-bench/SWE-bench: HTTP 403"
+  ]
+}

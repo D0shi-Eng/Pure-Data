@@ -1,0 +1,39 @@
+{
+  "source_id": "valkey",
+  "source_name": "Valkey",
+  "source_url": "https://github.com/valkey-io/valkey",
+  "resolved_url": "https://github.com/valkey-io/valkey.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "864ec42c532a65c0c816b4524add8bc6d12df834",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:21+00:00",
+  "download_completed_at": "2026-12-03T08:51:23+00:00",
+  "expected_file_count": 2072,
+  "downloaded_file_count": 2072,
+  "expected_bytes": null,
+  "downloaded_bytes": 24417595,
+  "record_count": null,
+  "sha256_manifest": "446ca0eef5642f89cbe0799b64db81a736b00dc613ed73f1e1c645d334410b24",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/valkey/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 864ec42c532a65c0c816b4524add8bc6d12df834; 2072 tracked files; 2072 files on disk (24417595 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/valkey-io/valkey: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "triton",
+  "source_name": "Triton",
+  "source_url": "https://github.com/triton-lang/triton",
+  "resolved_url": "https://github.com/triton-lang/triton.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "af075062ec977a0b08542d7a1aec5c34c958d324",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:45+00:00",
+  "download_completed_at": "2026-12-03T08:52:49+00:00",
+  "expected_file_count": 1838,
+  "downloaded_file_count": 1838,
+  "expected_bytes": null,
+  "downloaded_bytes": 32636501,
+  "record_count": null,
+  "sha256_manifest": "a2bc368d848172e291c530323d2311fc4a7db673374dc4505bd658685ad66052",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/triton/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == af075062ec977a0b08542d7a1aec5c34c958d324; 1838 tracked files; 1838 files on disk (32636501 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/triton-lang/triton: HTTP 403"
+  ]
+}

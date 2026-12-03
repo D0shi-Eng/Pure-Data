@@ -1,0 +1,39 @@
+{
+  "source_id": "duckdb",
+  "source_name": "DuckDB",
+  "source_url": "https://github.com/duckdb/duckdb",
+  "resolved_url": "https://github.com/duckdb/duckdb.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "686fa5b5cea0830e548167e45fb4de6a8db6251b",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:37+00:00",
+  "download_completed_at": "2026-12-03T08:51:49+00:00",
+  "expected_file_count": 19009,
+  "downloaded_file_count": 19007,
+  "expected_bytes": null,
+  "downloaded_bytes": 290822427,
+  "record_count": null,
+  "sha256_manifest": "59f9dc42698d5343984f2b2e3b7c2d38153ff813d5e3a99818fdc45b781604db",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/duckdb/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 686fa5b5cea0830e548167e45fb4de6a8db6251b; 19009 tracked files; 19007 files on disk (290822427 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/duckdb/duckdb: HTTP 403"
+  ]
+}

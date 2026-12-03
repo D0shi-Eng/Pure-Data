@@ -1,0 +1,39 @@
+{
+  "source_id": "openssf-best-practices",
+  "source_name": "OpenSSF best practices WG (guides)",
+  "source_url": "https://github.com/ossf/wg-best-practices-os-developers",
+  "resolved_url": "https://github.com/ossf/wg-best-practices-os-developers.git",
+  "publisher": null,
+  "category": "09-cybersecurity",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "fdf719cac71693512c76b5587d427b8d6a926638",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:52+00:00",
+  "download_completed_at": "2026-12-03T08:51:55+00:00",
+  "expected_file_count": 766,
+  "downloaded_file_count": 766,
+  "expected_bytes": null,
+  "downloaded_bytes": 60476526,
+  "record_count": null,
+  "sha256_manifest": "7eadccbff9f5de677ca8a541499f3d1e11bda28220ac0994bd2a22465e61ee85",
+  "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/openssf-best-practices/raw",
+  "repository_path": "datasets/09-cybersecurity",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == fdf719cac71693512c76b5587d427b8d6a926638; 766 tracked files; 766 files on disk (60476526 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/ossf/wg-best-practices-os-developers: HTTP 403"
+  ]
+}

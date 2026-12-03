@@ -1,0 +1,39 @@
+{
+  "source_id": "swe-agent",
+  "source_name": "SWE-agent",
+  "source_url": "https://github.com/SWE-agent/SWE-agent",
+  "resolved_url": "https://github.com/SWE-agent/SWE-agent.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:57+00:00",
+  "download_completed_at": "2026-12-03T08:50:59+00:00",
+  "expected_file_count": 409,
+  "downloaded_file_count": 407,
+  "expected_bytes": null,
+  "downloaded_bytes": 36068345,
+  "record_count": null,
+  "sha256_manifest": "bfac002aa0cca581f896a1a3b246bfc3424562f09360e97b75132433eba5f943",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/swe-agent/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 3ea751c087f32b16e039a2233dd6eefecef325d5; 409 tracked files; 407 files on disk (36068345 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/SWE-agent/SWE-agent: HTTP 403"
+  ]
+}

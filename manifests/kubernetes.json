@@ -1,0 +1,39 @@
+{
+  "source_id": "kubernetes",
+  "source_name": "Kubernetes",
+  "source_url": "https://github.com/kubernetes/kubernetes",
+  "resolved_url": "https://github.com/kubernetes/kubernetes.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "95543ece9b16e17d866212c9079d7757fee5220e",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:11+00:00",
+  "download_completed_at": "2026-12-03T08:51:28+00:00",
+  "expected_file_count": 32101,
+  "downloaded_file_count": 32096,
+  "expected_bytes": null,
+  "downloaded_bytes": 289139547,
+  "record_count": null,
+  "sha256_manifest": "d89651eb05c2be50d3374199c034471c08d21c719d1f3554b95b8302067d2295",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/kubernetes/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 95543ece9b16e17d866212c9079d7757fee5220e; 32101 tracked files; 32096 files on disk (289139547 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/kubernetes/kubernetes: HTTP 403"
+  ]
+}

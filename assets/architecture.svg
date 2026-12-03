@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="1600" height="720" fill="#0b1220"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#67e8f9"/></marker></defs>
+  <text x="800" y="60" text-anchor="middle" font-size="36" font-weight="700" fill="#f8fafc">Pure-Data pipeline</text>
+  <g font-size="20" fill="#e2e8f0" text-anchor="middle">
+    <g stroke="#6366f1" stroke-width="3" fill="#111827">
+      <rect x="40" y="140" width="220" height="120" rx="16"/><rect x="330" y="140" width="220" height="120" rx="16"/>
+      <rect x="620" y="140" width="220" height="120" rx="16"/><rect x="910" y="140" width="220" height="120" rx="16"/>
+      <rect x="1200" y="140" width="220" height="120" rx="16"/>
+      <rect x="330" y="420" width="220" height="120" rx="16"/><rect x="620" y="420" width="220" height="120" rx="16"/>
+      <rect x="910" y="420" width="220" height="120" rx="16"/><rect x="1200" y="420" width="320" height="120" rx="16"/>
+    </g>
+    <text x="150" y="192">Registry</text><text x="150" y="222" font-size="15" fill="#94a3b8">189 official sources</text>
+    <text x="440" y="192">Acquire</text><text x="440" y="222" font-size="15" fill="#94a3b8">git · HF · HTTP · APIs</text>
+    <text x="730" y="192">Verify</text><text x="730" y="222" font-size="15" fill="#94a3b8">sha256 · revision · secrets</text>
+    <text x="1020" y="192">Normalize</text><text x="1020" y="222" font-size="15" fill="#94a3b8">file index · language</text>
+    <text x="1310" y="192">Deduplicate</text><text x="1310" y="222" font-size="15" fill="#94a3b8">exact · MinHash</text>
+    <text x="440" y="472">Decontaminate</text><text x="440" y="502" font-size="15" fill="#94a3b8">13-gram · eval isolation</text>
+    <text x="730" y="472">Export</text><text x="730" y="502" font-size="15" fill="#94a3b8">JSONL · Parquet · chat</text>
+    <text x="1020" y="472">Knowledge atoms</text><text x="1020" y="502" font-size="15" fill="#94a3b8">ANA-ECC-compatible</text>
+    <text x="1360" y="472">Report &amp; publish</text><text x="1360" y="502" font-size="15" fill="#94a3b8">manifests · licences · tiers</text>
+  </g>
+  <g stroke="#67e8f9" stroke-width="3" marker-end="url(#a)">
+    <line x1="260" y1="200" x2="326" y2="200"/><line x1="550" y1="200" x2="616" y2="200"/><line x1="840" y1="200" x2="906" y2="200"/>
+    <line x1="1130" y1="200" x2="1196" y2="200"/><path d="M1310 260 L1310 340 L440 340 L440 416" fill="none"/>
+    <line x1="550" y1="480" x2="616" y2="480"/><line x1="840" y1="480" x2="906" y2="480"/><line x1="1130" y1="480" x2="1196" y2="480"/>
+  </g>
+  <text x="800" y="640" text-anchor="middle" font-size="18" fill="#94a3b8">Tier 1: Git repo (code, manifests, small exports) · Tier 2: local store · Tier 3: external dataset host (not used without authorisation)</text>
+</svg>

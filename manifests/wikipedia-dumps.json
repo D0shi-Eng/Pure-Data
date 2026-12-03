@@ -1,0 +1,40 @@
+{
+  "source_id": "wikipedia-dumps",
+  "source_name": "Wikipedia dumps",
+  "source_url": "https://dumps.wikimedia.org/",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": "encyclopedia",
+  "source_type": "bulk-archive",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "CC-BY-SA-4.0 AND GFDL-1.3",
+  "license_url": null,
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "latest pages-articles of simplewiki,arwiki,enwiki",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T09:01:38+00:00",
+  "download_completed_at": "2026-12-03T09:02:13+00:00",
+  "expected_file_count": 3,
+  "downloaded_file_count": 1,
+  "expected_bytes": 28311199958,
+  "downloaded_bytes": 362253974,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/16-general-knowledge/wikipedia-dumps/raw",
+  "repository_path": "datasets/16-general-knowledge",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "1 files / 362253974 bytes fetched on 2026-12-03T09:02:13+00:00; expected 3 files / 28311199958 bytes"
+  ],
+  "known_limitations": [
+    "CC BY-SA 4.0 / GFDL.",
+    "Scope = pages-articles for simplewiki, arwiki, enwiki; wikis whose dump exceeds the remaining per-source quota are left for a later run (sizes recorded)."
+  ]
+}

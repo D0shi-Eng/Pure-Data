@@ -1,0 +1,39 @@
+{
+  "source_id": "mcp-spec",
+  "source_name": "MCP specification source",
+  "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "resolved_url": "https://github.com/modelcontextprotocol/modelcontextprotocol.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "a9a45238191648195b4ebff61afe88d9dfdc0a8b",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:02+00:00",
+  "download_completed_at": "2026-12-03T08:51:06+00:00",
+  "expected_file_count": 1071,
+  "downloaded_file_count": 1068,
+  "expected_bytes": null,
+  "downloaded_bytes": 85546265,
+  "record_count": null,
+  "sha256_manifest": "4356e26c4f171004dbb9baed0304088699b73a805ae2d69d7f42065a0aad6cf8",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-spec/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == a9a45238191648195b4ebff61afe88d9dfdc0a8b; 1071 tracked files; 1068 files on disk (85546265 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol: HTTP 403"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "source_id": "pytorch",
+  "source_name": "PyTorch",
+  "source_url": "https://github.com/pytorch/pytorch",
+  "resolved_url": "https://github.com/pytorch/pytorch.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "33c508c3f2efda120f6663615d27fb2aef1ffe1d",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:08+00:00",
+  "download_completed_at": "2026-12-03T08:52:22+00:00",
+  "expected_file_count": 22415,
+  "downloaded_file_count": 22375,
+  "expected_bytes": null,
+  "downloaded_bytes": 254407235,
+  "record_count": null,
+  "sha256_manifest": "aca1ca54c70d7cf278c9cd20882a1fbf3d6a28542b8f0d56e4e84bebb33aca26",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/pytorch/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 33c508c3f2efda120f6663615d27fb2aef1ffe1d; 22415 tracked files; 22375 files on disk (254407235 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/pytorch/pytorch: HTTP 403",
+    "Contains git submodules; submodule contents are NOT fetched (separate upstreams)."
+  ]
+}

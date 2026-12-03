@@ -1,0 +1,39 @@
+{
+  "source_id": "rust-book",
+  "source_name": "The Rust Book",
+  "source_url": "https://github.com/rust-lang/book",
+  "resolved_url": "https://github.com/rust-lang/book.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c976903459e37407cfa6964530ea3469957b3549",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:29+00:00",
+  "download_completed_at": "2026-12-03T08:49:31+00:00",
+  "expected_file_count": 2654,
+  "downloaded_file_count": 2654,
+  "expected_bytes": null,
+  "downloaded_bytes": 10474497,
+  "record_count": null,
+  "sha256_manifest": "6f6e202402275734b21cb87642203d004bd22b6ba14f2d7819088b8860e4f953",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/rust/rust-book/raw",
+  "repository_path": "datasets/01-programming/languages/rust",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c976903459e37407cfa6964530ea3469957b3549; 2654 tracked files; 2654 files on disk (10474497 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/rust-lang/book: HTTP 403"
+  ]
+}

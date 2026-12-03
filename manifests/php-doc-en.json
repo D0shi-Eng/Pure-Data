@@ -1,0 +1,39 @@
+{
+  "source_id": "php-doc-en",
+  "source_name": "PHP doc-en",
+  "source_url": "https://github.com/php/doc-en",
+  "resolved_url": "https://github.com/php/doc-en.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c3020fde9f8101f72fec121f96873d7eb3e0f6a2",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:56+00:00",
+  "download_completed_at": "2026-12-03T08:50:01+00:00",
+  "expected_file_count": 11826,
+  "downloaded_file_count": 11826,
+  "expected_bytes": null,
+  "downloaded_bytes": 39973956,
+  "record_count": null,
+  "sha256_manifest": "661e1a45e0f97867fc954c7f303c59fea06aace6b08dc618914d448fc4c95064",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/php/php-doc-en/raw",
+  "repository_path": "datasets/01-programming/languages/php",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c3020fde9f8101f72fec121f96873d7eb3e0f6a2; 11826 tracked files; 11826 files on disk (39973956 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/php/doc-en: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "llvm",
+  "source_name": "LLVM",
+  "source_url": "https://github.com/llvm/llvm-project",
+  "resolved_url": "https://github.com/llvm/llvm-project.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "08c4bb56749a314ddfa966f3addc5b93a2a0c965",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:32+00:00",
+  "download_completed_at": "2026-12-03T08:53:19+00:00",
+  "expected_file_count": 193212,
+  "downloaded_file_count": 193192,
+  "expected_bytes": null,
+  "downloaded_bytes": 2490399467,
+  "record_count": null,
+  "sha256_manifest": "2852426f05d775b520f7ceabfd7a5c07e1e6094d8baa91308166aac69c87c7db",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/llvm/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 08c4bb56749a314ddfa966f3addc5b93a2a0c965; 193212 tracked files; 193192 files on disk (2490399467 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/llvm/llvm-project: HTTP 403"
+  ]
+}

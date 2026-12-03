@@ -1,0 +1,39 @@
+{
+  "source_id": "rocq",
+  "source_name": "Rocq Prover",
+  "source_url": "https://github.com/rocq-prover/rocq",
+  "resolved_url": "https://github.com/rocq-prover/rocq.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "39bde8007238f7673031fe5d6b3829dd84aef791",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:02+00:00",
+  "download_completed_at": "2026-12-03T08:52:05+00:00",
+  "expected_file_count": 6069,
+  "downloaded_file_count": 6069,
+  "expected_bytes": null,
+  "downloaded_bytes": 25961278,
+  "record_count": null,
+  "sha256_manifest": "682303aef00f250486df7ef3968807af70056bb6bf266065ccd095bad7135e28",
+  "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/rocq/raw",
+  "repository_path": "datasets/11-logic-reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 39bde8007238f7673031fe5d6b3829dd84aef791; 6069 tracked files; 6069 files on disk (25961278 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/rocq-prover/rocq: HTTP 403"
+  ]
+}

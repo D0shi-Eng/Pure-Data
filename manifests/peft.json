@@ -1,0 +1,39 @@
+{
+  "source_id": "peft",
+  "source_name": "PEFT",
+  "source_url": "https://github.com/huggingface/peft",
+  "resolved_url": "https://github.com/huggingface/peft.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "7276f64b795b4b71a4b96f70b44f6b060455f4f1",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:17+00:00",
+  "download_completed_at": "2026-12-03T08:52:19+00:00",
+  "expected_file_count": 1058,
+  "downloaded_file_count": 1055,
+  "expected_bytes": null,
+  "downloaded_bytes": 26361633,
+  "record_count": null,
+  "sha256_manifest": "e7d0d043860a291bd004fa6c9e876697dea5bed0298aa6740fa068afd490014a",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/peft/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 7276f64b795b4b71a4b96f70b44f6b060455f4f1; 1058 tracked files; 1055 files on disk (26361633 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/peft: HTTP 403"
+  ]
+}

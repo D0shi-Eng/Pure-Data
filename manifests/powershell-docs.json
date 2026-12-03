@@ -1,0 +1,41 @@
+{
+  "source_id": "powershell-docs",
+  "source_name": "PowerShell docs",
+  "source_url": "https://learn.microsoft.com/en-us/powershell/",
+  "resolved_url": "https://github.com/MicrosoftDocs/PowerShell-Docs.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "c142a568eefad9841eb4beb39b0265ffff9a182c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:06+00:00",
+  "download_completed_at": "2026-12-03T09:00:33+00:00",
+  "expected_file_count": 3315,
+  "downloaded_file_count": 3315,
+  "expected_bytes": null,
+  "downloaded_bytes": 58489861,
+  "record_count": null,
+  "sha256_manifest": "03f3d308b7c690c9ba02051ef4ebd281280320125673bc5f3446c6c84bb03695",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/powershell/powershell-docs/raw",
+  "repository_path": "datasets/01-programming/languages/powershell",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c142a568eefad9841eb4beb39b0265ffff9a182c; 3315 tracked files; 3315 files on disk (58489861 bytes)"
+  ],
+  "known_limitations": [
+    "site unreachable: HTTPSConnectionPool(host='learn.microsoft.com', port=443): Max retries exceeded with url: /en-us/powershell/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+    "Website not crawled; mirrored from its official source repository MicrosoftDocs/PowerShell-Docs.",
+    "site blocked by this environment's egress network policy (not a publisher outage): HTTPSConnectionPool(host='learn.microsoft.com', port=443): Max retries exceeded with url: /en-us/powershell/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 "
+  ]
+}

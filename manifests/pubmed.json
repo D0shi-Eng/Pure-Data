@@ -1,0 +1,40 @@
+{
+  "source_id": "pubmed",
+  "source_name": "PubMed baseline",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/download/",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": "abstracts",
+  "source_type": "bulk-archive",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "NLM terms (abstracts may be copyrighted)",
+  "license_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "baseline 26 (1334 files)",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:34+00:00",
+  "download_completed_at": "2026-12-03T08:55:59+00:00",
+  "expected_file_count": 1334,
+  "downloaded_file_count": 60,
+  "expected_bytes": null,
+  "downloaded_bytes": 1073975935,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/pubmed/raw",
+  "repository_path": "datasets/15-scientific-knowledge",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "60 files / 1073975935 bytes fetched on 2026-12-03T08:55:59+00:00; expected 1334 files / None bytes"
+  ],
+  "known_limitations": [
+    "Abstracts: NLM terms; abstracts may be copyrighted.",
+    "60 of 1334 baseline files downloaded (first files in order); remainder pending a larger quota."
+  ]
+}

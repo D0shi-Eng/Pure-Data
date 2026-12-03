@@ -1,0 +1,39 @@
+{
+  "source_id": "autogen",
+  "source_name": "Microsoft AutoGen",
+  "source_url": "https://github.com/microsoft/autogen",
+  "resolved_url": "https://github.com/microsoft/autogen.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8390985108cb1e3881f5f7297765758d8ad2540c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:58+00:00",
+  "download_completed_at": "2026-12-03T08:55:20+00:00",
+  "expected_file_count": 1837,
+  "downloaded_file_count": 1837,
+  "expected_bytes": null,
+  "downloaded_bytes": 48346533,
+  "record_count": null,
+  "sha256_manifest": "920c2e2f02323846c2717e890075c08bfaa81170b4c7bd6009a55231207f687a",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/autogen/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 8390985108cb1e3881f5f7297765758d8ad2540c; 1837 tracked files; 1837 files on disk (48346533 bytes)"
+  ],
+  "known_limitations": [
+    "51 files are Git-LFS pointers, not content (LFS smudge skipped)."
+  ]
+}

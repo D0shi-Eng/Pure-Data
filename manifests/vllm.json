@@ -1,0 +1,39 @@
+{
+  "source_id": "vllm",
+  "source_name": "vLLM",
+  "source_url": "https://github.com/vllm-project/vllm",
+  "resolved_url": "https://github.com/vllm-project/vllm.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "e87f2af7a56295e0ada7df45ca9ef681f033bc83",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:36+00:00",
+  "download_completed_at": "2026-12-03T08:52:45+00:00",
+  "expected_file_count": 10009,
+  "downloaded_file_count": 9998,
+  "expected_bytes": null,
+  "downloaded_bytes": 166549870,
+  "record_count": null,
+  "sha256_manifest": "0a710e4b3ecec3f077bf948cf2fe3f1eed9fd6f35708cf3b7c2dc132f8669f02",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/vllm/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == e87f2af7a56295e0ada7df45ca9ef681f033bc83; 10009 tracked files; 9998 files on disk (166549870 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/vllm-project/vllm: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "metamath-set-mm",
+  "source_name": "Metamath set.mm",
+  "source_url": "https://github.com/metamath/set.mm",
+  "resolved_url": "https://github.com/metamath/set.mm.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "machine-verified",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "94362ced3319552a680f84b304423b3f7e702894",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:55+00:00",
+  "download_completed_at": "2026-12-03T08:52:02+00:00",
+  "expected_file_count": 104,
+  "downloaded_file_count": 104,
+  "expected_bytes": null,
+  "downloaded_bytes": 73763896,
+  "record_count": null,
+  "sha256_manifest": "8fc5d32c4ad5478fea9ddf77a1c096bd66a76fa00359e5f4388eb11a37e658a7",
+  "local_path": "/home/user/pure-data-store/datasets/10-mathematics/metamath-set-mm/raw",
+  "repository_path": "datasets/10-mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 94362ced3319552a680f84b304423b3f7e702894; 104 tracked files; 104 files on disk (73763896 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/metamath/set.mm: HTTP 403"
+  ]
+}

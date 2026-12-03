@@ -1,0 +1,39 @@
+{
+  "source_id": "prometheus",
+  "source_name": "Prometheus",
+  "source_url": "https://github.com/prometheus/prometheus",
+  "resolved_url": "https://github.com/prometheus/prometheus.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "a84ec3bab53c3c9206720d0f3a1fa83b3c7f7675",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:29+00:00",
+  "download_completed_at": "2026-12-03T08:51:32+00:00",
+  "expected_file_count": 1777,
+  "downloaded_file_count": 1777,
+  "expected_bytes": null,
+  "downloaded_bytes": 31747038,
+  "record_count": null,
+  "sha256_manifest": "bf98b3da9789d0608597fb27e88d97c6d03025d79f24a78979b57d7a007ffa5f",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/prometheus/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == a84ec3bab53c3c9206720d0f3a1fa83b3c7f7675; 1777 tracked files; 1777 files on disk (31747038 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/prometheus/prometheus: HTTP 403"
+  ]
+}

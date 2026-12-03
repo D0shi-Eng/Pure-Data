@@ -1,0 +1,39 @@
+{
+  "source_id": "hf-course",
+  "source_name": "Hugging Face course (source of HF Learn)",
+  "source_url": "https://github.com/huggingface/course",
+  "resolved_url": "https://github.com/huggingface/course.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:00+00:00",
+  "download_completed_at": "2026-12-03T08:53:03+00:00",
+  "expected_file_count": 1444,
+  "downloaded_file_count": 1444,
+  "expected_bytes": null,
+  "downloaded_bytes": 19614496,
+  "record_count": null,
+  "sha256_manifest": "c1759c4466947020e197787ac0262f83b60f2e92b1406c97aa2ffb6b03245deb",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/hf-course/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 8b893f0ede6c781045692a7f892f25a0c92b4805; 1444 tracked files; 1444 files on disk (19614496 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/course: HTTP 403"
+  ]
+}

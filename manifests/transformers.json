@@ -1,0 +1,39 @@
+{
+  "source_id": "transformers",
+  "source_name": "HF Transformers",
+  "source_url": "https://github.com/huggingface/transformers",
+  "resolved_url": "https://github.com/huggingface/transformers.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "361580dc5400f3777177a02c0f825a7de7f65b67",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:09+00:00",
+  "download_completed_at": "2026-12-03T08:52:17+00:00",
+  "expected_file_count": 6324,
+  "downloaded_file_count": 6322,
+  "expected_bytes": null,
+  "downloaded_bytes": 94523002,
+  "record_count": null,
+  "sha256_manifest": "6d3056114516a09c2051bfd2f9c2cb22b06a16eee4f1c0af0d2d0103264c4164",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/transformers/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 361580dc5400f3777177a02c0f825a7de7f65b67; 6324 tracked files; 6322 files on disk (94523002 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/transformers: HTTP 403"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source_id": "cpython",
+  "source_name": "CPython (incl. Doc/)",
+  "source_url": "https://github.com/python/cpython",
+  "resolved_url": "https://github.com/python/cpython.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "18be993e07281707b549c9e933700b6931d77d59",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:29+00:00",
+  "download_completed_at": "2026-12-03T08:49:37+00:00",
+  "expected_file_count": 5787,
+  "downloaded_file_count": 5783,
+  "expected_bytes": null,
+  "downloaded_bytes": 129656014,
+  "record_count": null,
+  "sha256_manifest": "20340f5c165d62a14b93b4e6589945d94f135a6ada0eb7c5dd30c0e7c8d4923a",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/python/cpython/raw",
+  "repository_path": "datasets/01-programming/languages/python",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 18be993e07281707b549c9e933700b6931d77d59; 5787 tracked files; 5783 files on disk (129656014 bytes)",
+    "2026-12-03T09:24:44+00:00 integrity: git HEAD=18be993e07281707b549c9e933700b6931d77d59 expected=18be993e07281707b549c9e933700b6931d77d59; working tree clean vs commit tree",
+    "2026-12-03T09:24:53+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/python/cpython: HTTP 403"
+  ]
+}

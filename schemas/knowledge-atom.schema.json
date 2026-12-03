@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge atom (ANA-ECC-compatible)",
+  "type": "object",
+  "required": [
+    "atom_id",
+    "block",
+    "knowledge_type",
+    "subject",
+    "relation",
+    "value",
+    "source_id",
+    "source_url",
+    "provenance_type",
+    "status",
+    "sha256"
+  ],
+  "properties": {
+    "atom_id": {
+      "type": "string",
+      "pattern": "^B\\d{2}\\.C\\d{2}\\.S\\d{2}\\.A\\d{6}$"
+    },
+    "block": {
+      "enum": [
+        "ai-agents",
+        "ai-engineering",
+        "architecture",
+        "clean-code",
+        "complex-systems",
+        "cybersecurity",
+        "debugging",
+        "general-knowledge",
+        "infrastructure",
+        "logic",
+        "mathematics",
+        "mcp",
+        "programming",
+        "science",
+        "software-engineering",
+        "tool-calling"
+      ]
+    },
+    "knowledge_type": {
+      "enum": [
+        "constant",
+        "counterfactual",
+        "definition",
+        "example",
+        "fact",
+        "procedure",
+        "relation",
+        "rule"
+      ]
+    },
+    "status": {
+      "enum": [
+        "active",
+        "deleted",
+        "dormant",
+        "quarantine",
+        "rejected"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "verification": {
+      "type": "object",
+      "properties": {
+        "source_verified": {
+          "type": "boolean"
+        },
+        "test_executed": {
+          "type": "boolean"
+        },
+        "evidence": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

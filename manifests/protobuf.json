@@ -1,0 +1,40 @@
+{
+  "source_id": "protobuf",
+  "source_name": "Protocol Buffers",
+  "source_url": "https://github.com/protocolbuffers/protobuf",
+  "resolved_url": "https://github.com/protocolbuffers/protobuf.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "e5bed28d750c106809c00ab179f56ed5826474b0",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:10+00:00",
+  "download_completed_at": "2026-12-03T08:51:14+00:00",
+  "expected_file_count": 3804,
+  "downloaded_file_count": 3804,
+  "expected_bytes": null,
+  "downloaded_bytes": 107630859,
+  "record_count": null,
+  "sha256_manifest": "62668f6d42845ce433f28715ac485a09affe31b8b48c99bd613c59cce61f2a4b",
+  "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/protobuf/raw",
+  "repository_path": "datasets/08-tool-calling",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == e5bed28d750c106809c00ab179f56ed5826474b0; 3804 tracked files; 3804 files on disk (107630859 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/protocolbuffers/protobuf: HTTP 403",
+    "Contains git submodules; submodule contents are NOT fetched (separate upstreams)."
+  ]
+}

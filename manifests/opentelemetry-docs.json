@@ -1,0 +1,40 @@
+{
+  "source_id": "opentelemetry-docs",
+  "source_name": "OpenTelemetry docs",
+  "source_url": "https://github.com/open-telemetry/opentelemetry.io",
+  "resolved_url": "https://github.com/open-telemetry/opentelemetry.io.git",
+  "publisher": null,
+  "category": "04-clean-code-architecture",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "9cbfc975ad96803e66c7e29553441819c255cd38",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:47+00:00",
+  "download_completed_at": "2026-12-03T08:50:56+00:00",
+  "expected_file_count": 4521,
+  "downloaded_file_count": 4501,
+  "expected_bytes": null,
+  "downloaded_bytes": 112187272,
+  "record_count": null,
+  "sha256_manifest": "3a68f7b1b83512d68406665c3eed8efe98f8a9055654f86bb546afa76aabb583",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/opentelemetry-docs/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 9cbfc975ad96803e66c7e29553441819c255cd38; 4521 tracked files; 4501 files on disk (112187272 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/open-telemetry/opentelemetry.io: HTTP 403",
+    "Contains git submodules; submodule contents are NOT fetched (separate upstreams)."
+  ]
+}

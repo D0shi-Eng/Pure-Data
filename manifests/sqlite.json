@@ -1,0 +1,39 @@
+{
+  "source_id": "sqlite",
+  "source_name": "SQLite",
+  "source_url": "https://github.com/sqlite/sqlite",
+  "resolved_url": "https://github.com/sqlite/sqlite.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "691c35d794903a60e77974f4dfbc658cf2350452",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:20+00:00",
+  "download_completed_at": "2026-12-03T08:51:27+00:00",
+  "expected_file_count": 2329,
+  "downloaded_file_count": 2329,
+  "expected_bytes": null,
+  "downloaded_bytes": 114298966,
+  "record_count": null,
+  "sha256_manifest": "3ae25860047d1c4d27b55db3da6797bfb8c4b3c28a820ea79b3dbb0ab94bf5ef",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/sqlite/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 691c35d794903a60e77974f4dfbc658cf2350452; 2329 tracked files; 2329 files on disk (114298966 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/sqlite/sqlite: HTTP 403"
+  ]
+}

@@ -1,0 +1,5 @@
+Pure-Data tooling — Copyright 2026 the Pure-Data contributors. Licensed under the Apache License 2.0.
+
+The datasets referenced or mirrored by this project are NOT covered by the Apache License.
+Each source keeps its own licence, recorded per source in manifests/<source_id>.json and
+summarised in reports/LICENSE_REPORT.md. Redistribution of any data file is governed by that licence.

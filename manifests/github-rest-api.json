@@ -1,0 +1,41 @@
+{
+  "source_id": "github-rest-api",
+  "source_name": "GitHub REST API",
+  "source_url": "https://docs.github.com/en/rest",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "02-software-engineering",
+  "subcategory": "api",
+  "source_type": "public-api",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "api-snapshot:fastapi/fastapi@2026-12-03T08:55:31+00:00",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:30+00:00",
+  "download_completed_at": "2026-12-03T08:55:31+00:00",
+  "expected_file_count": null,
+  "downloaded_file_count": 3,
+  "expected_bytes": null,
+  "downloaded_bytes": 0,
+  "record_count": 0,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/code-reviews/github-rest-api/raw",
+  "repository_path": "datasets/02-software-engineering/code-reviews",
+  "download_status": "PARTIAL",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "3 files / 0 bytes fetched on 2026-12-03T08:55:31+00:00; expected None files / None bytes"
+  ],
+  "known_limitations": [
+    "Live service; rate limited.",
+    "Pinned query window: newest 300 closed issues, 300 closed PRs and 300 review comments of fastapi/fastapi. The GitHub API is a live service, not a finite dataset.",
+    "3 errors; first: https://api.github.com/repos/fastapi/fastapi/issues?state=closed&per_page=100&page=1: HTTP 403"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_id": "asyncapi-spec",
+  "source_name": "AsyncAPI Specification",
+  "source_url": "https://github.com/asyncapi/spec",
+  "resolved_url": "https://github.com/asyncapi/spec.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "f98baaf014502fbcb73e75a28800f01d145c5758",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:08+00:00",
+  "download_completed_at": "2026-12-03T08:51:10+00:00",
+  "expected_file_count": 102,
+  "downloaded_file_count": 102,
+  "expected_bytes": null,
+  "downloaded_bytes": 1769038,
+  "record_count": null,
+  "sha256_manifest": "75526ee52784c5ec9dc91cd0fe4a766cac7107711a162e07eef604911e43ed08",
+  "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/asyncapi-spec/raw",
+  "repository_path": "datasets/08-tool-calling",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == f98baaf014502fbcb73e75a28800f01d145c5758; 102 tracked files; 102 files on disk (1769038 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/asyncapi/spec: HTTP 403"
+  ]
+}

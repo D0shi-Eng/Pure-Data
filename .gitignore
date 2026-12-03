@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+# Tier-2 local store and in-progress downloads never enter git
+pure-data-store/
+*.part
+.env
+*.local.toml

@@ -1,0 +1,40 @@
+{
+  "source_id": "twelve-factor",
+  "source_name": "The Twelve-Factor App",
+  "source_url": "https://github.com/heroku/12factor",
+  "resolved_url": "https://github.com/heroku/12factor.git",
+  "publisher": null,
+  "category": "04-clean-code-architecture",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "5d2c4da9b8886d5284000c273fac40cacc4f31a1",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:45+00:00",
+  "download_completed_at": "2026-12-03T08:50:47+00:00",
+  "expected_file_count": 1070,
+  "downloaded_file_count": 1070,
+  "expected_bytes": null,
+  "downloaded_bytes": 22881370,
+  "record_count": null,
+  "sha256_manifest": "37babaca4cac83c39ace6c9722f7bdb3a167791b9aba70ccc7abf0c30460dd85",
+  "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/twelve-factor/raw",
+  "repository_path": "datasets/04-clean-architecture",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 5d2c4da9b8886d5284000c273fac40cacc4f31a1; 1070 tracked files; 1070 files on disk (22881370 bytes)"
+  ],
+  "known_limitations": [
+    "Official source of 12factor.net.",
+    "GitHub metadata unavailable: https://api.github.com/repos/heroku/12factor: HTTP 403"
+  ]
+}

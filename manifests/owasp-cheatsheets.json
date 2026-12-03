@@ -1,0 +1,39 @@
+{
+  "source_id": "owasp-cheatsheets",
+  "source_name": "OWASP Cheat Sheet Series",
+  "source_url": "https://github.com/OWASP/CheatSheetSeries",
+  "resolved_url": "https://github.com/OWASP/CheatSheetSeries.git",
+  "publisher": null,
+  "category": "09-cybersecurity",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:45+00:00",
+  "download_completed_at": "2026-12-03T08:51:47+00:00",
+  "expected_file_count": 401,
+  "downloaded_file_count": 401,
+  "expected_bytes": null,
+  "downloaded_bytes": 24095820,
+  "record_count": null,
+  "sha256_manifest": "2d3937f02cd84df53acc331b50fb32baf8a3b68a6499c402f36f5427dd947fac",
+  "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-cheatsheets/raw",
+  "repository_path": "datasets/09-cybersecurity",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe; 401 tracked files; 401 files on disk (24095820 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/OWASP/CheatSheetSeries: HTTP 403"
+  ]
+}

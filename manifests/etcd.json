@@ -1,0 +1,39 @@
+{
+  "source_id": "etcd",
+  "source_name": "etcd",
+  "source_url": "https://github.com/etcd-io/etcd",
+  "resolved_url": "https://github.com/etcd-io/etcd.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "d53e2e0eace8344730ebcbb71efebb744880f33c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:28+00:00",
+  "download_completed_at": "2026-12-03T08:51:30+00:00",
+  "expected_file_count": 1518,
+  "downloaded_file_count": 1507,
+  "expected_bytes": null,
+  "downloaded_bytes": 15250587,
+  "record_count": null,
+  "sha256_manifest": "9b22e9112203f3f9da2ca1bfbcc4cfcd0061db866a90aac15478f17b6aca8e8b",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/etcd/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == d53e2e0eace8344730ebcbb71efebb744880f33c; 1518 tracked files; 1507 files on disk (15250587 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/etcd-io/etcd: HTTP 403"
+  ]
+}

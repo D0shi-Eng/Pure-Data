@@ -1,0 +1,39 @@
+{
+  "source_id": "mcp-typescript-sdk",
+  "source_name": "MCP TypeScript SDK",
+  "source_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+  "resolved_url": "https://github.com/modelcontextprotocol/typescript-sdk.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "5ee54ee30ddc00a914a3d981880f87fdce0e6246",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:05+00:00",
+  "download_completed_at": "2026-12-03T08:51:06+00:00",
+  "expected_file_count": 1269,
+  "downloaded_file_count": 1269,
+  "expected_bytes": null,
+  "downloaded_bytes": 11538674,
+  "record_count": null,
+  "sha256_manifest": "b26716765c946f7aaee7e290ba0c3f05abdafd6dd6456516e505029590f30f8a",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-typescript-sdk/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 5ee54ee30ddc00a914a3d981880f87fdce0e6246; 1269 tracked files; 1269 files on disk (11538674 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/typescript-sdk: HTTP 403"
+  ]
+}

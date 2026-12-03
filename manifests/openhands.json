@@ -1,0 +1,39 @@
+{
+  "source_id": "openhands",
+  "source_name": "OpenHands",
+  "source_url": "https://github.com/All-Hands-AI/OpenHands",
+  "resolved_url": "https://github.com/All-Hands-AI/OpenHands.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "2a1ad897a372972500bd3e5c47d2b5d643509d56",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:56+00:00",
+  "download_completed_at": "2026-12-03T08:50:59+00:00",
+  "expected_file_count": 3062,
+  "downloaded_file_count": 3062,
+  "expected_bytes": null,
+  "downloaded_bytes": 32232398,
+  "record_count": null,
+  "sha256_manifest": "5990b0030bf3a9ac818c30221783334eea382dd895b231775a96737fbe7307d0",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/openhands/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 2a1ad897a372972500bd3e5c47d2b5d643509d56; 3062 tracked files; 3062 files on disk (32232398 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/All-Hands-AI/OpenHands: HTTP 403"
+  ]
+}

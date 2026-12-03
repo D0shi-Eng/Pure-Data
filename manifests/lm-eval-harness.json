@@ -1,0 +1,39 @@
+{
+  "source_id": "lm-eval-harness",
+  "source_name": "LM Evaluation Harness",
+  "source_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+  "resolved_url": "https://github.com/EleutherAI/lm-evaluation-harness.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "d6de81643928d653435c431bae19945d41d32520",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:16+00:00",
+  "download_completed_at": "2026-12-03T08:53:20+00:00",
+  "expected_file_count": 16415,
+  "downloaded_file_count": 16415,
+  "expected_bytes": null,
+  "downloaded_bytes": 13907399,
+  "record_count": null,
+  "sha256_manifest": "2432d6910db7195aa892a63f4dfba03890bf7f484574716be0c4ea1129101a1a",
+  "local_path": "/home/user/pure-data-store/evaluation/reasoning/lm-eval-harness/raw",
+  "repository_path": "evaluation/reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == d6de81643928d653435c431bae19945d41d32520; 16415 tracked files; 16415 files on disk (13907399 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/EleutherAI/lm-evaluation-harness: HTTP 403"
+  ]
+}

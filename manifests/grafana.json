@@ -1,0 +1,39 @@
+{
+  "source_id": "grafana",
+  "source_name": "Grafana",
+  "source_url": "https://github.com/grafana/grafana",
+  "resolved_url": "https://github.com/grafana/grafana.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:30+00:00",
+  "download_completed_at": "2026-12-03T08:51:37+00:00",
+  "expected_file_count": 25445,
+  "downloaded_file_count": 25438,
+  "expected_bytes": null,
+  "downloaded_bytes": 233739260,
+  "record_count": null,
+  "sha256_manifest": "3fae81dec6843e0cbcb8b4988875ea1752d93dd064a1943d911d0caa9ef48a63",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/grafana/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; 25445 tracked files; 25438 files on disk (233739260 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/grafana/grafana: HTTP 403"
+  ]
+}

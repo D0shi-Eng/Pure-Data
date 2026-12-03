@@ -1,0 +1,39 @@
+{
+  "source_id": "google-styleguide",
+  "source_name": "Google Style Guides",
+  "source_url": "https://github.com/google/styleguide",
+  "resolved_url": "https://github.com/google/styleguide.git",
+  "publisher": null,
+  "category": "04-clean-code-architecture",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:42+00:00",
+  "download_completed_at": "2026-12-03T08:50:44+00:00",
+  "expected_file_count": 49,
+  "downloaded_file_count": 49,
+  "expected_bytes": null,
+  "downloaded_bytes": 2175912,
+  "record_count": null,
+  "sha256_manifest": "86be58e4db15302081a2e20f12e42880b9135f6ad6c63eebe67fc79fd1b1718c",
+  "local_path": "/home/user/pure-data-store/datasets/03-clean-code/google-styleguide/raw",
+  "repository_path": "datasets/03-clean-code",
+  "download_status": "DOWNLOADED",
+  "verification_status": "PENDING",
+  "publication_status": "PENDING",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 8d6165bd9ae44050c99c5f093d51d8e4a29491a1; 49 tracked files; 49 files on disk (2175912 bytes)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/google/styleguide: HTTP 403"
+  ]
+}
