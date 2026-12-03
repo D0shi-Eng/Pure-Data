@@ -21,7 +21,7 @@
   "downloaded_file_count": 7205,
   "expected_bytes": null,
   "downloaded_bytes": 405643056,
-  "record_count": null,
+  "record_count": 7205,
   "sha256_manifest": "0d6779707202850a8acc9364f076c2fe52e9f4ebf41054c7c9ae3f72ea7840c7",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/pydantic-ai/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == c131a4b8a44f3fe1db362e4bd968200b836b47d1; 7244 tracked files; 7205 files on disk (405643056 bytes)",
     "2026-12-03T09:29:56+00:00 integrity: git HEAD=c131a4b8a44f3fe1db362e4bd968200b836b47d1 expected=c131a4b8a44f3fe1db362e4bd968200b836b47d1; working tree clean vs commit tree",
-    "2026-12-03T09:30:33+00:00 secret scan: 37 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:30:33+00:00 secret scan: 37 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:44+00:00 normalized file index: 7205 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/pydantic/pydantic-ai: HTTP 403",

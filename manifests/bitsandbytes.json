@@ -21,7 +21,7 @@
   "downloaded_file_count": 188,
   "expected_bytes": null,
   "downloaded_bytes": 1812810,
-  "record_count": null,
+  "record_count": 188,
   "sha256_manifest": "9b2919464d2a30f364c796d7a57a451ef28aae0042ed8bc7010b057dfb61667e",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/bitsandbytes/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; 188 tracked files; 188 files on disk (1812810 bytes)",
     "2026-12-03T09:41:33+00:00 integrity: git HEAD=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b expected=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; working tree clean vs commit tree",
-    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:16+00:00 normalized file index: 188 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/bitsandbytes-foundation/bitsandbytes: HTTP 403"

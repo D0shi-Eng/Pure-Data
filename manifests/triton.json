@@ -21,7 +21,7 @@
   "downloaded_file_count": 1838,
   "expected_bytes": null,
   "downloaded_bytes": 32636501,
-  "record_count": null,
+  "record_count": 1838,
   "sha256_manifest": "a2bc368d848172e291c530323d2311fc4a7db673374dc4505bd658685ad66052",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/triton/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == af075062ec977a0b08542d7a1aec5c34c958d324; 1838 tracked files; 1838 files on disk (32636501 bytes)",
     "2026-12-03T09:41:31+00:00 integrity: git HEAD=af075062ec977a0b08542d7a1aec5c34c958d324 expected=af075062ec977a0b08542d7a1aec5c34c958d324; working tree clean vs commit tree",
-    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:16+00:00 normalized file index: 1838 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/triton-lang/triton: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 4863,
   "expected_bytes": null,
   "downloaded_bytes": 47829320,
-  "record_count": null,
+  "record_count": 4863,
   "sha256_manifest": "fb45dfd2bf0893e167e9945b804843208dadd096f45f840ce752f95ea153215e",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/semantic-kernel/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == daed0790ae666135a0c9945113d33f5b5f2d330d; 4863 tracked files; 4863 files on disk (47829320 bytes)",
     "2026-12-03T09:29:35+00:00 integrity: git HEAD=daed0790ae666135a0c9945113d33f5b5f2d330d expected=daed0790ae666135a0c9945113d33f5b5f2d330d; working tree clean vs commit tree",
-    "2026-12-03T09:29:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:27+00:00 normalized file index: 4863 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/microsoft/semantic-kernel: HTTP 403"

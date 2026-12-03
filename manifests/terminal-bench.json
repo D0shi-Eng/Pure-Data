@@ -21,7 +21,7 @@
   "downloaded_file_count": 2474,
   "expected_bytes": null,
   "downloaded_bytes": 170434594,
-  "record_count": null,
+  "record_count": 2474,
   "sha256_manifest": "cd5534ac80549930bb1d094f3e347ac71657df2c83fb948bda8ce11a90207479",
   "local_path": "/home/user/pure-data-store/evaluation/agents/terminal-bench/raw",
   "repository_path": "evaluation/agents",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == d28711d0da2675d0bb1d56de45ae5df6082438a3; 2474 tracked files; 2474 files on disk (170434594 bytes)",
     "2026-12-03T09:42:00+00:00 integrity: git HEAD=d28711d0da2675d0bb1d56de45ae5df6082438a3 expected=d28711d0da2675d0bb1d56de45ae5df6082438a3; working tree clean vs commit tree",
-    "2026-12-03T09:42:01+00:00 secret scan: 3 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:01+00:00 secret scan: 3 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:31+00:00 normalized file index: 2474 files, 2 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/laude-institute/terminal-bench: HTTP 403",

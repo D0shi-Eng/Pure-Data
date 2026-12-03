@@ -21,7 +21,7 @@
   "downloaded_file_count": 725,
   "expected_bytes": null,
   "downloaded_bytes": 11536518,
-  "record_count": null,
+  "record_count": 725,
   "sha256_manifest": "b846903ae1ded8431988392afd36a485e6b65e539fd1ca1c022a05d7df5df642",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/trl/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 45869426737a6c8a53d00a3d2f25cb8775fc365b; 728 tracked files; 725 files on disk (11536518 bytes)",
     "2026-12-03T09:40:19+00:00 integrity: git HEAD=45869426737a6c8a53d00a3d2f25cb8775fc365b expected=45869426737a6c8a53d00a3d2f25cb8775fc365b; working tree clean vs commit tree",
-    "2026-12-03T09:40:19+00:00 secret scan: 1 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:40:19+00:00 secret scan: 1 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:59+00:00 normalized file index: 725 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/huggingface/trl: HTTP 403",

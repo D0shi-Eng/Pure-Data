@@ -21,7 +21,7 @@
   "downloaded_file_count": 17,
   "expected_bytes": null,
   "downloaded_bytes": 91679,
-  "record_count": null,
+  "record_count": 17,
   "sha256_manifest": "0f169edfa04d75721eab71bffcc9b3295918b53c0b9bf12874a32af8aeeaf8b1",
   "local_path": "/home/user/pure-data-store/datasets/03-clean-code/google-eng-practices/raw",
   "repository_path": "datasets/03-clean-code",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c; 17 tracked files; 17 files on disk (91679 bytes)",
     "2026-12-03T09:29:14+00:00 integrity: git HEAD=3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c expected=3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c; working tree clean vs commit tree",
-    "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:14+00:00 normalized file index: 17 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/google/eng-practices: HTTP 403"

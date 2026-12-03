@@ -21,7 +21,7 @@
   "downloaded_file_count": null,
   "expected_bytes": null,
   "downloaded_bytes": null,
-  "record_count": null,
+  "record_count": 487,
   "sha256_manifest": null,
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-asvs/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "Content held by git source owasp-asvs at revision 621f8e2cce5c2eabaf626d4f3608585938fa1831.",
     "2026-12-03T09:53:34+00:00 integrity: git HEAD=621f8e2cce5c2eabaf626d4f3608585938fa1831 expected=621f8e2cce5c2eabaf626d4f3608585938fa1831; working tree clean vs commit tree",
-    "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:43+00:00 normalized file index: 487 files, 1 non-UTF-8 text files"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='asvs.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

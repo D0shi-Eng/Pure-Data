@@ -21,7 +21,7 @@
   "downloaded_file_count": 104,
   "expected_bytes": null,
   "downloaded_bytes": 73763896,
-  "record_count": null,
+  "record_count": 104,
   "sha256_manifest": "8fc5d32c4ad5478fea9ddf77a1c096bd66a76fa00359e5f4388eb11a37e658a7",
   "local_path": "/home/user/pure-data-store/datasets/10-mathematics/metamath-set-mm/raw",
   "repository_path": "datasets/10-mathematics",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 94362ced3319552a680f84b304423b3f7e702894; 104 tracked files; 104 files on disk (73763896 bytes)",
     "2026-12-03T09:38:24+00:00 integrity: git HEAD=94362ced3319552a680f84b304423b3f7e702894 expected=94362ced3319552a680f84b304423b3f7e702894; working tree clean vs commit tree",
-    "2026-12-03T09:38:24+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:24+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:45+00:00 normalized file index: 104 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/metamath/set.mm: HTTP 403"

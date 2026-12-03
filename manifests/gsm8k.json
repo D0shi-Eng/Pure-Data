@@ -21,7 +21,7 @@
   "downloaded_file_count": 14,
   "expected_bytes": null,
   "downloaded_bytes": 14356149,
-  "record_count": null,
+  "record_count": 14,
   "sha256_manifest": "5bd89e87b0af3bde51e269c3ff616ad91583a681b452aee4db0921b1e20a4120",
   "local_path": "/home/user/pure-data-store/evaluation/mathematics/gsm8k/raw",
   "repository_path": "evaluation/mathematics",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 3101c7d5072418e28b9008a6636bde82a006892c; 14 tracked files; 14 files on disk (14356149 bytes)",
     "2026-12-03T09:42:05+00:00 integrity: git HEAD=3101c7d5072418e28b9008a6636bde82a006892c expected=3101c7d5072418e28b9008a6636bde82a006892c; working tree clean vs commit tree",
-    "2026-12-03T09:42:05+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:05+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:29+00:00 normalized file index: 14 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/openai/grade-school-math: HTTP 403"

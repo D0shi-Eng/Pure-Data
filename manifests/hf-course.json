@@ -21,7 +21,7 @@
   "downloaded_file_count": 1444,
   "expected_bytes": null,
   "downloaded_bytes": 19614496,
-  "record_count": null,
+  "record_count": 1444,
   "sha256_manifest": "c1759c4466947020e197787ac0262f83b60f2e92b1406c97aa2ffb6b03245deb",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/hf-course/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 8b893f0ede6c781045692a7f892f25a0c92b4805; 1444 tracked files; 1444 files on disk (19614496 bytes)",
     "2026-12-03T09:41:49+00:00 integrity: git HEAD=8b893f0ede6c781045692a7f892f25a0c92b4805 expected=8b893f0ede6c781045692a7f892f25a0c92b4805; working tree clean vs commit tree",
-    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 1444 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/huggingface/course: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 12,
   "expected_bytes": null,
   "downloaded_bytes": 64359,
-  "record_count": null,
+  "record_count": 12,
   "sha256_manifest": "d998b2269215a52dd24fdd6ffb21a7763e26f6b4fe20faaa1b67d7106db1ab92",
   "local_path": "/home/user/pure-data-store/evaluation/coding/humaneval/raw",
   "repository_path": "evaluation/coding",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == b9453e8f1865df0a0057a1383767caa400acfbcf; 12 tracked files; 12 files on disk (64359 bytes)",
     "2026-12-03T09:41:49+00:00 integrity: git HEAD=b9453e8f1865df0a0057a1383767caa400acfbcf expected=b9453e8f1865df0a0057a1383767caa400acfbcf; working tree clean vs commit tree",
-    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 12 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/openai/human-eval: HTTP 403"

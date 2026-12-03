@@ -21,7 +21,7 @@
   "downloaded_file_count": 534,
   "expected_bytes": null,
   "downloaded_bytes": 187609399,
-  "record_count": null,
+  "record_count": 534,
   "sha256_manifest": "517ee37081ca7d7e10a6f6380cc321f87d3a4e2d42485a6ff5e648fabe00e41e",
   "local_path": "/home/user/pure-data-store/evaluation/tool-calling/bfcl/raw",
   "repository_path": "evaluation/tool-calling",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 6ea57973c7a6097fd7c5915698c54c17c5b1b6c8; 534 tracked files; 534 files on disk (187609399 bytes)",
     "2026-12-03T09:42:19+00:00 integrity: git HEAD=6ea57973c7a6097fd7c5915698c54c17c5b1b6c8 expected=6ea57973c7a6097fd7c5915698c54c17c5b1b6c8; working tree clean vs commit tree",
-    "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:32+00:00 normalized file index: 534 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/ShishirPatil/gorilla: HTTP 403"

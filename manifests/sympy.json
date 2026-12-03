@@ -21,7 +21,7 @@
   "downloaded_file_count": 2097,
   "expected_bytes": null,
   "downloaded_bytes": 34251815,
-  "record_count": null,
+  "record_count": 2097,
   "sha256_manifest": "b428f84e0152a2f5e1b957978eadccdf112384b39aae72b8de101c686ffd6b7a",
   "local_path": "/home/user/pure-data-store/datasets/10-mathematics/sympy/raw",
   "repository_path": "datasets/10-mathematics",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == db88e21291aeabc2ec3ca58953e3ad9669f867cb; 2097 tracked files; 2097 files on disk (34251815 bytes)",
     "2026-12-03T09:39:38+00:00 integrity: git HEAD=db88e21291aeabc2ec3ca58953e3ad9669f867cb expected=db88e21291aeabc2ec3ca58953e3ad9669f867cb; working tree clean vs commit tree",
-    "2026-12-03T09:39:41+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:39:41+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:52+00:00 normalized file index: 2097 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/sympy/sympy: HTTP 403"

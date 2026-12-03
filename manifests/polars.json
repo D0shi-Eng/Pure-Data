@@ -21,7 +21,7 @@
   "downloaded_file_count": 3767,
   "expected_bytes": null,
   "downloaded_bytes": 41058312,
-  "record_count": null,
+  "record_count": 3767,
   "sha256_manifest": "71b42883e30d8cd4e1b9071fb0415a27f3cdf6e6fc2a28ca04bc7921de7315a0",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/polars/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 65322c27fe619450d9e6790fd2b0cb11df21ace7; 3770 tracked files; 3767 files on disk (41058312 bytes)",
     "2026-12-03T09:38:05+00:00 integrity: git HEAD=65322c27fe619450d9e6790fd2b0cb11df21ace7 expected=65322c27fe619450d9e6790fd2b0cb11df21ace7; working tree clean vs commit tree",
-    "2026-12-03T09:38:07+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:07+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:39+00:00 normalized file index: 3767 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/pola-rs/polars: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 487,
   "expected_bytes": null,
   "downloaded_bytes": 166668849,
-  "record_count": null,
+  "record_count": 487,
   "sha256_manifest": "41bfcec20ed243af35933d79ed3981bb7d43b9a11ba42d50f8bf57b3a893e60d",
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-asvs/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 621f8e2cce5c2eabaf626d4f3608585938fa1831; 487 tracked files; 487 files on disk (166668849 bytes)",
     "2026-12-03T09:38:11+00:00 integrity: git HEAD=621f8e2cce5c2eabaf626d4f3608585938fa1831 expected=621f8e2cce5c2eabaf626d4f3608585938fa1831; working tree clean vs commit tree",
-    "2026-12-03T09:38:12+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:12+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:44+00:00 normalized file index: 487 files, 1 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/OWASP/ASVS: HTTP 403"

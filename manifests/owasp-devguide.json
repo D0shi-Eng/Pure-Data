@@ -21,7 +21,7 @@
   "downloaded_file_count": 295,
   "expected_bytes": null,
   "downloaded_bytes": 22384708,
-  "record_count": null,
+  "record_count": 295,
   "sha256_manifest": "de46e543f05fe3d8ec5c68bde78b6b2a63b7df36cdd1d92ec072c2b957c9ee62",
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-devguide/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 8544797b0e9cdc449549e429ffb07730532d0a08; 295 tracked files; 295 files on disk (22384708 bytes)",
     "2026-12-03T09:38:14+00:00 integrity: git HEAD=8544797b0e9cdc449549e429ffb07730532d0a08 expected=8544797b0e9cdc449549e429ffb07730532d0a08; working tree clean vs commit tree",
-    "2026-12-03T09:38:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:44+00:00 normalized file index: 295 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/OWASP/www-project-developer-guide: HTTP 403"

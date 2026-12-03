@@ -21,7 +21,7 @@
   "downloaded_file_count": null,
   "expected_bytes": null,
   "downloaded_bytes": null,
-  "record_count": null,
+  "record_count": 401,
   "sha256_manifest": null,
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-cheatsheets/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -35,7 +35,8 @@
     "https://cheatsheetseries.owasp.org/ reachable: HTTP 200 (63967 bytes landing page) on 2026-12-03T09:00:33+00:00",
     "Content held by git source owasp-cheatsheets at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe.",
     "2026-12-03T09:53:34+00:00 integrity: git HEAD=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe expected=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe; working tree clean vs commit tree",
-    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:39+00:00 normalized file index: 401 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "Not crawled: content is acquired from its official source repository OWASP/CheatSheetSeries (see the git source with that locator) to avoid duplicates."

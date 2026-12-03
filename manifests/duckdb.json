@@ -21,7 +21,7 @@
   "downloaded_file_count": 19007,
   "expected_bytes": null,
   "downloaded_bytes": 290822427,
-  "record_count": null,
+  "record_count": 19007,
   "sha256_manifest": "59f9dc42698d5343984f2b2e3b7c2d38153ff813d5e3a99818fdc45b781604db",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/duckdb/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 686fa5b5cea0830e548167e45fb4de6a8db6251b; 19009 tracked files; 19007 files on disk (290822427 bytes)",
     "2026-12-03T09:37:55+00:00 integrity: git HEAD=686fa5b5cea0830e548167e45fb4de6a8db6251b expected=686fa5b5cea0830e548167e45fb4de6a8db6251b; working tree clean vs commit tree",
-    "2026-12-03T09:38:04+00:00 secret scan: 3 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:04+00:00 secret scan: 3 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:44+00:00 normalized file index: 19007 files, 95 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/duckdb/duckdb: HTTP 403",

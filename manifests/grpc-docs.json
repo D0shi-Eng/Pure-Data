@@ -21,7 +21,7 @@
   "downloaded_file_count": 391,
   "expected_bytes": null,
   "downloaded_bytes": 20643354,
-  "record_count": null,
+  "record_count": 391,
   "sha256_manifest": "001a7d6d7b79e39ba58f1070c470b909775b9d4b2b08eec7a7898e80b719c9ad",
   "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/grpc-docs/raw",
   "repository_path": "datasets/08-tool-calling",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 1ab023833e329a77051bf6129234d11482283603; 392 tracked files; 391 files on disk (20643354 bytes)",
     "2026-12-03T09:53:34+00:00 integrity: git HEAD=1ab023833e329a77051bf6129234d11482283603 expected=1ab023833e329a77051bf6129234d11482283603; working tree clean vs commit tree",
-    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:45+00:00 normalized file index: 391 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='grpc.io', port=443): Max retries exceeded with url: /docs/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

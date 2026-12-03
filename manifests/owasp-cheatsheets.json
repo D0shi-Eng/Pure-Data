@@ -21,7 +21,7 @@
   "downloaded_file_count": 401,
   "expected_bytes": null,
   "downloaded_bytes": 24095820,
-  "record_count": null,
+  "record_count": 401,
   "sha256_manifest": "2d3937f02cd84df53acc331b50fb32baf8a3b68a6499c402f36f5427dd947fac",
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-cheatsheets/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe; 401 tracked files; 401 files on disk (24095820 bytes)",
     "2026-12-03T09:38:08+00:00 integrity: git HEAD=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe expected=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe; working tree clean vs commit tree",
-    "2026-12-03T09:38:08+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:08+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:39+00:00 normalized file index: 401 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/OWASP/CheatSheetSeries: HTTP 403"

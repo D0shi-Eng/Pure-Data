@@ -21,7 +21,7 @@
   "downloaded_file_count": 3062,
   "expected_bytes": null,
   "downloaded_bytes": 32232398,
-  "record_count": null,
+  "record_count": 3062,
   "sha256_manifest": "5990b0030bf3a9ac818c30221783334eea382dd895b231775a96737fbe7307d0",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/openhands/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 2a1ad897a372972500bd3e5c47d2b5d643509d56; 3062 tracked files; 3062 files on disk (32232398 bytes)",
     "2026-12-03T09:29:24+00:00 integrity: git HEAD=2a1ad897a372972500bd3e5c47d2b5d643509d56 expected=2a1ad897a372972500bd3e5c47d2b5d643509d56; working tree clean vs commit tree",
-    "2026-12-03T09:29:25+00:00 secret scan: 7 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:25+00:00 secret scan: 7 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:22+00:00 normalized file index: 3062 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/All-Hands-AI/OpenHands: HTTP 403",

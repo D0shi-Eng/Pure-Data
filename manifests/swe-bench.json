@@ -21,7 +21,7 @@
   "downloaded_file_count": 679,
   "expected_bytes": null,
   "downloaded_bytes": 4773181,
-  "record_count": null,
+  "record_count": 679,
   "sha256_manifest": "48c7b69b38de0040a2568b94b11c4c05f95fdfbbe4120aad723d439c8647bf74",
   "local_path": "/home/user/pure-data-store/evaluation/software-engineering/swe-bench/raw",
   "repository_path": "evaluation/software-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 02e7a74ffd0b707aab73d203fe87bdc7c76afc8e; 679 tracked files; 679 files on disk (4773181 bytes)",
     "2026-12-03T09:41:50+00:00 integrity: git HEAD=02e7a74ffd0b707aab73d203fe87bdc7c76afc8e expected=02e7a74ffd0b707aab73d203fe87bdc7c76afc8e; working tree clean vs commit tree",
-    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:21+00:00 normalized file index: 679 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/SWE-bench/SWE-bench: HTTP 403"

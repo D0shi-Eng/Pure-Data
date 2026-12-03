@@ -21,7 +21,7 @@
   "downloaded_file_count": 2072,
   "expected_bytes": null,
   "downloaded_bytes": 24417595,
-  "record_count": null,
+  "record_count": 2072,
   "sha256_manifest": "446ca0eef5642f89cbe0799b64db81a736b00dc613ed73f1e1c645d334410b24",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/valkey/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 864ec42c532a65c0c816b4524add8bc6d12df834; 2072 tracked files; 2072 files on disk (24417595 bytes)",
     "2026-12-03T09:34:30+00:00 integrity: git HEAD=864ec42c532a65c0c816b4524add8bc6d12df834 expected=864ec42c532a65c0c816b4524add8bc6d12df834; working tree clean vs commit tree",
-    "2026-12-03T09:34:32+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:34:32+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:16+00:00 normalized file index: 2072 files, 1 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/valkey-io/valkey: HTTP 403"

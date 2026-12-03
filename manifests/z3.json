@@ -21,7 +21,7 @@
   "downloaded_file_count": 4294,
   "expected_bytes": null,
   "downloaded_bytes": 70286244,
-  "record_count": null,
+  "record_count": 4294,
   "sha256_manifest": "30d27a1444aff7fb1f2351119151be404d4048a872531635c4bd143818abe8dd",
   "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/z3/raw",
   "repository_path": "datasets/11-logic-reasoning",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == c1b7dc0ec9e7d94b133b71793786959e6e80d723; 4294 tracked files; 4294 files on disk (70286244 bytes)",
     "2026-12-03T09:39:43+00:00 integrity: git HEAD=c1b7dc0ec9e7d94b133b71793786959e6e80d723 expected=c1b7dc0ec9e7d94b133b71793786959e6e80d723; working tree clean vs commit tree",
-    "2026-12-03T09:39:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:39:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:54+00:00 normalized file index: 4294 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/Z3Prover/z3: HTTP 403"

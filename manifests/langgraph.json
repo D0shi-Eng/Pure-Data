@@ -21,7 +21,7 @@
   "downloaded_file_count": 707,
   "expected_bytes": null,
   "downloaded_bytes": 14199734,
-  "record_count": null,
+  "record_count": 707,
   "sha256_manifest": "df9947a22770a335d84fec822eba2a9237ab72ce0c47e498d9065d45b2507ff2",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/langgraph/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == ed12195265e10ec7c7adb7f44234120bc9a09db0; 707 tracked files; 707 files on disk (14199734 bytes)",
     "2026-12-03T09:29:36+00:00 integrity: git HEAD=ed12195265e10ec7c7adb7f44234120bc9a09db0 expected=ed12195265e10ec7c7adb7f44234120bc9a09db0; working tree clean vs commit tree",
-    "2026-12-03T09:29:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:25+00:00 normalized file index: 707 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/langchain-ai/langgraph: HTTP 403"

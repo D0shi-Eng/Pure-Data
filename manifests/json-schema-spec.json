@@ -21,7 +21,7 @@
   "downloaded_file_count": 72,
   "expected_bytes": null,
   "downloaded_bytes": 773444,
-  "record_count": null,
+  "record_count": 72,
   "sha256_manifest": "ce0471800a88c4ed74574eab65e134c9f5cc1c667b401583ddd262f4525b6ecb",
   "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/json-schema-spec/raw",
   "repository_path": "datasets/08-tool-calling",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 6c537d36f4781f48c27015e7f2bddaf7bcac0308; 72 tracked files; 72 files on disk (773444 bytes)",
     "2026-12-03T09:30:53+00:00 integrity: git HEAD=6c537d36f4781f48c27015e7f2bddaf7bcac0308 expected=6c537d36f4781f48c27015e7f2bddaf7bcac0308; working tree clean vs commit tree",
-    "2026-12-03T09:30:53+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:30:53+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:44+00:00 normalized file index: 72 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/json-schema-org/json-schema-spec: HTTP 403"

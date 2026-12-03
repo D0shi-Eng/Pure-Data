@@ -21,7 +21,7 @@
   "downloaded_file_count": 32,
   "expected_bytes": null,
   "downloaded_bytes": 451152,
-  "record_count": null,
+  "record_count": 32,
   "sha256_manifest": "4da891b2164a17fecdc2f8fccafed5dcc10836f006f261e9264c9a8a76c7372d",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/reactive-manifesto/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 67898b50340b4bd5e3903952cfac0d1ba64a0392; 32 tracked files; 32 files on disk (451152 bytes)",
     "2026-12-03T09:29:22+00:00 integrity: git HEAD=67898b50340b4bd5e3903952cfac0d1ba64a0392 expected=67898b50340b4bd5e3903952cfac0d1ba64a0392; working tree clean vs commit tree",
-    "2026-12-03T09:29:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:20+00:00 normalized file index: 32 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/reactivemanifesto/reactivemanifesto: HTTP 403"

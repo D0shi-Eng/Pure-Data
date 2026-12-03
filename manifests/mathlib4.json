@@ -21,7 +21,7 @@
   "downloaded_file_count": 9536,
   "expected_bytes": null,
   "downloaded_bytes": 106062401,
-  "record_count": null,
+  "record_count": 9536,
   "sha256_manifest": "fa07c8035172ccaee60f3f1c28e17dd15ffeb9a9ec94fec1cd11833b4b66ab7a",
   "local_path": "/home/user/pure-data-store/datasets/10-mathematics/mathlib4/raw",
   "repository_path": "datasets/10-mathematics",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 065b579eb34c2ff551de6ae0177932a0667ef550; 9536 tracked files; 9536 files on disk (106062401 bytes)",
     "2026-12-03T09:38:22+00:00 integrity: git HEAD=065b579eb34c2ff551de6ae0177932a0667ef550 expected=065b579eb34c2ff551de6ae0177932a0667ef550; working tree clean vs commit tree",
-    "2026-12-03T09:38:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:38:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:49+00:00 normalized file index: 9536 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/leanprover-community/mathlib4: HTTP 403"

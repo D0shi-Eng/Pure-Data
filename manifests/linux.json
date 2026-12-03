@@ -21,7 +21,7 @@
   "downloaded_file_count": 97284,
   "expected_bytes": null,
   "downloaded_bytes": 1677675522,
-  "record_count": null,
+  "record_count": 97284,
   "sha256_manifest": "7f5ccb3be740b75e65232a734a01e50d61f6cd011ce223983893683a4ee6bc20",
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/linux/raw",
   "repository_path": "datasets/14-infrastructure",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == d06ce6f1eb5eeffd4ebcfde345dc34a98131d106; 97390 tracked files; 97284 files on disk (1677675522 bytes)",
     "2026-12-03T09:30:56+00:00 integrity: git HEAD=d06ce6f1eb5eeffd4ebcfde345dc34a98131d106 expected=d06ce6f1eb5eeffd4ebcfde345dc34a98131d106; working tree clean vs commit tree",
-    "2026-12-03T09:33:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:33:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:38+00:00 normalized file index: 97284 files, 2 non-UTF-8 text files"
   ],
   "known_limitations": []
 }

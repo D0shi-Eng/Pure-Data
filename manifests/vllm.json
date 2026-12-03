@@ -21,7 +21,7 @@
   "downloaded_file_count": 9998,
   "expected_bytes": null,
   "downloaded_bytes": 166549870,
-  "record_count": null,
+  "record_count": 9998,
   "sha256_manifest": "0a710e4b3ecec3f077bf948cf2fe3f1eed9fd6f35708cf3b7c2dc132f8669f02",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/vllm/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == e87f2af7a56295e0ada7df45ca9ef681f033bc83; 10009 tracked files; 9998 files on disk (166549870 bytes)",
     "2026-12-03T09:40:57+00:00 integrity: git HEAD=e87f2af7a56295e0ada7df45ca9ef681f033bc83 expected=e87f2af7a56295e0ada7df45ca9ef681f033bc83; working tree clean vs commit tree",
-    "2026-12-03T09:41:10+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:10+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:15+00:00 normalized file index: 9998 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/vllm-project/vllm: HTTP 403"

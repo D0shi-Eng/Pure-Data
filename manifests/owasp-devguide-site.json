@@ -21,7 +21,7 @@
   "downloaded_file_count": null,
   "expected_bytes": null,
   "downloaded_bytes": null,
-  "record_count": null,
+  "record_count": 295,
   "sha256_manifest": null,
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-devguide/raw",
   "repository_path": "datasets/09-cybersecurity",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "Content held by git source owasp-devguide at revision 8544797b0e9cdc449549e429ffb07730532d0a08.",
     "2026-12-03T09:53:35+00:00 integrity: git HEAD=8544797b0e9cdc449549e429ffb07730532d0a08 expected=8544797b0e9cdc449549e429ffb07730532d0a08; working tree clean vs commit tree",
-    "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:44+00:00 normalized file index: 295 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='devguide.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

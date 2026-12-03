@@ -21,7 +21,7 @@
   "downloaded_file_count": 12,
   "expected_bytes": null,
   "downloaded_bytes": 1183981,
-  "record_count": null,
+  "record_count": 12,
   "sha256_manifest": "ec98b2be11fec697bbc5d7d37139b90f77560ea1d27f2b47ccd956d3735de82e",
   "local_path": "/home/user/pure-data-store/evaluation/reasoning/ifeval/raw",
   "repository_path": "evaluation/reasoning",
@@ -34,7 +34,8 @@
     "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 23736 tracked files; 12 files on disk (1183981 bytes)",
     "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 12 tracked files; 12 files on disk (1183981 bytes)",
     "2026-12-03T09:42:23+00:00 integrity: git HEAD=d1d2e9096da38ad36aab507a1e6ed249c61773c7 expected=d1d2e9096da38ad36aab507a1e6ed249c61773c7; working tree clean vs commit tree",
-    "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:32+00:00 normalized file index: 12 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "Monorepo: only the instruction_following_eval subdirectory is in scope."

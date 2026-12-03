@@ -21,7 +21,7 @@
   "downloaded_file_count": 1055,
   "expected_bytes": null,
   "downloaded_bytes": 26361633,
-  "record_count": null,
+  "record_count": 1055,
   "sha256_manifest": "e7d0d043860a291bd004fa6c9e876697dea5bed0298aa6740fa068afd490014a",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/peft/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 7276f64b795b4b71a4b96f70b44f6b060455f4f1; 1058 tracked files; 1055 files on disk (26361633 bytes)",
     "2026-12-03T09:40:18+00:00 integrity: git HEAD=7276f64b795b4b71a4b96f70b44f6b060455f4f1 expected=7276f64b795b4b71a4b96f70b44f6b060455f4f1; working tree clean vs commit tree",
-    "2026-12-03T09:40:19+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:40:19+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:59+00:00 normalized file index: 1055 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/huggingface/peft: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 22375,
   "expected_bytes": null,
   "downloaded_bytes": 254407235,
-  "record_count": null,
+  "record_count": 22375,
   "sha256_manifest": "aca1ca54c70d7cf278c9cd20882a1fbf3d6a28542b8f0d56e4e84bebb33aca26",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/pytorch/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 33c508c3f2efda120f6663615d27fb2aef1ffe1d; 22415 tracked files; 22375 files on disk (254407235 bytes)",
     "2026-12-03T09:39:48+00:00 integrity: git HEAD=33c508c3f2efda120f6663615d27fb2aef1ffe1d expected=33c508c3f2efda120f6663615d27fb2aef1ffe1d; working tree clean vs commit tree",
-    "2026-12-03T09:40:08+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:40:08+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:02+00:00 normalized file index: 22375 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/pytorch/pytorch: HTTP 403",

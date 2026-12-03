@@ -21,7 +21,7 @@
   "downloaded_file_count": 407,
   "expected_bytes": null,
   "downloaded_bytes": 36068345,
-  "record_count": null,
+  "record_count": 407,
   "sha256_manifest": "bfac002aa0cca581f896a1a3b246bfc3424562f09360e97b75132433eba5f943",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/swe-agent/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 3ea751c087f32b16e039a2233dd6eefecef325d5; 409 tracked files; 407 files on disk (36068345 bytes)",
     "2026-12-03T09:29:27+00:00 integrity: git HEAD=3ea751c087f32b16e039a2233dd6eefecef325d5 expected=3ea751c087f32b16e039a2233dd6eefecef325d5; working tree clean vs commit tree",
-    "2026-12-03T09:29:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:22+00:00 normalized file index: 407 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/SWE-agent/SWE-agent: HTTP 403"

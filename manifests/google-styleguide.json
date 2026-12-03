@@ -21,7 +21,7 @@
   "downloaded_file_count": 49,
   "expected_bytes": null,
   "downloaded_bytes": 2175912,
-  "record_count": null,
+  "record_count": 49,
   "sha256_manifest": "86be58e4db15302081a2e20f12e42880b9135f6ad6c63eebe67fc79fd1b1718c",
   "local_path": "/home/user/pure-data-store/datasets/03-clean-code/google-styleguide/raw",
   "repository_path": "datasets/03-clean-code",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 8d6165bd9ae44050c99c5f093d51d8e4a29491a1; 49 tracked files; 49 files on disk (2175912 bytes)",
     "2026-12-03T09:29:14+00:00 integrity: git HEAD=8d6165bd9ae44050c99c5f093d51d8e4a29491a1 expected=8d6165bd9ae44050c99c5f093d51d8e4a29491a1; working tree clean vs commit tree",
-    "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:14+00:00 normalized file index: 49 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/google/styleguide: HTTP 403"

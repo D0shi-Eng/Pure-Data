@@ -21,7 +21,7 @@
   "downloaded_file_count": 8,
   "expected_bytes": null,
   "downloaded_bytes": 41750,
-  "record_count": null,
+  "record_count": 8,
   "sha256_manifest": "164d5f5bce6adbcc30a01a48e0feccb36df2fe2687870a1a787aa6a2b5230851",
   "local_path": "/home/user/pure-data-store/evaluation/general-knowledge/mmlu/raw",
   "repository_path": "evaluation/general-knowledge",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 4450500f923c49f1fb1dd3d99108a0bd9717b660; 8 tracked files; 8 files on disk (41750 bytes)",
     "2026-12-03T09:42:04+00:00 integrity: git HEAD=4450500f923c49f1fb1dd3d99108a0bd9717b660 expected=4450500f923c49f1fb1dd3d99108a0bd9717b660; working tree clean vs commit tree",
-    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:21+00:00 normalized file index: 8 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/hendrycks/test: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 7690,
   "expected_bytes": null,
   "downloaded_bytes": 90447373,
-  "record_count": null,
+  "record_count": 7690,
   "sha256_manifest": "68cbe1bcd1b6fcef6c8bb36bb6e6652af906d1c974faa8da846bdd110d9ad922",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/kafka/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; 7690 tracked files; 7690 files on disk (90447373 bytes)",
     "2026-12-03T09:34:43+00:00 integrity: git HEAD=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6 expected=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; working tree clean vs commit tree",
-    "2026-12-03T09:34:48+00:00 secret scan: 4 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:34:48+00:00 secret scan: 4 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:20+00:00 normalized file index: 7690 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/apache/kafka: HTTP 403",

@@ -21,7 +21,7 @@
   "downloaded_file_count": 240,
   "expected_bytes": null,
   "downloaded_bytes": 45144480,
-  "record_count": null,
+  "record_count": 240,
   "sha256_manifest": "9a05d7be7f7882ef0494ab82dc3a173f300ce5053ea5a6360c2c71478d259b29",
   "local_path": "/home/user/pure-data-store/evaluation/agents/agentbench/raw",
   "repository_path": "evaluation/agents",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == d1e4a10db08c87075c78972e48ecc182be03e2d5; 240 tracked files; 240 files on disk (45144480 bytes)",
     "2026-12-03T09:42:03+00:00 integrity: git HEAD=d1e4a10db08c87075c78972e48ecc182be03e2d5 expected=d1e4a10db08c87075c78972e48ecc182be03e2d5; working tree clean vs commit tree",
-    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:21+00:00 normalized file index: 240 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/THUDM/AgentBench: HTTP 403"

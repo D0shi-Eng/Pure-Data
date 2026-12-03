@@ -264,6 +264,13 @@ def cmd_audit(args, s):
     return 0
 
 
+def cmd_final_report(args, s):
+    from pure_data.reporting.final import write_all
+    write_all()
+    print("wrote README.md, README_AR.md, reports/FINAL_REPORT.md")
+    return 0
+
+
 # ------------------------------------------------------------- readiness
 def cmd_readiness(args, s):
     """SFT / LoRA / QLoRA / knowledge-atom readiness of the exports. Does not train anything."""
@@ -464,6 +471,7 @@ def register(sub, sel, selector):
     add("report", cmd_report)
     add("readiness", cmd_readiness)
     add("audit", cmd_audit)
+    add("final-report", cmd_final_report)
     add("publish", cmd_publish, lambda sp: sp.add_argument(
         "--lfs-budget-mb", type=int, default=6144,
         help="hard cap for Git LFS bytes (GitHub Free includes 10 GiB storage/bandwidth)"))

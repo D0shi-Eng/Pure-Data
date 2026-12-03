@@ -21,7 +21,7 @@
   "downloaded_file_count": 6069,
   "expected_bytes": null,
   "downloaded_bytes": 25961278,
-  "record_count": null,
+  "record_count": 6069,
   "sha256_manifest": "682303aef00f250486df7ef3968807af70056bb6bf266065ccd095bad7135e28",
   "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/rocq/raw",
   "repository_path": "datasets/11-logic-reasoning",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 39bde8007238f7673031fe5d6b3829dd84aef791; 6069 tracked files; 6069 files on disk (25961278 bytes)",
     "2026-12-03T09:39:37+00:00 integrity: git HEAD=39bde8007238f7673031fe5d6b3829dd84aef791 expected=39bde8007238f7673031fe5d6b3829dd84aef791; working tree clean vs commit tree",
-    "2026-12-03T09:39:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:39:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:51+00:00 normalized file index: 6069 files, 1 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/rocq-prover/rocq: HTTP 403"

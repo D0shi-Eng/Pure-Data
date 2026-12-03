@@ -21,7 +21,7 @@
   "downloaded_file_count": 1070,
   "expected_bytes": null,
   "downloaded_bytes": 22881370,
-  "record_count": null,
+  "record_count": 1070,
   "sha256_manifest": "37babaca4cac83c39ace6c9722f7bdb3a167791b9aba70ccc7abf0c30460dd85",
   "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/twelve-factor/raw",
   "repository_path": "datasets/04-clean-architecture",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 5d2c4da9b8886d5284000c273fac40cacc4f31a1; 1070 tracked files; 1070 files on disk (22881370 bytes)",
     "2026-12-03T09:29:15+00:00 integrity: git HEAD=5d2c4da9b8886d5284000c273fac40cacc4f31a1 expected=5d2c4da9b8886d5284000c273fac40cacc4f31a1; working tree clean vs commit tree",
-    "2026-12-03T09:29:17+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:17+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:15+00:00 normalized file index: 1070 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "Official source of 12factor.net.",

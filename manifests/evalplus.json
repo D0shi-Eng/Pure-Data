@@ -21,7 +21,7 @@
   "downloaded_file_count": 126,
   "expected_bytes": null,
   "downloaded_bytes": 932466,
-  "record_count": null,
+  "record_count": 126,
   "sha256_manifest": "db0958c41f64ba37f05afb5a44120600a282505729c6a480ba10ddab4ad7234e",
   "local_path": "/home/user/pure-data-store/evaluation/coding/evalplus/raw",
   "repository_path": "evaluation/coding",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)",
     "2026-12-03T09:41:49+00:00 integrity: git HEAD=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e expected=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; working tree clean vs commit tree",
-    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 126 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/evalplus/evalplus: HTTP 403"

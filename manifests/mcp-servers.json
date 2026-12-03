@@ -21,7 +21,7 @@
   "downloaded_file_count": 468,
   "expected_bytes": null,
   "downloaded_bytes": 6053417,
-  "record_count": null,
+  "record_count": 468,
   "sha256_manifest": "3d1c58513fdea1f8a0639a0d2ef2874ba49a40394bebf9d26ba41021b4acd666",
   "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-servers/raw",
   "repository_path": "datasets/07-mcp",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == b502fd9fc711de7285977396db3b8a732d1c9f64; 468 tracked files; 468 files on disk (6053417 bytes)",
     "2026-12-03T09:30:45+00:00 integrity: git HEAD=b502fd9fc711de7285977396db3b8a732d1c9f64 expected=b502fd9fc711de7285977396db3b8a732d1c9f64; working tree clean vs commit tree",
-    "2026-12-03T09:30:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:30:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:37+00:00 normalized file index: 468 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/servers: HTTP 403"

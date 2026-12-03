@@ -21,7 +21,7 @@
   "downloaded_file_count": 13213,
   "expected_bytes": null,
   "downloaded_bytes": 186346288,
-  "record_count": null,
+  "record_count": 13213,
   "sha256_manifest": "54066af01e8787efad49d83f6b99ec16b543c5d213473212eaa62951f56f1e07",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/sglang/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 0e2e6789b49a83004a387c22e28713e0753b43f0; 13221 tracked files; 13213 files on disk (186346288 bytes)",
     "2026-12-03T09:41:11+00:00 integrity: git HEAD=0e2e6789b49a83004a387c22e28713e0753b43f0 expected=0e2e6789b49a83004a387c22e28713e0753b43f0; working tree clean vs commit tree",
-    "2026-12-03T09:41:28+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:28+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:17+00:00 normalized file index: 13213 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/sgl-project/sglang: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 1837,
   "expected_bytes": null,
   "downloaded_bytes": 48346533,
-  "record_count": null,
+  "record_count": 1837,
   "sha256_manifest": "920c2e2f02323846c2717e890075c08bfaa81170b4c7bd6009a55231207f687a",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/autogen/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 8390985108cb1e3881f5f7297765758d8ad2540c; 1837 tracked files; 1837 files on disk (48346533 bytes)",
     "2026-12-03T09:29:32+00:00 integrity: git HEAD=8390985108cb1e3881f5f7297765758d8ad2540c expected=8390985108cb1e3881f5f7297765758d8ad2540c; working tree clean vs commit tree",
-    "2026-12-03T09:29:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:24+00:00 normalized file index: 1837 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "51 files are Git-LFS pointers, not content (LFS smudge skipped)."

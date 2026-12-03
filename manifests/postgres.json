@@ -21,7 +21,7 @@
   "downloaded_file_count": 7768,
   "expected_bytes": null,
   "downloaded_bytes": 148114164,
-  "record_count": null,
+  "record_count": 7768,
   "sha256_manifest": "339a76f56f0a3362aa88a0d0aa0dbab8683571d4b4328190a21194d723fb1473",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/postgres/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 70fc594194ba386e3a2a5ff4221297890291c834; 7768 tracked files; 7768 files on disk (148114164 bytes)",
     "2026-12-03T09:34:23+00:00 integrity: git HEAD=70fc594194ba386e3a2a5ff4221297890291c834 expected=70fc594194ba386e3a2a5ff4221297890291c834; working tree clean vs commit tree",
-    "2026-12-03T09:34:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:34:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:14+00:00 normalized file index: 7768 files, 57 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/postgres/postgres: HTTP 403"

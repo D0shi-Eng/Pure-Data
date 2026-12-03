@@ -21,7 +21,7 @@
   "downloaded_file_count": 4501,
   "expected_bytes": null,
   "downloaded_bytes": 112187272,
-  "record_count": null,
+  "record_count": 4501,
   "sha256_manifest": "3a68f7b1b83512d68406665c3eed8efe98f8a9055654f86bb546afa76aabb583",
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/opentelemetry-docs/raw",
   "repository_path": "datasets/05-complex-systems",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 9cbfc975ad96803e66c7e29553441819c255cd38; 4521 tracked files; 4501 files on disk (112187272 bytes)",
     "2026-12-03T09:29:20+00:00 integrity: git HEAD=9cbfc975ad96803e66c7e29553441819c255cd38 expected=9cbfc975ad96803e66c7e29553441819c255cd38; working tree clean vs commit tree",
-    "2026-12-03T09:29:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:20+00:00 normalized file index: 4501 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/open-telemetry/opentelemetry.io: HTTP 403",

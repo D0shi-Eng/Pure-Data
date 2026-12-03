@@ -21,7 +21,7 @@
   "downloaded_file_count": 2077,
   "expected_bytes": null,
   "downloaded_bytes": 244663096,
-  "record_count": null,
+  "record_count": 2077,
   "sha256_manifest": "0ad2e725f82806ca7fc9a0e1ea4309bf36f9a6700b659fc6e86e8a9735bdab22",
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/deepspeed/raw",
   "repository_path": "datasets/13-ai-engineering",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == c5b544a6d97190250146737fe11690cddb41f805; 2084 tracked files; 2077 files on disk (244663096 bytes)",
     "2026-12-03T09:40:44+00:00 integrity: git HEAD=c5b544a6d97190250146737fe11690cddb41f805 expected=c5b544a6d97190250146737fe11690cddb41f805; working tree clean vs commit tree",
-    "2026-12-03T09:40:45+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:40:45+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:06+00:00 normalized file index: 2077 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/microsoft/DeepSpeed: HTTP 403"

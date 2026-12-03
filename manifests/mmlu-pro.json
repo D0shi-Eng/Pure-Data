@@ -21,7 +21,7 @@
   "downloaded_file_count": 71,
   "expected_bytes": null,
   "downloaded_bytes": 209507591,
-  "record_count": null,
+  "record_count": 71,
   "sha256_manifest": "a0598d3c229710a7ab900d2df2eac61dc90555844bf57772cd5db18536a5ffc6",
   "local_path": "/home/user/pure-data-store/evaluation/general-knowledge/mmlu-pro/raw",
   "repository_path": "evaluation/general-knowledge",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == f418b116db00b065c2aea046518d8fcf74d39872; 71 tracked files; 71 files on disk (209507591 bytes)",
     "2026-12-03T09:42:05+00:00 integrity: git HEAD=f418b116db00b065c2aea046518d8fcf74d39872 expected=f418b116db00b065c2aea046518d8fcf74d39872; working tree clean vs commit tree",
-    "2026-12-03T09:42:05+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:42:05+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:29+00:00 normalized file index: 71 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/TIGER-AI-Lab/MMLU-Pro: HTTP 403"

@@ -21,7 +21,7 @@
   "downloaded_file_count": 56,
   "expected_bytes": null,
   "downloaded_bytes": 4780934,
-  "record_count": null,
+  "record_count": 56,
   "sha256_manifest": "dfafc94bec211a65753c84ccb5f17b67e91dfb4f892d80ef2c7dff44840a5dba",
   "local_path": "/home/user/pure-data-store/evaluation/coding/livecodebench/raw",
   "repository_path": "evaluation/coding",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; 56 tracked files; 56 files on disk (4780934 bytes)",
     "2026-12-03T09:41:50+00:00 integrity: git HEAD=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24 expected=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; working tree clean vs commit tree",
-    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 56 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/LiveCodeBench/LiveCodeBench: HTTP 403"

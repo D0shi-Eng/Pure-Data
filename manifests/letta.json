@@ -21,7 +21,7 @@
   "downloaded_file_count": 12,
   "expected_bytes": null,
   "downloaded_bytes": 60526,
-  "record_count": null,
+  "record_count": 12,
   "sha256_manifest": "48f6b40687533dc365d319ee1867fb776a1d3c56b9f1d548783e70ceb7086b0b",
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/letta/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 8816d3a8516893bfdc0fa14bfb1235226012e295; 12 tracked files; 12 files on disk (60526 bytes)",
     "2026-12-03T09:29:52+00:00 integrity: git HEAD=8816d3a8516893bfdc0fa14bfb1235226012e295 expected=8816d3a8516893bfdc0fa14bfb1235226012e295; working tree clean vs commit tree",
-    "2026-12-03T09:29:52+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:29:52+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:27+00:00 normalized file index: 12 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/letta-ai/letta: HTTP 403"

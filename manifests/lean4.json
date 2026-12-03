@@ -21,7 +21,7 @@
   "downloaded_file_count": 15741,
   "expected_bytes": null,
   "downloaded_bytes": 780975876,
-  "record_count": null,
+  "record_count": 15741,
   "sha256_manifest": "fb0a80b74eb907dad27dee082cbbfe83fb9abc863e34e9c033dfdfa3d7e99ac8",
   "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/lean4/raw",
   "repository_path": "datasets/11-logic-reasoning",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == 3158840ce555275ad679a47fd224d887b45d3d88; 15752 tracked files; 15741 files on disk (780975876 bytes)",
     "2026-12-03T09:38:29+00:00 integrity: git HEAD=3158840ce555275ad679a47fd224d887b45d3d88 expected=3158840ce555275ad679a47fd224d887b45d3d88; working tree clean vs commit tree",
-    "2026-12-03T09:39:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:39:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:52+00:00 normalized file index: 15741 files, 13 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/leanprover/lean4: HTTP 403"

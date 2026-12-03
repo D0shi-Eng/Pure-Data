@@ -312,6 +312,13 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
     parts_dir.mkdir(parents=True, exist_ok=True)
     state_p = parts_dir / "state.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {}
+    order_fps = [_fingerprint(f) for f in inputs]
+    sig = hashlib.sha256("".join(order_fps).encode()).hexdigest()
+    if out.exists() and state.get("_assembled") == sig:  # whole output already built from these exact inputs
+        log(f"{name}: up to date (checkpoint), {len(inputs)} chunks")
+        for leftover in parts_dir.glob("part-*.jsonl.gz"):
+            leftover.unlink()
+        return _result(name, out, [state[fp] for fp in order_fps], note)
     jobs, order = [], []
     for k, f in enumerate(inputs):
         fp = _fingerprint(f)
@@ -322,27 +329,42 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
         jobs.append((kind, sid, str(f), str(part)))
     log(f"{name}: {len(inputs)} chunks, {len(inputs) - len(jobs)} already done, {len(jobs)} to process")
     if jobs:
+        failures = []
         with ProcessPoolExecutor(max_workers=min(workers, len(jobs))) as ex:
             futs = {ex.submit(_write_chunk, j): j for j in jobs}
             for fut in as_completed(futs):
-                inp, n, excl, counts = fut.result()
                 j = futs[fut]
+                try:
+                    inp, n, excl, counts = fut.result()
+                except Exception as e:  # noqa: BLE001 - keep checkpointing the chunks that did succeed
+                    failures.append(f"{Path(j[2]).name}: {e}")
+                    log(f"  {name}: chunk {Path(j[2]).name} FAILED: {e}")
+                    continue
                 state[_fingerprint(Path(inp))] = {"part": j[3], "records": n, "excluded": excl, "counts": counts}
                 tmp = state_p.with_suffix(".tmp")
                 tmp.write_text(json.dumps(state, indent=1))
                 os.replace(tmp, state_p)  # checkpoint after every finished chunk
                 log(f"  {name}: chunk {Path(inp).name} done ({n} records)")
+        if failures:
+            raise RuntimeError(f"{name}: {len(failures)} chunk(s) failed, others checkpointed: {failures[:3]}")
     live = [state[fp] for fp, _ in order]
-    sig = hashlib.sha256("".join(fp for fp, _ in order).encode()).hexdigest()
-    if not (out.exists() and state.get("_assembled") == sig) or jobs:
-        tmp = out.with_name(out.name + ".tmp")
-        with tmp.open("wb") as dst:
-            for _, part in order:
-                with part.open("rb") as src:
-                    shutil.copyfileobj(src, dst, 8 << 20)
-        os.replace(tmp, out)
-        state["_assembled"] = sig
-        state_p.write_text(json.dumps(state, indent=1))
+    tmp = out.with_name(out.name + ".tmp")
+    expected = sum(part.stat().st_size for _, part in order)
+    with tmp.open("wb") as dst:
+        for _, part in order:
+            with part.open("rb") as src:
+                shutil.copyfileobj(src, dst, 8 << 20)
+    if tmp.stat().st_size != expected:
+        raise OSError(f"assembly size mismatch for {out}: {tmp.stat().st_size} != {expected}")
+    os.replace(tmp, out)
+    state["_assembled"] = sig
+    state_p.write_text(json.dumps(state, indent=1))
+    for _, part in order:  # parts are redundant once the assembled file is verified: free the disk
+        part.unlink()
+    return _result(name, out, live, note)
+
+
+def _result(name: str, out: Path, live: list[dict], note: str) -> ExportResult:
     counts: dict[str, int] = {}
     for v in live:
         for c, n in v["counts"].items():

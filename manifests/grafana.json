@@ -21,7 +21,7 @@
   "downloaded_file_count": 25438,
   "expected_bytes": null,
   "downloaded_bytes": 233739260,
-  "record_count": null,
+  "record_count": 25438,
   "sha256_manifest": "3fae81dec6843e0cbcb8b4988875ea1752d93dd064a1943d911d0caa9ef48a63",
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/grafana/raw",
   "repository_path": "datasets/14-infrastructure",
@@ -33,7 +33,8 @@
   "verification_evidence": [
     "git checkout HEAD == aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; 25445 tracked files; 25438 files on disk (233739260 bytes)",
     "2026-12-03T09:34:55+00:00 integrity: git HEAD=aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845 expected=aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; working tree clean vs commit tree",
-    "2026-12-03T09:35:15+00:00 secret scan: 97 pattern hits (see reports/secret_scan.json in store)"
+    "2026-12-03T09:35:15+00:00 secret scan: 97 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:31+00:00 normalized file index: 25438 files, 0 non-UTF-8 text files"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/grafana/grafana: HTTP 403",

@@ -31,18 +31,29 @@ def test_chunked_export_assembles_all_records_in_order(tmp_path, monkeypatch):
     assert json.loads(r.note[:r.note.index("}") + 1]) == {"unverified": 20}
 
 
-def test_resume_processes_only_missing_chunks(tmp_path, monkeypatch):
+def _crash_on_in2(sid, f):
+    if f.name == "in2.txt":
+        raise RuntimeError("simulated crash")
+    yield from _fake(sid, f)
+
+
+def test_resume_after_crash_processes_only_missing_chunks(tmp_path, monkeypatch):
+    import pytest
     ins = _setup(tmp_path, monkeypatch)
     out = tmp_path / "o.jsonl.gz"
-    ex.chunked_export("t", "fake", "s", out, ins, "", workers=1, log=lambda *_: None)
-    (out.parent / ".o.jsonl.gz.parts" / "part-00002.jsonl.gz").unlink()  # simulate interruption
-    calls = []
-    orig = ex.CHUNK_FUNCS["fake"]
-    monkeypatch.setitem(ex.CHUNK_FUNCS, "fake", lambda sid, f: (calls.append(f.name), (yield from orig(sid, f))))
+    monkeypatch.setitem(ex.CHUNK_FUNCS, "fake", _crash_on_in2)
+    with pytest.raises(RuntimeError):
+        ex.chunked_export("t", "fake", "s", out, ins, "", workers=1, log=lambda *_: None)
+    assert not out.exists()  # no partial final output
+    monkeypatch.setitem(ex.CHUNK_FUNCS, "fake", _fake)
     msgs = []
-    ex.chunked_export("t", "fake", "s", out, ins, "", workers=1, log=msgs.append)
+    r = ex.chunked_export("t", "fake", "s", out, ins, "", workers=1, log=msgs.append)
     assert "3 already done, 1 to process" in msgs[0]
-    assert len(_read(out)) == 20
+    assert r.records == 20 and len(_read(out)) == 20
+    assert not list((tmp_path / ".o.jsonl.gz.parts").glob("part-*"))  # parts freed after assembly
+    msgs.clear()
+    r2 = ex.chunked_export("t", "fake", "s", out, ins, "", workers=1, log=msgs.append)
+    assert "up to date" in msgs[0] and r2.records == 20
 
 
 def test_writer_is_atomic(tmp_path):
