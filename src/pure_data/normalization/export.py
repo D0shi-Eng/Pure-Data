@@ -309,10 +309,11 @@ def _write_chunk(job: tuple[str, str, str, str]) -> tuple[str, int, int, dict]:
     w = Writer(Path(part))
     counts: dict[str, int] = {}
     for rec in CHUNK_FUNCS[kind](sid, Path(inp)):
-        cls = (rec.get("outcome") or {}).get("class")
-        if cls:
-            counts[cls] = counts.get(cls, 0) + 1
+        before = w.n
         w.write(rec)
+        cls = (rec.get("outcome") or {}).get("class")
+        if cls and w.n > before:  # count only records actually written (not secret-excluded ones)
+            counts[cls] = counts.get(cls, 0) + 1
     w.close()
     return inp, w.n, w.excluded, counts
 
@@ -543,7 +544,7 @@ def iter_jsonl(path: Path) -> Iterable[dict]:
             yield json.loads(line)
 
 
-def to_parquet(jsonl: Path, out: Path, batch: int = 2000) -> int:
+def to_parquet(jsonl: Path, out: Path, batch: int = 2000, max_batch_bytes: int = 64 << 20) -> int:
     """Stream a JSONL(.gz) export into Parquet in bounded batches. Column set is fixed from the first batch;
     nested values are JSON strings; keys first seen later go into `_extra` (lossless)."""
     import pyarrow as pa
@@ -570,10 +571,16 @@ def to_parquet(jsonl: Path, out: Path, batch: int = 2000) -> int:
             writer = pq.ParquetWriter(tmp, table.schema, compression="zstd")
         writer.write_table(table)
         buf.clear()
-    for r in iter_jsonl(jsonl):
-        buf.append(r); n += 1
-        if len(buf) >= batch:
-            flush()
+    opener = gzip.open if jsonl.suffix == ".gz" else open
+    buffered = 0
+    with opener(jsonl, "rt", encoding="utf-8") as fh:
+        for line in fh:
+            buf.append(json.loads(line)); n += 1
+            buffered += len(line)
+            # bound RAM by bytes, not rows: one agent trajectory can be several MB
+            if len(buf) >= batch or buffered >= max_batch_bytes:
+                flush()
+                buffered = 0
     flush()
     if writer is None:
         return 0
