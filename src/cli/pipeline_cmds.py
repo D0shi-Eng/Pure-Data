@@ -264,6 +264,26 @@ def cmd_audit(args, s):
     return 0
 
 
+def cmd_verify_remote(args, s):
+    """Check published files on the remote (blob sha / LFS oid + server presence), HEAD match, CI, tests."""
+    import subprocess
+    import sys
+    from pure_data.publishing.remote import verify
+    pub = json.loads((REPO_ROOT / "manifests" / "_publication.json").read_text())
+    res = verify(args.branch, pub["files"])
+    t = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "tests"], cwd=REPO_ROOT,
+                       capture_output=True, text=True)
+    res["tests_local"] = (t.stdout.strip().splitlines() or ["?"])[-1]
+    ci = subprocess.run(["gh", "api", f"repos/{args.repo}/actions/runs?head_sha={res['remote_head']}",
+                         "--jq", ".workflow_runs[0].conclusion // .workflow_runs[0].status // \"none\""],
+                        capture_output=True, text=True)
+    res["ci"] = ci.stdout.strip() or f"unavailable: {ci.stderr.strip()[:120]}"
+    res["all_ok"] = res["head_match"] and res["published_files"] == res["published_files_verified_remote"]
+    (REPO_ROOT / "reports" / "remote_verification.json").write_text(json.dumps(res, indent=1))
+    print(json.dumps({k: v for k, v in res.items() if k != "files"}, indent=1))
+    return 0
+
+
 def cmd_final_report(args, s):
     from pure_data.reporting.final import write_all
     write_all()
@@ -472,6 +492,8 @@ def register(sub, sel, selector):
     add("readiness", cmd_readiness)
     add("audit", cmd_audit)
     add("final-report", cmd_final_report)
+    add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="claude/beautiful-mendel-wadiqf"),
+                                                         sp.add_argument("--repo", default="D0shi-Eng/Pure-Data")))
     add("publish", cmd_publish, lambda sp: sp.add_argument(
         "--lfs-budget-mb", type=int, default=6144,
         help="hard cap for Git LFS bytes (GitHub Free includes 10 GiB storage/bandwidth)"))
