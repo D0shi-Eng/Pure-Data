@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/vllm-project/vllm.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "e87f2af7a56295e0ada7df45ca9ef681f033bc83",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:52:36+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == e87f2af7a56295e0ada7df45ca9ef681f033bc83; 10009 tracked files; 9998 files on disk (166549870 bytes)",
     "2026-12-03T09:40:57+00:00 integrity: git HEAD=e87f2af7a56295e0ada7df45ca9ef681f033bc83 expected=e87f2af7a56295e0ada7df45ca9ef681f033bc83; working tree clean vs commit tree",
     "2026-12-03T09:41:10+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:09:15+00:00 normalized file index: 9998 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:09:15+00:00 normalized file index: 9998 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision e87f2af7a56295e0ada7df45ca9ef681f033bc83 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/vllm-project/vllm: HTTP 403"

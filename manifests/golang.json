@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "BSD-3-Clause",
+  "license_url": "https://github.com/golang/go.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:49:33+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 74f57fa2fc09dd419c7ec6e907f212c09de5edbf; 16596 tracked files; 16596 files on disk (160259894 bytes)",
     "2026-12-03T09:25:53+00:00 integrity: git HEAD=74f57fa2fc09dd419c7ec6e907f212c09de5edbf expected=74f57fa2fc09dd419c7ec6e907f212c09de5edbf; working tree clean vs commit tree",
     "2026-12-03T09:26:04+00:00 secret scan: 2 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:05:51+00:00 normalized file index: 16596 files, 10 non-UTF-8 text files"
+    "2026-12-03T10:05:51+00:00 normalized file index: 16596 files, 10 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 74f57fa2fc09dd419c7ec6e907f212c09de5edbf (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/golang/go: HTTP 403",

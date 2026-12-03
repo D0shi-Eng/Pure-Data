@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "evaluation",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/EleutherAI/lm-evaluation-harness.git#LICENSE.md",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "d6de81643928d653435c431bae19945d41d32520",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:53:16+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == d6de81643928d653435c431bae19945d41d32520; 16415 tracked files; 16415 files on disk (13907399 bytes)",
     "2026-12-03T09:42:12+00:00 integrity: git HEAD=d6de81643928d653435c431bae19945d41d32520 expected=d6de81643928d653435c431bae19945d41d32520; working tree clean vs commit tree",
     "2026-12-03T09:42:15+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:09:37+00:00 normalized file index: 16415 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:09:37+00:00 normalized file index: 16415 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.md at revision d6de81643928d653435c431bae19945d41d32520 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/EleutherAI/lm-evaluation-harness: HTTP 403"

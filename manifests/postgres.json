@@ -9,8 +9,8 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
+  "license": "PostgreSQL",
+  "license_url": "https://github.com/postgres/postgres.git#COPYRIGHT",
   "redistribution_allowed": null,
   "training_use_allowed": null,
   "revision": "70fc594194ba386e3a2a5ff4221297890291c834",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 70fc594194ba386e3a2a5ff4221297890291c834; 7768 tracked files; 7768 files on disk (148114164 bytes)",
     "2026-12-03T09:34:23+00:00 integrity: git HEAD=70fc594194ba386e3a2a5ff4221297890291c834 expected=70fc594194ba386e3a2a5ff4221297890291c834; working tree clean vs commit tree",
     "2026-12-03T09:34:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:14+00:00 normalized file index: 7768 files, 57 non-UTF-8 text files"
+    "2026-12-03T10:08:14+00:00 normalized file index: 7768 files, 57 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence PostgreSQL identified from local file COPYRIGHT at revision 70fc594194ba386e3a2a5ff4221297890291c834 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/postgres/postgres: HTTP 403"

@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "BSD-3-Clause",
+  "license_url": "https://github.com/dart-lang/sdk.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "26e710e81d93c0695e3b5181638e846a1d26fc20",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:50:07+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 26e710e81d93c0695e3b5181638e846a1d26fc20; 57737 tracked files; 57737 files on disk (322066480 bytes)",
     "2026-12-03T09:28:51+00:00 integrity: git HEAD=26e710e81d93c0695e3b5181638e846a1d26fc20 expected=26e710e81d93c0695e3b5181638e846a1d26fc20; working tree clean vs commit tree",
     "2026-12-03T09:28:57+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:27+00:00 normalized file index: 57737 files, 3 non-UTF-8 text files"
+    "2026-12-03T10:07:27+00:00 normalized file index: 57737 files, 3 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 26e710e81d93c0695e3b5181638e846a1d26fc20 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/dart-lang/sdk: HTTP 403"

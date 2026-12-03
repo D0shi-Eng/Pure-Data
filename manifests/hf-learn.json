@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/huggingface/course#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "8b893f0ede6c781045692a7f892f25a0c92b4805",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:10+00:00",
@@ -36,7 +36,8 @@
     "Content held by git source hf-course at revision 8b893f0ede6c781045692a7f892f25a0c92b4805.",
     "2026-12-03T09:53:36+00:00 integrity: git HEAD=8b893f0ede6c781045692a7f892f25a0c92b4805 expected=8b893f0ede6c781045692a7f892f25a0c92b4805; working tree clean vs commit tree",
     "2026-12-03T09:53:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:09:20+00:00 normalized file index: 1444 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:09:20+00:00 normalized file index: 1444 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 8b893f0ede6c781045692a7f892f25a0c92b4805 (publisher API unavailable)"
   ],
   "known_limitations": [
     "Not crawled: content is acquired from its official source repository huggingface/course (see the git source with that locator) to avoid duplicates."

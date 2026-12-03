@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "GPL-2.0",
+  "license_url": "https://github.com/openjdk/jdk.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "2c5d038a92f5684fdebaee10d18b74fa89f4c96f",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:49:47+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 2c5d038a92f5684fdebaee10d18b74fa89f4c96f; 72323 tracked files; 72323 files on disk (703537326 bytes)",
     "2026-12-03T09:26:35+00:00 integrity: git HEAD=2c5d038a92f5684fdebaee10d18b74fa89f4c96f expected=2c5d038a92f5684fdebaee10d18b74fa89f4c96f; working tree clean vs commit tree",
     "2026-12-03T09:27:44+00:00 secret scan: 58 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:06:48+00:00 normalized file index: 72323 files, 37 non-UTF-8 text files"
+    "2026-12-03T10:06:48+00:00 normalized file index: 72323 files, 37 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence GPL-2.0 identified from local file LICENSE at revision 2c5d038a92f5684fdebaee10d18b74fa89f4c96f (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/openjdk/jdk: HTTP 403",

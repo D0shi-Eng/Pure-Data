@@ -1,0 +1,136 @@
+{
+ "generated_at": "2026-12-03T15:17:51+00:00",
+ "note": "Training-readiness checks (no training is run).\n\nSFT / LoRA / QLoRA consume the same supervised data; LoRA and QLoRA differ only in which weights are\ntrained and in quantisation, so their data gate is the SFT gate plus sequence-length budgets typical of\nadapter fine-tuning (2k/4k/8k tokens). Token counts are ESTIMATES (chars / 4) because no tokenizer\nmodel is downloaded; the report labels them as such.",
+ "sft": [
+  {
+   "format": "chat",
+   "file": "nebius-swe-rebench-traj.jsonl.gz",
+   "checked": 20000,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 62860,
+   "est_tokens_p95": 97780,
+   "fits_2048": 0.0,
+   "fits_4096": 0.0,
+   "fits_8192": 0.0,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "nvidia-open-swe-traces.jsonl.gz",
+   "checked": 20000,
+   "invalid": 18,
+   "errors": {
+    "empty content": 18
+   },
+   "est_tokens_p50": 52445,
+   "est_tokens_p95": 148661,
+   "fits_2048": 0.0001,
+   "fits_4096": 0.0001,
+   "fits_8192": 0.0051,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "nvidia-swe-hero.jsonl.gz",
+   "checked": 20000,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 51194,
+   "est_tokens_p95": 83886,
+   "fits_2048": 0.0,
+   "fits_4096": 0.0,
+   "fits_8192": 0.0,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "swe-gym-openhands-sft.jsonl.gz",
+   "checked": 490,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 14414,
+   "est_tokens_p95": 37032,
+   "fits_2048": 0.0,
+   "fits_4096": 0.0122,
+   "fits_8192": 0.1163,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "swe-gym-sampled.jsonl.gz",
+   "checked": 6050,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 11765,
+   "est_tokens_p95": 47909,
+   "fits_2048": 0.2987,
+   "fits_4096": 0.361,
+   "fits_8192": 0.4159,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "swe-gym-verifier.jsonl.gz",
+   "checked": 5268,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 18341,
+   "est_tokens_p95": 31054,
+   "fits_2048": 0.0,
+   "fits_4096": 0.0801,
+   "fits_8192": 0.1315,
+   "ready": true
+  },
+  {
+   "format": "chat",
+   "file": "commitpackft.chat.jsonl.gz",
+   "checked": 20000,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 438,
+   "est_tokens_p95": 753,
+   "fits_2048": 1.0,
+   "fits_4096": 1.0,
+   "fits_8192": 1.0,
+   "ready": true
+  },
+  {
+   "format": "instruction",
+   "file": "commitpackft.instruction.jsonl.gz",
+   "checked": 20000,
+   "invalid": 0,
+   "errors": {},
+   "est_tokens_p50": 415,
+   "est_tokens_p95": 724,
+   "fits_2048": 1.0,
+   "fits_4096": 1.0,
+   "fits_8192": 1.0,
+   "ready": true
+  }
+ ],
+ "atoms": [
+  {
+   "file": "codata.atoms.jsonl.gz",
+   "checked": 355,
+   "invalid": 0,
+   "errors": {},
+   "ready": true
+  },
+  {
+   "file": "cwe.atoms.jsonl.gz",
+   "checked": 7309,
+   "invalid": 0,
+   "errors": {},
+   "ready": true
+  }
+ ],
+ "gates": {
+  "SFT": "PASS",
+  "LoRA": "PASS",
+  "QLoRA": "PASS",
+  "knowledge_atoms_schema": "PASS",
+  "ANA-ECC_v0.3": "BLOCKED: no v0.3 specification available to validate against",
+  "ANA-ECC_v0.4": "BLOCKED: no v0.4 specification available to validate against"
+ }
+}

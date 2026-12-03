@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://github.com/OWASP/www-project-developer-guide#license.txt",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "8544797b0e9cdc449549e429ffb07730532d0a08",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:09+00:00",
@@ -34,7 +34,8 @@
     "Content held by git source owasp-devguide at revision 8544797b0e9cdc449549e429ffb07730532d0a08.",
     "2026-12-03T09:53:35+00:00 integrity: git HEAD=8544797b0e9cdc449549e429ffb07730532d0a08 expected=8544797b0e9cdc449549e429ffb07730532d0a08; working tree clean vs commit tree",
     "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:44+00:00 normalized file index: 295 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:44+00:00 normalized file index: 295 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file license.txt at revision 8544797b0e9cdc449549e429ffb07730532d0a08 (publisher API unavailable)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='devguide.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/moby/moby.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:12+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; 13528 tracked files; 13522 files on disk (112793112 bytes)",
     "2026-12-03T09:34:09+00:00 integrity: git HEAD=da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe expected=da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; working tree clean vs commit tree",
     "2026-12-03T09:34:20+00:00 secret scan: 2 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:15+00:00 normalized file index: 13522 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:15+00:00 normalized file index: 13522 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/moby/moby: HTTP 403",

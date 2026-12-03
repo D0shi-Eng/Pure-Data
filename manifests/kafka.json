@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/apache/kafka.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "40b07ebc9123ebf937761ab8ff5b4dec1716e6f6",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:28+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; 7690 tracked files; 7690 files on disk (90447373 bytes)",
     "2026-12-03T09:34:43+00:00 integrity: git HEAD=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6 expected=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; working tree clean vs commit tree",
     "2026-12-03T09:34:48+00:00 secret scan: 4 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:20+00:00 normalized file index: 7690 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:20+00:00 normalized file index: 7690 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 40b07ebc9123ebf937761ab8ff5b4dec1716e6f6 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/apache/kafka: HTTP 403",

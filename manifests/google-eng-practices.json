@@ -9,8 +9,8 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
+  "license": "CC-BY-3.0",
+  "license_url": "https://github.com/google/eng-practices.git#LICENSE",
   "redistribution_allowed": null,
   "training_use_allowed": null,
   "revision": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c; 17 tracked files; 17 files on disk (91679 bytes)",
     "2026-12-03T09:29:14+00:00 integrity: git HEAD=3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c expected=3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c; working tree clean vs commit tree",
     "2026-12-03T09:29:14+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:14+00:00 normalized file index: 17 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:14+00:00 normalized file index: 17 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence CC-BY-3.0 identified from local file LICENSE at revision 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/google/eng-practices: HTTP 403"

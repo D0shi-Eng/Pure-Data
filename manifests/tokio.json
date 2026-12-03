@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/tokio-rs/tokio.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "d64421a1fcd56d17b6a6347935246fbd22052b74",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:23+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == d64421a1fcd56d17b6a6347935246fbd22052b74; 892 tracked files; 892 files on disk (6523303 bytes)",
     "2026-12-03T09:34:32+00:00 integrity: git HEAD=d64421a1fcd56d17b6a6347935246fbd22052b74 expected=d64421a1fcd56d17b6a6347935246fbd22052b74; working tree clean vs commit tree",
     "2026-12-03T09:34:32+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:16+00:00 normalized file index: 892 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:16+00:00 normalized file index: 892 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision d64421a1fcd56d17b6a6347935246fbd22052b74 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/tokio-rs/tokio: HTTP 403"

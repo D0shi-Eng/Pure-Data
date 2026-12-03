@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "evaluation",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/evalplus/evalplus.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:53:03+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)",
     "2026-12-03T09:41:49+00:00 integrity: git HEAD=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e expected=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; working tree clean vs commit tree",
     "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:09:20+00:00 normalized file index: 126 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:09:20+00:00 normalized file index: 126 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/evalplus/evalplus: HTTP 403"

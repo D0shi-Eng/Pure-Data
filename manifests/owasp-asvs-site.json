@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://github.com/OWASP/ASVS#LICENSE.md",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "621f8e2cce5c2eabaf626d4f3608585938fa1831",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:09+00:00",
@@ -34,7 +34,8 @@
     "Content held by git source owasp-asvs at revision 621f8e2cce5c2eabaf626d4f3608585938fa1831.",
     "2026-12-03T09:53:34+00:00 integrity: git HEAD=621f8e2cce5c2eabaf626d4f3608585938fa1831 expected=621f8e2cce5c2eabaf626d4f3608585938fa1831; working tree clean vs commit tree",
     "2026-12-03T09:53:35+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:43+00:00 normalized file index: 487 files, 1 non-UTF-8 text files"
+    "2026-12-03T10:08:43+00:00 normalized file index: 487 files, 1 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file LICENSE.md at revision 621f8e2cce5c2eabaf626d4f3608585938fa1831 (publisher API unavailable)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='asvs.owasp.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

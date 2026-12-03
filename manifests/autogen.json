@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "CC-BY-4.0",
+  "license_url": "https://github.com/microsoft/autogen.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "8390985108cb1e3881f5f7297765758d8ad2540c",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:50:58+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 8390985108cb1e3881f5f7297765758d8ad2540c; 1837 tracked files; 1837 files on disk (48346533 bytes)",
     "2026-12-03T09:29:32+00:00 integrity: git HEAD=8390985108cb1e3881f5f7297765758d8ad2540c expected=8390985108cb1e3881f5f7297765758d8ad2540c; working tree clean vs commit tree",
     "2026-12-03T09:29:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:24+00:00 normalized file index: 1837 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:24+00:00 normalized file index: 1837 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 8390985108cb1e3881f5f7297765758d8ad2540c (publisher API unavailable)"
   ],
   "known_limitations": [
     "51 files are Git-LFS pointers, not content (LFS smudge skipped)."

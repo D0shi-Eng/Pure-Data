@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/huggingface/accelerate.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "bcc1fe6c8a53945effd3987caf6ee2069148ae84",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:52:21+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == bcc1fe6c8a53945effd3987caf6ee2069148ae84; 361 tracked files; 361 files on disk (4159831 bytes)",
     "2026-12-03T09:40:20+00:00 integrity: git HEAD=bcc1fe6c8a53945effd3987caf6ee2069148ae84 expected=bcc1fe6c8a53945effd3987caf6ee2069148ae84; working tree clean vs commit tree",
     "2026-12-03T09:40:20+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:59+00:00 normalized file index: 361 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:59+00:00 normalized file index: 361 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision bcc1fe6c8a53945effd3987caf6ee2069148ae84 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/huggingface/accelerate: HTTP 403"

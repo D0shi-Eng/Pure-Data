@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/huggingface/smolagents.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "9c2cdc725b9c78e2d7778d5b513cb44a70b33154",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:00+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == 9c2cdc725b9c78e2d7778d5b513cb44a70b33154; 133 tracked files; 133 files on disk (2278872 bytes)",
     "2026-12-03T09:29:52+00:00 integrity: git HEAD=9c2cdc725b9c78e2d7778d5b513cb44a70b33154 expected=9c2cdc725b9c78e2d7778d5b513cb44a70b33154; working tree clean vs commit tree",
     "2026-12-03T09:29:52+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:27+00:00 normalized file index: 133 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:27+00:00 normalized file index: 133 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 9c2cdc725b9c78e2d7778d5b513cb44a70b33154 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/huggingface/smolagents: HTTP 403"

@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/crewAIInc/crewAI.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "ae7e4dc6f9607f254cc75d6aa2900e6121be4755",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:00+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == ae7e4dc6f9607f254cc75d6aa2900e6121be4755; 51483 tracked files; 51483 files on disk (606761281 bytes)",
     "2026-12-03T09:29:41+00:00 integrity: git HEAD=ae7e4dc6f9607f254cc75d6aa2900e6121be4755 expected=ae7e4dc6f9607f254cc75d6aa2900e6121be4755; working tree clean vs commit tree",
     "2026-12-03T09:29:52+00:00 secret scan: 1 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:11+00:00 normalized file index: 51483 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:11+00:00 normalized file index: 51483 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision ae7e4dc6f9607f254cc75d6aa2900e6121be4755 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/crewAIInc/crewAI: HTTP 403",

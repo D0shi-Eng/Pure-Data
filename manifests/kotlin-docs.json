@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/JetBrains/kotlin-web-site.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "405bcf2186dbdca16bd9bb8c849ec3df2243d82e",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:05+00:00",
@@ -36,7 +36,8 @@
     "https://kotlinlang.org/docs/home.html reachable: HTTP 200 (3819 bytes landing page) on 2026-12-03T09:00:31+00:00",
     "2026-12-03T09:52:58+00:00 integrity: git HEAD=405bcf2186dbdca16bd9bb8c849ec3df2243d82e expected=405bcf2186dbdca16bd9bb8c849ec3df2243d82e; working tree clean vs commit tree",
     "2026-12-03T09:53:01+00:00 secret scan: 2 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:06:06+00:00 normalized file index: 1926 files, 1 non-UTF-8 text files"
+    "2026-12-03T10:06:06+00:00 normalized file index: 1926 files, 1 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 405bcf2186dbdca16bd9bb8c849ec3df2243d82e (publisher API unavailable)"
   ],
   "known_limitations": [
     "Website not crawled; mirrored from its official source repository JetBrains/kotlin-web-site.",

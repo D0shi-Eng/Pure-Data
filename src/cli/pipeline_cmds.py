@@ -229,6 +229,38 @@ def _audit_exp(job):
     return path, audit_export(Path(path), known)
 
 
+def cmd_licenses(args, s):
+    """Fill licences the publisher API could not report, from the checkout's own LICENSE/COPYING file.
+    Only sources with no licence are touched; unmatched texts stay NOASSERTION (manual review)."""
+    from pure_data.acquisition.runner import REDISTRIBUTABLE
+    from pure_data.licensing.detect import identify
+    changed = 0
+    for src in args._select(args):
+        m = load_manifest(src)
+        if m.license is not None or not m.local_path:
+            continue
+        root = Path(m.local_path) / "source"
+        if not root.is_dir():
+            continue
+        spdx, evidence = identify(root)
+        if evidence is None:
+            continue
+        m.license = spdx
+        m.license_url = f"{m.resolved_url or m.original_url}#{evidence}"
+        ok = spdx.split(" WITH ")[0].lower() in REDISTRIBUTABLE
+        m.redistribution_allowed = True if ok else None
+        m.training_use_allowed = True if ok else None
+        m.add_evidence(f"{now()} licence {spdx} identified from local file {evidence} at revision {m.revision} "
+                       f"(publisher API unavailable)")
+        if spdx == "NOASSERTION":
+            m.limit(f"{evidence} not matched to an SPDX licence; manual licence review required.")
+        m.save(manifest_path(src.source_id))
+        changed += 1
+        print(f"{src.source_id}: {spdx} ({evidence})")
+    print(f"licences recorded for {changed} sources")
+    return 0
+
+
 def cmd_audit(args, s):
     """Data-reality audit of Tier 2 raw data and exports; writes reports/audit.json."""
     from concurrent.futures import ProcessPoolExecutor
@@ -493,6 +525,7 @@ def register(sub, sel, selector):
     add("report", cmd_report)
     add("readiness", cmd_readiness)
     add("audit", cmd_audit)
+    add("licenses", cmd_licenses)
     add("final-report", cmd_final_report)
     add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="claude/beautiful-mendel-wadiqf"),
                                                          sp.add_argument("--repo", default="D0shi-Eng/Pure-Data")))

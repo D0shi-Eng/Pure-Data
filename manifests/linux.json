@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "GPL-2.0 WITH Linux-syscall-note",
+  "license_url": "https://github.com/torvalds/linux.git#COPYING",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "d06ce6f1eb5eeffd4ebcfde345dc34a98131d106",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:11+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == d06ce6f1eb5eeffd4ebcfde345dc34a98131d106; 97390 tracked files; 97284 files on disk (1677675522 bytes)",
     "2026-12-03T09:30:56+00:00 integrity: git HEAD=d06ce6f1eb5eeffd4ebcfde345dc34a98131d106 expected=d06ce6f1eb5eeffd4ebcfde345dc34a98131d106; working tree clean vs commit tree",
     "2026-12-03T09:33:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:38+00:00 normalized file index: 97284 files, 2 non-UTF-8 text files"
+    "2026-12-03T10:08:38+00:00 normalized file index: 97284 files, 2 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence GPL-2.0 WITH Linux-syscall-note identified from local file COPYING at revision d06ce6f1eb5eeffd4ebcfde345dc34a98131d106 (publisher API unavailable)"
   ],
   "known_limitations": []
 }

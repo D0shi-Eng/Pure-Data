@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/rust-lang/rust.git#COPYRIGHT",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "a8e6cff860164451493592a5cd65861d84a47218",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:49:29+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == a8e6cff860164451493592a5cd65861d84a47218; 65108 tracked files; 65092 files on disk (233325041 bytes)",
     "2026-12-03T09:24:58+00:00 integrity: git HEAD=a8e6cff860164451493592a5cd65861d84a47218 expected=a8e6cff860164451493592a5cd65861d84a47218; working tree clean vs commit tree",
     "2026-12-03T09:25:35+00:00 secret scan: 7 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:05:46+00:00 normalized file index: 65092 files, 3 non-UTF-8 text files"
+    "2026-12-03T10:05:46+00:00 normalized file index: 65092 files, 3 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file COPYRIGHT at revision a8e6cff860164451493592a5cd65861d84a47218 (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/rust-lang/rust: HTTP 403",

@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/microsoft/semantic-kernel.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "daed0790ae666135a0c9945113d33f5b5f2d330d",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:50:59+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == daed0790ae666135a0c9945113d33f5b5f2d330d; 4863 tracked files; 4863 files on disk (47829320 bytes)",
     "2026-12-03T09:29:35+00:00 integrity: git HEAD=daed0790ae666135a0c9945113d33f5b5f2d330d expected=daed0790ae666135a0c9945113d33f5b5f2d330d; working tree clean vs commit tree",
     "2026-12-03T09:29:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:27+00:00 normalized file index: 4863 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:27+00:00 normalized file index: 4863 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision daed0790ae666135a0c9945113d33f5b5f2d330d (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/microsoft/semantic-kernel: HTTP 403"

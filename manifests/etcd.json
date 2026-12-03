@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/etcd-io/etcd.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "d53e2e0eace8344730ebcbb71efebb744880f33c",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:51:28+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == d53e2e0eace8344730ebcbb71efebb744880f33c; 1518 tracked files; 1507 files on disk (15250587 bytes)",
     "2026-12-03T09:34:49+00:00 integrity: git HEAD=d53e2e0eace8344730ebcbb71efebb744880f33c expected=d53e2e0eace8344730ebcbb71efebb744880f33c; working tree clean vs commit tree",
     "2026-12-03T09:34:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:08:18+00:00 normalized file index: 1507 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:08:18+00:00 normalized file index: 1507 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision d53e2e0eace8344730ebcbb71efebb744880f33c (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/etcd-io/etcd: HTTP 403"

@@ -9,10 +9,10 @@
   "source_type": "git-repository",
   "provenance_type": "human-authored",
   "role": "training",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/PowerShell/PowerShell.git#LICENSE.txt",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "a9cd0454d4d8e47d158b36b913dd3b73638ed01c",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:50:28+00:00",
@@ -34,7 +34,8 @@
     "git checkout HEAD == a9cd0454d4d8e47d158b36b913dd3b73638ed01c; 4577 tracked files; 4577 files on disk (69189625 bytes)",
     "2026-12-03T09:29:11+00:00 integrity: git HEAD=a9cd0454d4d8e47d158b36b913dd3b73638ed01c expected=a9cd0454d4d8e47d158b36b913dd3b73638ed01c; working tree clean vs commit tree",
     "2026-12-03T09:29:12+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:13+00:00 normalized file index: 4577 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:13+00:00 normalized file index: 4577 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.txt at revision a9cd0454d4d8e47d158b36b913dd3b73638ed01c (publisher API unavailable)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/PowerShell/PowerShell: HTTP 403"

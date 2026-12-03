@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/modelcontextprotocol/modelcontextprotocol#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "a9a45238191648195b4ebff61afe88d9dfdc0a8b",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:08+00:00",
@@ -34,7 +34,8 @@
     "Content held by git source mcp-spec at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b.",
     "2026-12-03T09:53:33+00:00 integrity: git HEAD=a9a45238191648195b4ebff61afe88d9dfdc0a8b expected=a9a45238191648195b4ebff61afe88d9dfdc0a8b; working tree clean vs commit tree",
     "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:29+00:00 normalized file index: 1068 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:29+00:00 normalized file index: 1068 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b (publisher API unavailable)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='modelcontextprotocol.io', port=443): Max retries exceeded with url: /specification/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

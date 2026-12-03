@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "MIT",
+  "license_url": "https://github.com/ziglang/zig#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "738d2be9d6b6ef3ff3559130c05159ef53336224",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:06+00:00",
@@ -34,7 +34,8 @@
     "Content held by git source zig at revision 738d2be9d6b6ef3ff3559130c05159ef53336224.",
     "2026-12-03T09:53:17+00:00 integrity: git HEAD=738d2be9d6b6ef3ff3559130c05159ef53336224 expected=738d2be9d6b6ef3ff3559130c05159ef53336224; working tree clean vs commit tree",
     "2026-12-03T09:53:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:05+00:00 normalized file index: 20545 files, 12 non-UTF-8 text files"
+    "2026-12-03T10:07:05+00:00 normalized file index: 20545 files, 12 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 738d2be9d6b6ef3ff3559130c05159ef53336224 (publisher API unavailable)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='ziglang.org', port=443): Max retries exceeded with url: /documentation/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

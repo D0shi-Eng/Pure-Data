@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "BSD-3-Clause",
+  "license_url": "https://github.com/golang/go#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:05+00:00",
@@ -34,7 +34,8 @@
     "Content held by git source golang at revision 74f57fa2fc09dd419c7ec6e907f212c09de5edbf.",
     "2026-12-03T09:52:41+00:00 integrity: git HEAD=74f57fa2fc09dd419c7ec6e907f212c09de5edbf expected=74f57fa2fc09dd419c7ec6e907f212c09de5edbf; working tree clean vs commit tree",
     "2026-12-03T09:52:50+00:00 secret scan: 2 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:05:51+00:00 normalized file index: 16596 files, 10 non-UTF-8 text files"
+    "2026-12-03T10:05:51+00:00 normalized file index: 16596 files, 10 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 74f57fa2fc09dd419c7ec6e907f212c09de5edbf (publisher API unavailable)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='go.dev', port=443): Max retries exceeded with url: /doc/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

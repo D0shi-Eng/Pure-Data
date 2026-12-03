@@ -9,10 +9,10 @@
   "source_type": "website",
   "provenance_type": "official-structured",
   "role": "reference",
-  "license": null,
-  "license_url": null,
-  "redistribution_allowed": null,
-  "training_use_allowed": null,
+  "license": "BSD-3-Clause",
+  "license_url": "https://github.com/json-schema-org/json-schema-spec#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
   "revision": "6c537d36f4781f48c27015e7f2bddaf7bcac0308",
   "snapshot_date": "2026-12-03",
   "download_started_at": "2026-12-03T08:59:08+00:00",
@@ -36,7 +36,8 @@
     "Content held by git source json-schema-spec at revision 6c537d36f4781f48c27015e7f2bddaf7bcac0308.",
     "2026-12-03T09:53:34+00:00 integrity: git HEAD=6c537d36f4781f48c27015e7f2bddaf7bcac0308 expected=6c537d36f4781f48c27015e7f2bddaf7bcac0308; working tree clean vs commit tree",
     "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
-    "2026-12-03T10:07:44+00:00 normalized file index: 72 files, 0 non-UTF-8 text files"
+    "2026-12-03T10:07:44+00:00 normalized file index: 72 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file LICENSE at revision 6c537d36f4781f48c27015e7f2bddaf7bcac0308 (publisher API unavailable)"
   ],
   "known_limitations": [
     "Not crawled: content is acquired from its official source repository json-schema-org/json-schema-spec (see the git source with that locator) to avoid duplicates."
