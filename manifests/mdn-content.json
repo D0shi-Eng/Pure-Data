@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/javascript/mdn-content/raw",
   "repository_path": "datasets/01-programming/languages/javascript",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 8ee859a23122a00f7f47865e55b90ab88b7da3fa; 16456 tracked files; 16456 files on disk (115849998 bytes)"
+    "git checkout HEAD == 8ee859a23122a00f7f47865e55b90ab88b7da3fa; 16456 tracked files; 16456 files on disk (115849998 bytes)",
+    "2026-12-03T09:25:42+00:00 integrity: git HEAD=8ee859a23122a00f7f47865e55b90ab88b7da3fa expected=8ee859a23122a00f7f47865e55b90ab88b7da3fa; working tree clean vs commit tree",
+    "2026-12-03T09:25:51+00:00 secret scan: 4 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/mdn/content: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/mdn/content: HTTP 403",
+    "4 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }
