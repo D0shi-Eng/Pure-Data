@@ -265,6 +265,15 @@ TRAJ_FIELDS: dict[str, Callable[[dict], tuple]] = {
 }
 
 
+def _trajectory_qualified(sid: str, f: Path) -> Iterator[dict]:
+    """Same as _trajectory, but ids include the subset directory (shard names repeat across subsets)."""
+    m = load_manifest(_src(sid))
+    sub = f.parent.relative_to(_raw(m)).as_posix()
+    for rec in _trajectory(sid, f):
+        rec["id"] = f"{sid}/{sub}/{f.stem}/{rec['id'].rsplit('/', 1)[1]}"
+        yield rec
+
+
 def _trajectory(sid: str, f: Path) -> Iterator[dict]:
     m = load_manifest(_src(sid))
     fn = TRAJ_FIELDS[sid]
@@ -282,12 +291,16 @@ def _trajectory(sid: str, f: Path) -> Iterator[dict]:
                "provenance": {**_prov(m, f.name), "provenance_type": "machine-generated"}}
 
 
-CHUNK_FUNCS = {"swe-task": _swe_task, "commitpackft": _commitpackft, "trajectory": _trajectory}
+CHUNK_FUNCS = {"swe-task": _swe_task, "commitpackft": _commitpackft, "trajectory": _trajectory,
+               "trajectory-q": _trajectory_qualified}
+# Kinds whose output changed after first release; the salt invalidates only their checkpoints.
+KIND_SALT = {"trajectory-q": "q1"}
 
 
-def _fingerprint(f: Path) -> str:
+def _fingerprint(f: Path, kind: str = "") -> str:
     st = f.stat()
-    return f"{EXPORT_VERSION}|{f}|{st.st_size}|{int(st.st_mtime)}"
+    salt = KIND_SALT.get(kind)
+    return f"{EXPORT_VERSION}|{f}|{st.st_size}|{int(st.st_mtime)}" + (f"|{salt}" if salt else "")
 
 
 def _write_chunk(job: tuple[str, str, str, str]) -> tuple[str, int, int, dict]:
@@ -312,7 +325,7 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
     parts_dir.mkdir(parents=True, exist_ok=True)
     state_p = parts_dir / "state.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {}
-    order_fps = [_fingerprint(f) for f in inputs]
+    order_fps = [_fingerprint(f, kind) for f in inputs]
     sig = hashlib.sha256("".join(order_fps).encode()).hexdigest()
     if out.exists() and state.get("_assembled") == sig:  # whole output already built from these exact inputs
         log(f"{name}: up to date (checkpoint), {len(inputs)} chunks")
@@ -321,7 +334,7 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
         return _result(name, out, [state[fp] for fp in order_fps], note)
     jobs, order = [], []
     for k, f in enumerate(inputs):
-        fp = _fingerprint(f)
+        fp = _fingerprint(f, kind)
         part = parts_dir / f"part-{k:05d}.jsonl.gz"
         order.append((fp, part))
         if state.get(fp, {}).get("part") == str(part) and part.exists():
@@ -340,7 +353,7 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
                     failures.append(f"{Path(j[2]).name}: {e}")
                     log(f"  {name}: chunk {Path(j[2]).name} FAILED: {e}")
                     continue
-                state[_fingerprint(Path(inp))] = {"part": j[3], "records": n, "excluded": excl, "counts": counts}
+                state[_fingerprint(Path(inp), kind)] = {"part": j[3], "records": n, "excluded": excl, "counts": counts}
                 tmp = state_p.with_suffix(".tmp")
                 tmp.write_text(json.dumps(state, indent=1))
                 os.replace(tmp, state_p)  # checkpoint after every finished chunk
@@ -348,19 +361,23 @@ def chunked_export(name: str, kind: str, sid: str, out: Path, inputs: list[Path]
         if failures:
             raise RuntimeError(f"{name}: {len(failures)} chunk(s) failed, others checkpointed: {failures[:3]}")
     live = [state[fp] for fp, _ in order]
-    tmp = out.with_name(out.name + ".tmp")
+    # Low-peak assembly: drop the stale output first (parts are checkpointed, so this is recoverable),
+    # then append each part and delete it immediately: peak extra disk ~= one part, not 2x the dataset.
     expected = sum(part.stat().st_size for _, part in order)
+    if out.exists():
+        out.unlink()
+    tmp = out.with_name(out.name + ".tmp")
     with tmp.open("wb") as dst:
         for _, part in order:
             with part.open("rb") as src:
                 shutil.copyfileobj(src, dst, 8 << 20)
+            dst.flush()
+            part.unlink()
     if tmp.stat().st_size != expected:
         raise OSError(f"assembly size mismatch for {out}: {tmp.stat().st_size} != {expected}")
     os.replace(tmp, out)
     state["_assembled"] = sig
     state_p.write_text(json.dumps(state, indent=1))
-    for _, part in order:  # parts are redundant once the assembled file is verified: free the disk
-        part.unlink()
     return _result(name, out, live, note)
 
 
@@ -401,7 +418,9 @@ def export_trajectories(out_dir: Path, log=print) -> list[ExportResult]:
         if not _ready(m):
             res.append(ExportResult(sid, "", 0, note="not downloaded")); continue
         inputs = sorted(_raw(m).glob("**/*.parquet"))
-        res.append(chunked_export(sid, "trajectory", sid, out_dir / f"{sid}.jsonl.gz", inputs,
+        stems = [f.name for f in inputs]
+        kind = "trajectory-q" if len(stems) != len(set(stems)) else "trajectory"
+        res.append(chunked_export(sid, kind, sid, out_dir / f"{sid}.jsonl.gz", inputs,
                                   "AI-generated trajectories on real tasks.", log=log))
     return res
 
