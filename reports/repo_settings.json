@@ -22,7 +22,7 @@
  "description": "Provenance-aware data platform: 189 official sources for code, software engineering, AI agents, MCP, security, math and science \u2014 downloaded, verified (sha256 + revision), deduplicated, decontaminated and exported as JSONL/Parquet/knowledge atoms.",
  "write_attempt": "PATCH repos/D0shi-Eng/Pure-Data and PUT /topics -> HTTP 403 'Repository settings writes are not permitted through this proxy' (2026-12-03)",
  "social_preview": "NOT VERIFIABLE/SETTABLE via REST API (GitHub exposes no endpoint); owner step: Settings -> General -> Social preview -> Edit -> Upload assets/social-preview.png (1280x640)",
- "default_branch_note": "default branch is claude/beautiful-mendel-wadiqf; this session's work is on claude/beautiful-ritchie-43w90p. Owner step: merge it (or open a PR) and/or change the default branch in Settings -> General -> Default branch.",
+ "default_branch_note": "2026-12-04: PR #1 merged (0d2acd0); claude/beautiful-mendel-wadiqf renamed to main (default), develop created from main, claude/* branches deleted. Work on feature/* or fix/* only.",
  "pr": {
   "url": "https://github.com/D0shi-Eng/Pure-Data/pull/1",
   "state": "open",
