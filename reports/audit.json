@@ -1,0 +1,1503 @@
+{
+ "generated_at": "2026-12-03T15:11:08+00:00",
+ "sources": {
+  "commitpack": {
+   "files": 46,
+   "bytes_on_disk": 3222020863,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 3221221912,
+   "present": true
+  },
+  "commitpackft": {
+   "files": 284,
+   "bytes_on_disk": 1580542427,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1580515642,
+   "present": true
+  },
+  "codesearchnet": {
+   "files": 165,
+   "bytes_on_disk": 111647368,
+   "empty_files": 6,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 111637748,
+   "present": true
+  },
+  "swe-gym": {
+   "files": 5,
+   "bytes_on_disk": 43648224,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 43648075,
+   "present": true
+  },
+  "software-heritage": {
+   "files": 3,
+   "bytes_on_disk": 323,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 236,
+   "present": true
+  },
+  "gh-archive": {
+   "files": 26,
+   "bytes_on_disk": 1811822241,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1811820137,
+   "present": true
+  },
+  "github-rest-api": {
+   "files": 5,
+   "bytes_on_disk": 247,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 0,
+   "present": true
+  },
+  "python-docs": {
+   "files": 5786,
+   "bytes_on_disk": 129961810,
+   "empty_files": 35,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "cpython": {
+   "files": 5786,
+   "bytes_on_disk": 129961810,
+   "empty_files": 35,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 129656014,
+   "present": true
+  },
+  "rust-docs": {
+   "files": 65095,
+   "bytes_on_disk": 236739522,
+   "empty_files": 61,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "rust": {
+   "files": 65095,
+   "bytes_on_disk": 236739522,
+   "empty_files": 61,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 233325041,
+   "present": true
+  },
+  "rust-book-site": {
+   "files": 2657,
+   "bytes_on_disk": 10564264,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "rust-book": {
+   "files": 2657,
+   "bytes_on_disk": 10564264,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 10474497,
+   "present": true
+  },
+  "rust-reference-site": {
+   "files": 216,
+   "bytes_on_disk": 1635268,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "rust-reference": {
+   "files": 216,
+   "bytes_on_disk": 1635268,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1622746,
+   "present": true
+  },
+  "mdn-js": {
+   "files": 16459,
+   "bytes_on_disk": 116721876,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "mdn-content": {
+   "files": 16459,
+   "bytes_on_disk": 116721876,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 115849998,
+   "present": true
+  },
+  "typescript-docs": {
+   "files": 1085,
+   "bytes_on_disk": 19900863,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "typescript-website": {
+   "files": 1085,
+   "bytes_on_disk": 19900863,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 19839145,
+   "present": true
+  },
+  "go-docs": {
+   "files": 16599,
+   "bytes_on_disk": 161093880,
+   "empty_files": 13,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "golang": {
+   "files": 16599,
+   "bytes_on_disk": 161093880,
+   "empty_files": 13,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 160259894,
+   "present": true
+  },
+  "csharp-docs": {
+   "files": 23786,
+   "bytes_on_disk": 385797027,
+   "empty_files": 12,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "dotnet-docs": {
+   "files": 23786,
+   "bytes_on_disk": 385797027,
+   "empty_files": 12,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 384518479,
+   "present": true
+  },
+  "openjdk": {
+   "files": 72326,
+   "bytes_on_disk": 707402340,
+   "empty_files": 26,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 703537326,
+   "present": true
+  },
+  "kotlin-docs": {
+   "files": 1929,
+   "bytes_on_disk": 340105486,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 339997642,
+   "present": true
+  },
+  "kotlin": {
+   "files": 116480,
+   "bytes_on_disk": 346449223,
+   "empty_files": 320,
+   "lfs_pointer_files": 5,
+   "manifest_bytes": 340579602,
+   "present": true
+  },
+  "swift": {
+   "files": 34813,
+   "bytes_on_disk": 223503740,
+   "empty_files": 131,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 221593728,
+   "present": true
+  },
+  "php-docs": {
+   "files": 11829,
+   "bytes_on_disk": 40584071,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "php-doc-en": {
+   "files": 11829,
+   "bytes_on_disk": 40584071,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 39973956,
+   "present": true
+  },
+  "ruby-docs": {
+   "files": 11963,
+   "bytes_on_disk": 79197954,
+   "empty_files": 5,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "ruby": {
+   "files": 11963,
+   "bytes_on_disk": 79197954,
+   "empty_files": 5,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 78579105,
+   "present": true
+  },
+  "lua": {
+   "files": 114,
+   "bytes_on_disk": 1829158,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1822834,
+   "present": true
+  },
+  "dart-docs": {
+   "files": 1503,
+   "bytes_on_disk": 155234017,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 155144888,
+   "present": true
+  },
+  "dart-sdk": {
+   "files": 57740,
+   "bytes_on_disk": 324608075,
+   "empty_files": 47,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 322066480,
+   "present": true
+  },
+  "zig-docs": {
+   "files": 20548,
+   "bytes_on_disk": 225417800,
+   "empty_files": 45,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "zig": {
+   "files": 20548,
+   "bytes_on_disk": 225417800,
+   "empty_files": 45,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 224379606,
+   "present": true
+  },
+  "powershell-docs": {
+   "files": 3318,
+   "bytes_on_disk": 58671120,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 58489861,
+   "present": true
+  },
+  "powershell": {
+   "files": 4580,
+   "bytes_on_disk": 69437197,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 69189625,
+   "present": true
+  },
+  "bash-source": {
+   "files": 1572,
+   "bytes_on_disk": 51949260,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 11355949,
+   "present": true
+  },
+  "wasm-spec-site": {
+   "files": 1306,
+   "bytes_on_disk": 49792235,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "wasm-spec": {
+   "files": 1306,
+   "bytes_on_disk": 49792235,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 49726127,
+   "present": true
+  },
+  "google-eng-practices": {
+   "files": 20,
+   "bytes_on_disk": 93121,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 91679,
+   "present": true
+  },
+  "google-styleguide": {
+   "files": 52,
+   "bytes_on_disk": 2179310,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2175912,
+   "present": true
+  },
+  "adr-github": {
+   "files": 40,
+   "bytes_on_disk": 1469126,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1466486,
+   "present": true
+  },
+  "twelve-factor": {
+   "files": 1073,
+   "bytes_on_disk": 22931058,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 22881370,
+   "present": true
+  },
+  "opentelemetry-docs": {
+   "files": 4504,
+   "bytes_on_disk": 112433156,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 112187272,
+   "present": true
+  },
+  "reactive-manifesto": {
+   "files": 35,
+   "bytes_on_disk": 453250,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 451152,
+   "present": true
+  },
+  "swe-gym-raw": {
+   "files": 10,
+   "bytes_on_disk": 728504614,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 728503920,
+   "present": true
+  },
+  "swe-gym-openhands-sft": {
+   "files": 5,
+   "bytes_on_disk": 10382427,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 10382267,
+   "present": true
+  },
+  "swe-gym-sampled": {
+   "files": 7,
+   "bytes_on_disk": 301101436,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 301101058,
+   "present": true
+  },
+  "swe-gym-verifier": {
+   "files": 7,
+   "bytes_on_disk": 119015272,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 119014881,
+   "present": true
+  },
+  "nvidia-swe-hero": {
+   "files": 19,
+   "bytes_on_disk": 2402032878,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2402031292,
+   "present": true
+  },
+  "nvidia-open-swe-traces": {
+   "files": 18,
+   "bytes_on_disk": 3220860176,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 3220786928,
+   "present": true
+  },
+  "nebius-swe-rebench-traj": {
+   "files": 8,
+   "bytes_on_disk": 2079557360,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2079557168,
+   "present": true
+  },
+  "openhands": {
+   "files": 3065,
+   "bytes_on_disk": 32405748,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 32232398,
+   "present": true
+  },
+  "swe-agent": {
+   "files": 410,
+   "bytes_on_disk": 36091428,
+   "empty_files": 15,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 36068345,
+   "present": true
+  },
+  "openai-agents-python": {
+   "files": 1719,
+   "bytes_on_disk": 27971826,
+   "empty_files": 23,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 27878725,
+   "present": true
+  },
+  "autogen": {
+   "files": 1840,
+   "bytes_on_disk": 48447057,
+   "empty_files": 31,
+   "lfs_pointer_files": 51,
+   "manifest_bytes": 48346533,
+   "present": true
+  },
+  "semantic-kernel": {
+   "files": 4866,
+   "bytes_on_disk": 48093468,
+   "empty_files": 71,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 47829320,
+   "present": true
+  },
+  "langgraph": {
+   "files": 710,
+   "bytes_on_disk": 14236436,
+   "empty_files": 42,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 14199734,
+   "present": true
+  },
+  "crewai": {
+   "files": 51486,
+   "bytes_on_disk": 609601975,
+   "empty_files": 144,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 606761281,
+   "present": true
+  },
+  "smolagents": {
+   "files": 136,
+   "bytes_on_disk": 2287150,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2278872,
+   "present": true
+  },
+  "letta": {
+   "files": 15,
+   "bytes_on_disk": 61739,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 60526,
+   "present": true
+  },
+  "pydantic-ai": {
+   "files": 7208,
+   "bytes_on_disk": 406049834,
+   "empty_files": 121,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 405643056,
+   "present": true
+  },
+  "mcp-spec-site": {
+   "files": 1071,
+   "bytes_on_disk": 85607046,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "mcp-spec": {
+   "files": 1071,
+   "bytes_on_disk": 85607046,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 85546265,
+   "present": true
+  },
+  "mcp-python-sdk": {
+   "files": 1729,
+   "bytes_on_disk": 15615031,
+   "empty_files": 114,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 15530401,
+   "present": true
+  },
+  "mcp-typescript-sdk": {
+   "files": 1272,
+   "bytes_on_disk": 11609351,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 11538674,
+   "present": true
+  },
+  "mcp-rust-sdk": {
+   "files": 323,
+   "bytes_on_disk": 4854345,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 4835803,
+   "present": true
+  },
+  "mcp-servers": {
+   "files": 471,
+   "bytes_on_disk": 6079501,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 6053417,
+   "present": true
+  },
+  "mcp-inspector": {
+   "files": 1968,
+   "bytes_on_disk": 24677663,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 24569437,
+   "present": true
+  },
+  "openapi-spec": {
+   "files": 123,
+   "bytes_on_disk": 2481577,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2474236,
+   "present": true
+  },
+  "asyncapi-spec": {
+   "files": 105,
+   "bytes_on_disk": 1775648,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1769038,
+   "present": true
+  },
+  "protobuf": {
+   "files": 3807,
+   "bytes_on_disk": 107835407,
+   "empty_files": 14,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 107630859,
+   "present": true
+  },
+  "mcp-registry": {
+   "files": 3,
+   "bytes_on_disk": 5844957,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 5844875,
+   "present": true
+  },
+  "json-schema": {
+   "files": 75,
+   "bytes_on_disk": 778267,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "json-schema-spec": {
+   "files": 75,
+   "bytes_on_disk": 778267,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 773444,
+   "present": true
+  },
+  "json-rpc": {
+   "files": 3,
+   "bytes_on_disk": 24594,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 24512,
+   "present": true
+  },
+  "grpc-docs": {
+   "files": 394,
+   "bytes_on_disk": 20664995,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 20643354,
+   "present": true
+  },
+  "linux": {
+   "files": 97287,
+   "bytes_on_disk": 1682692366,
+   "empty_files": 41,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1677675522,
+   "present": true
+  },
+  "kubernetes": {
+   "files": 32099,
+   "bytes_on_disk": 290633731,
+   "empty_files": 35,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 289139547,
+   "present": true
+  },
+  "moby": {
+   "files": 13525,
+   "bytes_on_disk": 113491332,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 112793112,
+   "present": true
+  },
+  "postgres": {
+   "files": 7771,
+   "bytes_on_disk": 148515307,
+   "empty_files": 23,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 148114164,
+   "present": true
+  },
+  "sqlite": {
+   "files": 2332,
+   "bytes_on_disk": 114419728,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 114298966,
+   "present": true
+  },
+  "valkey": {
+   "files": 2075,
+   "bytes_on_disk": 24527296,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 24417595,
+   "present": true
+  },
+  "tokio": {
+   "files": 895,
+   "bytes_on_disk": 6570847,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 6523303,
+   "present": true
+  },
+  "tauri": {
+   "files": 1122,
+   "bytes_on_disk": 22986026,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 22925739,
+   "present": true
+  },
+  "fastapi": {
+   "files": 3294,
+   "bytes_on_disk": 36101971,
+   "empty_files": 187,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 35934340,
+   "present": true
+  },
+  "nginx": {
+   "files": 547,
+   "bytes_on_disk": 8281117,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 8252034,
+   "present": true
+  },
+  "kafka": {
+   "files": 7693,
+   "bytes_on_disk": 90865077,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 90447373,
+   "present": true
+  },
+  "etcd": {
+   "files": 1510,
+   "bytes_on_disk": 15331288,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 15250587,
+   "present": true
+  },
+  "prometheus": {
+   "files": 1780,
+   "bytes_on_disk": 31843321,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 31747038,
+   "present": true
+  },
+  "grafana": {
+   "files": 25441,
+   "bytes_on_disk": 235091383,
+   "empty_files": 25,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 233739260,
+   "present": true
+  },
+  "llvm": {
+   "files": 193195,
+   "bytes_on_disk": 2500486315,
+   "empty_files": 3022,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2490399467,
+   "present": true
+  },
+  "arrow": {
+   "files": 5349,
+   "bytes_on_disk": 66728181,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 66444315,
+   "present": true
+  },
+  "duckdb": {
+   "files": 19010,
+   "bytes_on_disk": 291828420,
+   "empty_files": 18,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 290822427,
+   "present": true
+  },
+  "polars": {
+   "files": 3770,
+   "bytes_on_disk": 41257347,
+   "empty_files": 6,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 41058312,
+   "present": true
+  },
+  "owasp-cheatsheets-site": {
+   "files": 404,
+   "bytes_on_disk": 24120231,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "owasp-cheatsheets": {
+   "files": 404,
+   "bytes_on_disk": 24120231,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 24095820,
+   "present": true
+  },
+  "owasp-asvs-site": {
+   "files": 490,
+   "bytes_on_disk": 166696140,
+   "empty_files": 4,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "owasp-asvs": {
+   "files": 490,
+   "bytes_on_disk": 166696140,
+   "empty_files": 4,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 166668849,
+   "present": true
+  },
+  "owasp-devguide-site": {
+   "files": 298,
+   "bytes_on_disk": 22401257,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "owasp-devguide": {
+   "files": 298,
+   "bytes_on_disk": 22401257,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 22384708,
+   "present": true
+  },
+  "mitre-cwe": {
+   "files": 3,
+   "bytes_on_disk": 2119351,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2119263,
+   "present": true
+  },
+  "openssf": {
+   "files": 769,
+   "bytes_on_disk": 60520339,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "openssf-best-practices": {
+   "files": 769,
+   "bytes_on_disk": 60520339,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 60476526,
+   "present": true
+  },
+  "mathlib4": {
+   "files": 9539,
+   "bytes_on_disk": 106571767,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 106062401,
+   "present": true
+  },
+  "metamath-set-mm": {
+   "files": 107,
+   "bytes_on_disk": 73770273,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 73763896,
+   "present": true
+  },
+  "lean4": {
+   "files": 15744,
+   "bytes_on_disk": 781773118,
+   "empty_files": 117,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 780975876,
+   "present": true
+  },
+  "rocq": {
+   "files": 6072,
+   "bytes_on_disk": 26268166,
+   "empty_files": 68,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 25961278,
+   "present": true
+  },
+  "sympy": {
+   "files": 2100,
+   "bytes_on_disk": 34359447,
+   "empty_files": 82,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 34251815,
+   "present": true
+  },
+  "z3": {
+   "files": 4297,
+   "bytes_on_disk": 70521471,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 70286244,
+   "present": true
+  },
+  "proof-pile": {
+   "files": 20,
+   "bytes_on_disk": 3098817095,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 3098814400,
+   "present": true
+  },
+  "numinamath-1.5": {
+   "files": 7,
+   "bytes_on_disk": 531363573,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 531363205,
+   "present": true
+  },
+  "numinamath-lean": {
+   "files": 5,
+   "bytes_on_disk": 78434901,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 78434752,
+   "present": true
+  },
+  "pytorch": {
+   "files": 22378,
+   "bytes_on_disk": 255196905,
+   "empty_files": 9280,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 254407235,
+   "present": true
+  },
+  "transformers": {
+   "files": 6325,
+   "bytes_on_disk": 94829493,
+   "empty_files": 591,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 94523002,
+   "present": true
+  },
+  "peft": {
+   "files": 1058,
+   "bytes_on_disk": 26417145,
+   "empty_files": 21,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 26361633,
+   "present": true
+  },
+  "trl": {
+   "files": 728,
+   "bytes_on_disk": 11575853,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 11536518,
+   "present": true
+  },
+  "accelerate": {
+   "files": 364,
+   "bytes_on_disk": 4180366,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 4159831,
+   "present": true
+  },
+  "unsloth": {
+   "files": 13181,
+   "bytes_on_disk": 227339085,
+   "empty_files": 24,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 226593223,
+   "present": true
+  },
+  "deepspeed": {
+   "files": 2080,
+   "bytes_on_disk": 244775938,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 244663096,
+   "present": true
+  },
+  "llama-cpp": {
+   "files": 4889,
+   "bytes_on_disk": 201577534,
+   "empty_files": 4,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 201315702,
+   "present": true
+  },
+  "vllm": {
+   "files": 10001,
+   "bytes_on_disk": 167065770,
+   "empty_files": 303,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 166549870,
+   "present": true
+  },
+  "sglang": {
+   "files": 13216,
+   "bytes_on_disk": 187068576,
+   "empty_files": 110,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 186346288,
+   "present": true
+  },
+  "triton": {
+   "files": 1841,
+   "bytes_on_disk": 32737721,
+   "empty_files": 9,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 32636501,
+   "present": true
+  },
+  "bitsandbytes": {
+   "files": 191,
+   "bytes_on_disk": 1823614,
+   "empty_files": 12,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1812810,
+   "present": true
+  },
+  "cutlass": {
+   "files": 8259,
+   "bytes_on_disk": 190196602,
+   "empty_files": 3,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 189759819,
+   "present": true
+  },
+  "megatron-lm": {
+   "files": 3644,
+   "bytes_on_disk": 74887770,
+   "empty_files": 31,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 74692596,
+   "present": true
+  },
+  "onnxruntime": {
+   "files": 308,
+   "bytes_on_disk": 32918956,
+   "empty_files": 4,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 27780211,
+   "present": true
+  },
+  "hf-learn": {
+   "files": 1447,
+   "bytes_on_disk": 19687379,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": null,
+   "present": true
+  },
+  "hf-course": {
+   "files": 1447,
+   "bytes_on_disk": 19687379,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 19614496,
+   "present": true
+  },
+  "wikipedia-dumps": {
+   "files": 3,
+   "bytes_on_disk": 362254083,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 362253974,
+   "present": true
+  },
+  "arxiv-bulk": {
+   "files": 3,
+   "bytes_on_disk": 1681521,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1681431,
+   "present": true
+  },
+  "pubmed": {
+   "files": 62,
+   "bytes_on_disk": 1073981157,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1073975935,
+   "present": true
+  },
+  "europe-pmc": {
+   "files": 22,
+   "bytes_on_disk": 143953383,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 143951781,
+   "present": true
+  },
+  "nist-codata": {
+   "files": 3,
+   "bytes_on_disk": 40882,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 40801,
+   "present": true
+  },
+  "nasa-ntrs": {
+   "files": 3,
+   "bytes_on_disk": 60784,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 60684,
+   "present": true
+  },
+  "rfc-editor": {
+   "files": 9873,
+   "bytes_on_disk": 555680360,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 554864632,
+   "present": true
+  },
+  "humaneval": {
+   "files": 15,
+   "bytes_on_disk": 65582,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 64359,
+   "present": true
+  },
+  "evalplus": {
+   "files": 129,
+   "bytes_on_disk": 939926,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 932466,
+   "present": true
+  },
+  "livecodebench": {
+   "files": 59,
+   "bytes_on_disk": 4784759,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 4780934,
+   "present": true
+  },
+  "swe-bench": {
+   "files": 682,
+   "bytes_on_disk": 4789443,
+   "empty_files": 4,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 4773181,
+   "present": true
+  },
+  "terminal-bench": {
+   "files": 2477,
+   "bytes_on_disk": 170555409,
+   "empty_files": 20,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 170434594,
+   "present": true
+  },
+  "agentbench": {
+   "files": 243,
+   "bytes_on_disk": 45155617,
+   "empty_files": 2,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 45144480,
+   "present": true
+  },
+  "mmlu": {
+   "files": 11,
+   "bytes_on_disk": 42729,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 41750,
+   "present": true
+  },
+  "mmlu-pro": {
+   "files": 74,
+   "bytes_on_disk": 209512210,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 209507591,
+   "present": true
+  },
+  "gsm8k": {
+   "files": 17,
+   "bytes_on_disk": 14357506,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 14356149,
+   "present": true
+  },
+  "math-hendrycks": {
+   "files": 40,
+   "bytes_on_disk": 193426946,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 193424489,
+   "present": true
+  },
+  "gpqa": {
+   "files": 38,
+   "bytes_on_disk": 12854338,
+   "empty_files": 1,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 12851693,
+   "present": true
+  },
+  "lm-eval-harness": {
+   "files": 16418,
+   "bytes_on_disk": 14696787,
+   "empty_files": 9,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 13907399,
+   "present": true
+  },
+  "swe-bench-verified": {
+   "files": 5,
+   "bytes_on_disk": 2102581,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 2102434,
+   "present": true
+  },
+  "bfcl": {
+   "files": 537,
+   "bytes_on_disk": 187639276,
+   "empty_files": 19,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 187609399,
+   "present": true
+  },
+  "ifeval": {
+   "files": 15,
+   "bytes_on_disk": 1185245,
+   "empty_files": 0,
+   "lfs_pointer_files": 0,
+   "manifest_bytes": 1183981,
+   "present": true
+  }
+ },
+ "exports": {
+  "datasets/02-software-engineering/software-patches/swe-gym-raw.linked.jsonl.gz": {
+   "records": 64564,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz": {
+   "records": 2436,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz": {
+   "records": 355,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz": {
+   "records": 7309,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/tool-calling/mcp-registry.tools.jsonl.gz": {
+   "records": 5000,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 5000
+  },
+  "training/counterfactual/codata.counterfactual.jsonl.gz": {
+   "records": 320,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 320
+  },
+  "training/pretraining/google-eng-practices.jsonl.gz": {
+   "records": 14,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 14
+  },
+  "training/pretraining/google-styleguide.jsonl.gz": {
+   "records": 22,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 22
+  },
+  "training/pretraining/opentelemetry-docs.jsonl.gz": {
+   "records": 20,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 20
+  },
+  "training/pretraining/owasp-asvs.jsonl.gz": {
+   "records": 27,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 27
+  },
+  "training/pretraining/cpython.jsonl.gz": {
+   "records": 557,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 557
+  },
+  "training/pretraining/mcp-spec.jsonl.gz": {
+   "records": 367,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 367
+  },
+  "training/pretraining/owasp-cheatsheets.jsonl.gz": {
+   "records": 141,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 141
+  },
+  "training/pretraining/twelve-factor.jsonl.gz": {
+   "records": 15,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 15
+  },
+  "training/pretraining/rust-book.jsonl.gz": {
+   "records": 111,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 111
+  },
+  "training/pretraining/rust-reference.jsonl.gz": {
+   "records": 116,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 116
+  },
+  "training/agent-trajectories/swe-gym-verifier.jsonl.gz": {
+   "records": 5268,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz": {
+   "records": 490,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz": {
+   "records": 67003,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz": {
+   "records": 28831,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/agent-trajectories/nvidia-swe-hero.jsonl.gz": {
+   "records": 34147,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/agent-trajectories/swe-gym-sampled.jsonl.gz": {
+   "records": 6050,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/sft/commitpackft.instruction.jsonl.gz": {
+   "records": 701788,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "training/sft/commitpackft.chat.jsonl.gz": {
+   "records": 701788,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "evaluation/coding/humaneval/normalized/items.jsonl.gz": {
+   "records": 164,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 164
+  },
+  "evaluation/software-engineering/swe-bench-verified/normalized/items.jsonl.gz": {
+   "records": 500,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 0
+  },
+  "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz": {
+   "records": 18903,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 18903
+  },
+  "evaluation/reasoning/ifeval/normalized/items.jsonl.gz": {
+   "records": 541,
+   "gzip_ok": true,
+   "error": null,
+   "missing_provenance": 0,
+   "unknown_source": 0,
+   "missing_revision": 0,
+   "missing_license": 541
+  }
+ },
+ "summary": {
+  "sources_audited": 154,
+  "sources_without_data": 0,
+  "raw_bytes_on_disk": 38429030748,
+  "lfs_pointer_files_in_raw": 56,
+  "exports_audited": 28,
+  "exports_corrupt": 0,
+  "export_records": 1646847,
+  "records_missing_provenance": 0,
+  "records_missing_revision": 0,
+  "records_missing_license": 26318
+ }
+}
