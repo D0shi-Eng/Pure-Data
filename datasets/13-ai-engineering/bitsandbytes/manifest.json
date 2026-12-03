@@ -1,0 +1,43 @@
+{
+  "source_id": "bitsandbytes",
+  "source_name": "bitsandbytes",
+  "source_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+  "resolved_url": "https://github.com/bitsandbytes-foundation/bitsandbytes.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/bitsandbytes-foundation/bitsandbytes.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "aedd0e3a63d8cd8c1af3b7876054225a75d83b8b",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:49+00:00",
+  "download_completed_at": "2026-12-03T08:52:50+00:00",
+  "expected_file_count": 188,
+  "downloaded_file_count": 188,
+  "expected_bytes": null,
+  "downloaded_bytes": 1812810,
+  "record_count": 188,
+  "sha256_manifest": "9b2919464d2a30f364c796d7a57a451ef28aae0042ed8bc7010b057dfb61667e",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/bitsandbytes/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; 188 tracked files; 188 files on disk (1812810 bytes)",
+    "2026-12-03T09:41:33+00:00 integrity: git HEAD=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b expected=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; working tree clean vs commit tree",
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:16+00:00 normalized file index: 188 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision aedd0e3a63d8cd8c1af3b7876054225a75d83b8b (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/bitsandbytes-foundation/bitsandbytes: HTTP 403"
+  ]
+}

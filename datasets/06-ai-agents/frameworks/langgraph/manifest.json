@@ -1,0 +1,43 @@
+{
+  "source_id": "langgraph",
+  "source_name": "LangGraph",
+  "source_url": "https://github.com/langchain-ai/langgraph",
+  "resolved_url": "https://github.com/langchain-ai/langgraph.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/langchain-ai/langgraph.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "ed12195265e10ec7c7adb7f44234120bc9a09db0",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:59+00:00",
+  "download_completed_at": "2026-12-03T08:51:00+00:00",
+  "expected_file_count": 707,
+  "downloaded_file_count": 707,
+  "expected_bytes": null,
+  "downloaded_bytes": 14199734,
+  "record_count": 707,
+  "sha256_manifest": "df9947a22770a335d84fec822eba2a9237ab72ce0c47e498d9065d45b2507ff2",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/langgraph/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == ed12195265e10ec7c7adb7f44234120bc9a09db0; 707 tracked files; 707 files on disk (14199734 bytes)",
+    "2026-12-03T09:29:36+00:00 integrity: git HEAD=ed12195265e10ec7c7adb7f44234120bc9a09db0 expected=ed12195265e10ec7c7adb7f44234120bc9a09db0; working tree clean vs commit tree",
+    "2026-12-03T09:29:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:25+00:00 normalized file index: 707 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision ed12195265e10ec7c7adb7f44234120bc9a09db0 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/langchain-ai/langgraph: HTTP 403"
+  ]
+}

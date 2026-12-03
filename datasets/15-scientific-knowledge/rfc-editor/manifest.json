@@ -1,0 +1,42 @@
+{
+  "source_id": "rfc-editor",
+  "source_name": "RFC Editor (all RFCs)",
+  "source_url": "https://www.rfc-editor.org/",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": "internet-protocols",
+  "source_type": "http-file",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "IETF Trust Legal Provisions",
+  "license_url": "https://trustee.ietf.org/license-info",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "rfc-index.xml sha256=7a7bd809a4159c35 (9877 entries)",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:55:29+00:00",
+  "download_completed_at": "2026-12-03T09:26:42+00:00",
+  "expected_file_count": 9871,
+  "downloaded_file_count": 9871,
+  "expected_bytes": null,
+  "downloaded_bytes": 554864632,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/rfc-editor/raw",
+  "repository_path": "datasets/15-scientific-knowledge",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "9871 files / 554864632 bytes fetched on 2026-12-03T09:26:42+00:00; expected 9871 files / None bytes",
+    "2026-12-03T09:51:39+00:00 integrity: 9871 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:52:10+00:00 secret scan: 96 pattern hits (see reports/secret_scan.json in store)"
+  ],
+  "known_limitations": [
+    "Scope: all 9870 RFCs listed with a TEXT format in rfc-index.xml.",
+    "96 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
+  ]
+}

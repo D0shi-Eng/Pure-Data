@@ -1,0 +1,43 @@
+{
+  "source_id": "z3",
+  "source_name": "Z3",
+  "source_url": "https://github.com/Z3Prover/z3",
+  "resolved_url": "https://github.com/Z3Prover/z3.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/Z3Prover/z3.git#LICENSE.txt",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "c1b7dc0ec9e7d94b133b71793786959e6e80d723",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:05+00:00",
+  "download_completed_at": "2026-12-03T08:52:09+00:00",
+  "expected_file_count": 4294,
+  "downloaded_file_count": 4294,
+  "expected_bytes": null,
+  "downloaded_bytes": 70286244,
+  "record_count": 4294,
+  "sha256_manifest": "30d27a1444aff7fb1f2351119151be404d4048a872531635c4bd143818abe8dd",
+  "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/z3/raw",
+  "repository_path": "datasets/11-logic-reasoning",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == c1b7dc0ec9e7d94b133b71793786959e6e80d723; 4294 tracked files; 4294 files on disk (70286244 bytes)",
+    "2026-12-03T09:39:43+00:00 integrity: git HEAD=c1b7dc0ec9e7d94b133b71793786959e6e80d723 expected=c1b7dc0ec9e7d94b133b71793786959e6e80d723; working tree clean vs commit tree",
+    "2026-12-03T09:39:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:54+00:00 normalized file index: 4294 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE.txt at revision c1b7dc0ec9e7d94b133b71793786959e6e80d723 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/Z3Prover/z3: HTTP 403"
+  ]
+}

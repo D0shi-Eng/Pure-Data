@@ -1,0 +1,43 @@
+{
+  "source_id": "metamath-set-mm",
+  "source_name": "Metamath set.mm",
+  "source_url": "https://github.com/metamath/set.mm",
+  "resolved_url": "https://github.com/metamath/set.mm.git",
+  "publisher": null,
+  "category": "10-mathematics-logic",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "machine-verified",
+  "role": "training",
+  "license": "CC0-1.0",
+  "license_url": "https://github.com/metamath/set.mm.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "94362ced3319552a680f84b304423b3f7e702894",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:55+00:00",
+  "download_completed_at": "2026-12-03T08:52:02+00:00",
+  "expected_file_count": 104,
+  "downloaded_file_count": 104,
+  "expected_bytes": null,
+  "downloaded_bytes": 73763896,
+  "record_count": 104,
+  "sha256_manifest": "8fc5d32c4ad5478fea9ddf77a1c096bd66a76fa00359e5f4388eb11a37e658a7",
+  "local_path": "/home/user/pure-data-store/datasets/10-mathematics/metamath-set-mm/raw",
+  "repository_path": "datasets/10-mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 94362ced3319552a680f84b304423b3f7e702894; 104 tracked files; 104 files on disk (73763896 bytes)",
+    "2026-12-03T09:38:24+00:00 integrity: git HEAD=94362ced3319552a680f84b304423b3f7e702894 expected=94362ced3319552a680f84b304423b3f7e702894; working tree clean vs commit tree",
+    "2026-12-03T09:38:24+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:45+00:00 normalized file index: 104 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence CC0-1.0 identified from local file LICENSE at revision 94362ced3319552a680f84b304423b3f7e702894 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/metamath/set.mm: HTTP 403"
+  ]
+}

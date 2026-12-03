@@ -1,0 +1,43 @@
+{
+  "source_id": "mcp-servers",
+  "source_name": "MCP reference servers",
+  "source_url": "https://github.com/modelcontextprotocol/servers",
+  "resolved_url": "https://github.com/modelcontextprotocol/servers.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/modelcontextprotocol/servers.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:06+00:00",
+  "download_completed_at": "2026-12-03T08:51:07+00:00",
+  "expected_file_count": 468,
+  "downloaded_file_count": 468,
+  "expected_bytes": null,
+  "downloaded_bytes": 6053417,
+  "record_count": 468,
+  "sha256_manifest": "3d1c58513fdea1f8a0639a0d2ef2874ba49a40394bebf9d26ba41021b4acd666",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-servers/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == b502fd9fc711de7285977396db3b8a732d1c9f64; 468 tracked files; 468 files on disk (6053417 bytes)",
+    "2026-12-03T09:30:45+00:00 integrity: git HEAD=b502fd9fc711de7285977396db3b8a732d1c9f64 expected=b502fd9fc711de7285977396db3b8a732d1c9f64; working tree clean vs commit tree",
+    "2026-12-03T09:30:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:37+00:00 normalized file index: 468 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision b502fd9fc711de7285977396db3b8a732d1c9f64 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/servers: HTTP 403"
+  ]
+}

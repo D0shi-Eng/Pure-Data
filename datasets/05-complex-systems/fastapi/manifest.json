@@ -1,0 +1,43 @@
+{
+  "source_id": "fastapi",
+  "source_name": "FastAPI",
+  "source_url": "https://github.com/fastapi/fastapi",
+  "resolved_url": "https://github.com/fastapi/fastapi.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/fastapi/fastapi.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "0f7b6fd38a70f53680cc4b78123873c41c6ae04a",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:27+00:00",
+  "download_completed_at": "2026-12-03T08:51:29+00:00",
+  "expected_file_count": 3291,
+  "downloaded_file_count": 3291,
+  "expected_bytes": null,
+  "downloaded_bytes": 35934340,
+  "record_count": 3291,
+  "sha256_manifest": "2b7a6fdd46d0b2c0ef63cc79c4687014ca0f0018e811f9dbb47a504fd7b3f1a6",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/fastapi/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 0f7b6fd38a70f53680cc4b78123873c41c6ae04a; 3291 tracked files; 3291 files on disk (35934340 bytes)",
+    "2026-12-03T09:34:35+00:00 integrity: git HEAD=0f7b6fd38a70f53680cc4b78123873c41c6ae04a expected=0f7b6fd38a70f53680cc4b78123873c41c6ae04a; working tree clean vs commit tree",
+    "2026-12-03T09:34:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:17+00:00 normalized file index: 3291 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 0f7b6fd38a70f53680cc4b78123873c41c6ae04a (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/fastapi/fastapi: HTTP 403"
+  ]
+}

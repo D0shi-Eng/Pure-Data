@@ -1,0 +1,43 @@
+{
+  "source_id": "tauri",
+  "source_name": "Tauri",
+  "source_url": "https://github.com/tauri-apps/tauri",
+  "resolved_url": "https://github.com/tauri-apps/tauri.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/tauri-apps/tauri.git#LICENSE-APACHE-2.0",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:24+00:00",
+  "download_completed_at": "2026-12-03T08:51:27+00:00",
+  "expected_file_count": 1119,
+  "downloaded_file_count": 1119,
+  "expected_bytes": null,
+  "downloaded_bytes": 22925739,
+  "record_count": 1119,
+  "sha256_manifest": "a91e8263e3529b7734da83d78b8a7bdc0c5d6706958068f117a87f5867689cd7",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/tauri/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c; 1119 tracked files; 1119 files on disk (22925739 bytes)",
+    "2026-12-03T09:34:34+00:00 integrity: git HEAD=bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c expected=bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c; working tree clean vs commit tree",
+    "2026-12-03T09:34:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:16+00:00 normalized file index: 1119 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE-APACHE-2.0 at revision bd9e9fd08f9339e5d32aaf9147d3eed768d1a72c (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/tauri-apps/tauri: HTTP 403"
+  ]
+}

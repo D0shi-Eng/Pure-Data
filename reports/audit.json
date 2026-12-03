@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:11:08+00:00",
+ "generated_at": "2026-12-03T15:23:14+00:00",
  "sources": {
   "commitpack": {
    "files": 46,
@@ -1296,7 +1296,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 14
+   "missing_license": 0
   },
   "training/pretraining/google-styleguide.jsonl.gz": {
    "records": 22,
@@ -1305,7 +1305,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 22
+   "missing_license": 0
   },
   "training/pretraining/opentelemetry-docs.jsonl.gz": {
    "records": 20,
@@ -1314,7 +1314,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 20
+   "missing_license": 0
   },
   "training/pretraining/owasp-asvs.jsonl.gz": {
    "records": 27,
@@ -1323,7 +1323,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 27
+   "missing_license": 0
   },
   "training/pretraining/cpython.jsonl.gz": {
    "records": 557,
@@ -1332,7 +1332,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 557
+   "missing_license": 0
   },
   "training/pretraining/mcp-spec.jsonl.gz": {
    "records": 367,
@@ -1341,7 +1341,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 367
+   "missing_license": 0
   },
   "training/pretraining/owasp-cheatsheets.jsonl.gz": {
    "records": 141,
@@ -1350,7 +1350,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 141
+   "missing_license": 0
   },
   "training/pretraining/twelve-factor.jsonl.gz": {
    "records": 15,
@@ -1359,7 +1359,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 15
+   "missing_license": 0
   },
   "training/pretraining/rust-book.jsonl.gz": {
    "records": 111,
@@ -1368,7 +1368,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 111
+   "missing_license": 0
   },
   "training/pretraining/rust-reference.jsonl.gz": {
    "records": 116,
@@ -1377,7 +1377,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 116
+   "missing_license": 0
   },
   "training/agent-trajectories/swe-gym-verifier.jsonl.gz": {
    "records": 5268,
@@ -1458,7 +1458,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 164
+   "missing_license": 0
   },
   "evaluation/software-engineering/swe-bench-verified/normalized/items.jsonl.gz": {
    "records": 500,
@@ -1476,7 +1476,7 @@
    "missing_provenance": 0,
    "unknown_source": 0,
    "missing_revision": 0,
-   "missing_license": 18903
+   "missing_license": 0
   },
   "evaluation/reasoning/ifeval/normalized/items.jsonl.gz": {
    "records": 541,
@@ -1498,6 +1498,6 @@
   "export_records": 1646847,
   "records_missing_provenance": 0,
   "records_missing_revision": 0,
-  "records_missing_license": 26318
+  "records_missing_license": 5861
  }
 }

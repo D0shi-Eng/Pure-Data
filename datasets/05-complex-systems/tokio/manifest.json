@@ -1,0 +1,43 @@
+{
+  "source_id": "tokio",
+  "source_name": "Tokio",
+  "source_url": "https://github.com/tokio-rs/tokio",
+  "resolved_url": "https://github.com/tokio-rs/tokio.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/tokio-rs/tokio.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "d64421a1fcd56d17b6a6347935246fbd22052b74",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:23+00:00",
+  "download_completed_at": "2026-12-03T08:51:24+00:00",
+  "expected_file_count": 892,
+  "downloaded_file_count": 892,
+  "expected_bytes": null,
+  "downloaded_bytes": 6523303,
+  "record_count": 892,
+  "sha256_manifest": "aa898a0b1e811f1123d6ce5765cf563d9dfaa2ed7f3f6ea1e514b0b3b2616430",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/tokio/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == d64421a1fcd56d17b6a6347935246fbd22052b74; 892 tracked files; 892 files on disk (6523303 bytes)",
+    "2026-12-03T09:34:32+00:00 integrity: git HEAD=d64421a1fcd56d17b6a6347935246fbd22052b74 expected=d64421a1fcd56d17b6a6347935246fbd22052b74; working tree clean vs commit tree",
+    "2026-12-03T09:34:32+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:16+00:00 normalized file index: 892 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision d64421a1fcd56d17b6a6347935246fbd22052b74 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/tokio-rs/tokio: HTTP 403"
+  ]
+}

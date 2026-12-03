@@ -1,0 +1,43 @@
+{
+  "source_id": "openai-agents-python",
+  "source_name": "OpenAI Agents SDK",
+  "source_url": "https://github.com/openai/openai-agents-python",
+  "resolved_url": "https://github.com/openai/openai-agents-python.git",
+  "publisher": null,
+  "category": "06-agent-frameworks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/openai/openai-agents-python.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "be61950b1fab7b153d396f78f117904de9bcfe90",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:50:58+00:00",
+  "download_completed_at": "2026-12-03T08:51:00+00:00",
+  "expected_file_count": 1717,
+  "downloaded_file_count": 1716,
+  "expected_bytes": null,
+  "downloaded_bytes": 27878725,
+  "record_count": 1716,
+  "sha256_manifest": "d574a066af1180b532966eb9c91fc4985e9779ad1ae5476ebac77411b33ff1e2",
+  "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/openai-agents-python/raw",
+  "repository_path": "datasets/06-ai-agents/frameworks",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == be61950b1fab7b153d396f78f117904de9bcfe90; 1717 tracked files; 1716 files on disk (27878725 bytes)",
+    "2026-12-03T09:29:28+00:00 integrity: git HEAD=be61950b1fab7b153d396f78f117904de9bcfe90 expected=be61950b1fab7b153d396f78f117904de9bcfe90; working tree clean vs commit tree",
+    "2026-12-03T09:29:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:23+00:00 normalized file index: 1716 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision be61950b1fab7b153d396f78f117904de9bcfe90 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/openai/openai-agents-python: HTTP 403"
+  ]
+}

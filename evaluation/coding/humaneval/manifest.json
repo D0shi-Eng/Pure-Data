@@ -1,0 +1,43 @@
+{
+  "source_id": "humaneval",
+  "source_name": "HumanEval",
+  "source_url": "https://github.com/openai/human-eval",
+  "resolved_url": "https://github.com/openai/human-eval.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "MIT",
+  "license_url": "https://github.com/openai/human-eval.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:03+00:00",
+  "download_completed_at": "2026-12-03T08:53:04+00:00",
+  "expected_file_count": 12,
+  "downloaded_file_count": 12,
+  "expected_bytes": null,
+  "downloaded_bytes": 64359,
+  "record_count": 12,
+  "sha256_manifest": "d998b2269215a52dd24fdd6ffb21a7763e26f6b4fe20faaa1b67d7106db1ab92",
+  "local_path": "/home/user/pure-data-store/evaluation/coding/humaneval/raw",
+  "repository_path": "evaluation/coding",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER1_GIT",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == b9453e8f1865df0a0057a1383767caa400acfbcf; 12 tracked files; 12 files on disk (64359 bytes)",
+    "2026-12-03T09:41:49+00:00 integrity: git HEAD=b9453e8f1865df0a0057a1383767caa400acfbcf expected=b9453e8f1865df0a0057a1383767caa400acfbcf; working tree clean vs commit tree",
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 12 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision b9453e8f1865df0a0057a1383767caa400acfbcf (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/openai/human-eval: HTTP 403"
+  ]
+}

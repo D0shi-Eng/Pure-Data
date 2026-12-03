@@ -1,0 +1,40 @@
+{
+  "source_id": "w3c-standards",
+  "source_name": "W3C Technical Reports",
+  "source_url": "https://www.w3.org/TR/",
+  "resolved_url": null,
+  "publisher": null,
+  "category": "12-scientific-general-knowledge",
+  "subcategory": null,
+  "source_type": "website",
+  "provenance_type": "official-structured",
+  "role": "reference",
+  "license": null,
+  "license_url": null,
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": null,
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:59:11+00:00",
+  "download_completed_at": null,
+  "expected_file_count": null,
+  "downloaded_file_count": null,
+  "expected_bytes": null,
+  "downloaded_bytes": null,
+  "record_count": null,
+  "sha256_manifest": null,
+  "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/w3c-standards/raw",
+  "repository_path": "datasets/15-scientific-knowledge",
+  "download_status": "LICENSE_RESTRICTED",
+  "verification_status": "LICENSE_RESTRICTED",
+  "publication_status": "METADATA_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "https://www.w3.org/TR/ reachable: HTTP 200 (1089409 bytes landing page) on 2026-12-03T08:59:11+00:00"
+  ],
+  "known_limitations": [
+    "W3C Document License.",
+    "No machine-readable redistribution licence for bulk mirroring was established; site was not crawled. Manual licence review required before acquisition."
+  ]
+}

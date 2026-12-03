@@ -1,0 +1,43 @@
+{
+  "source_id": "nginx",
+  "source_name": "NGINX",
+  "source_url": "https://github.com/nginx/nginx",
+  "resolved_url": "https://github.com/nginx/nginx.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "BSD-2-Clause",
+  "license_url": "https://github.com/nginx/nginx.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "e76b6746c92d8b1167f361977032d123f8f92393",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:27+00:00",
+  "download_completed_at": "2026-12-03T08:51:28+00:00",
+  "expected_file_count": 544,
+  "downloaded_file_count": 544,
+  "expected_bytes": null,
+  "downloaded_bytes": 8252034,
+  "record_count": 544,
+  "sha256_manifest": "30b1e300a9859801916b2aef8707f40ed7d489117582f461334f09b10c4b9190",
+  "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/nginx/raw",
+  "repository_path": "datasets/14-infrastructure",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == e76b6746c92d8b1167f361977032d123f8f92393; 544 tracked files; 544 files on disk (8252034 bytes)",
+    "2026-12-03T09:34:37+00:00 integrity: git HEAD=e76b6746c92d8b1167f361977032d123f8f92393 expected=e76b6746c92d8b1167f361977032d123f8f92393; working tree clean vs commit tree",
+    "2026-12-03T09:34:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:17+00:00 normalized file index: 544 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-2-Clause identified from local file LICENSE at revision e76b6746c92d8b1167f361977032d123f8f92393 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/nginx/nginx: HTTP 403"
+  ]
+}

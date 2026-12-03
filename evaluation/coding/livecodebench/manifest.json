@@ -1,0 +1,43 @@
+{
+  "source_id": "livecodebench",
+  "source_name": "LiveCodeBench",
+  "source_url": "https://github.com/LiveCodeBench/LiveCodeBench",
+  "resolved_url": "https://github.com/LiveCodeBench/LiveCodeBench.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "MIT",
+  "license_url": "https://github.com/LiveCodeBench/LiveCodeBench.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:04+00:00",
+  "download_completed_at": "2026-12-03T08:53:06+00:00",
+  "expected_file_count": 56,
+  "downloaded_file_count": 56,
+  "expected_bytes": null,
+  "downloaded_bytes": 4780934,
+  "record_count": 56,
+  "sha256_manifest": "dfafc94bec211a65753c84ccb5f17b67e91dfb4f892d80ef2c7dff44840a5dba",
+  "local_path": "/home/user/pure-data-store/evaluation/coding/livecodebench/raw",
+  "repository_path": "evaluation/coding",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; 56 tracked files; 56 files on disk (4780934 bytes)",
+    "2026-12-03T09:41:50+00:00 integrity: git HEAD=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24 expected=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; working tree clean vs commit tree",
+    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 56 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/LiveCodeBench/LiveCodeBench: HTTP 403"
+  ]
+}

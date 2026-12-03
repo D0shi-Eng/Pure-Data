@@ -1,0 +1,43 @@
+{
+  "source_id": "postgres",
+  "source_name": "PostgreSQL",
+  "source_url": "https://github.com/postgres/postgres",
+  "resolved_url": "https://github.com/postgres/postgres.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "PostgreSQL",
+  "license_url": "https://github.com/postgres/postgres.git#COPYRIGHT",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "70fc594194ba386e3a2a5ff4221297890291c834",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:14+00:00",
+  "download_completed_at": "2026-12-03T08:51:21+00:00",
+  "expected_file_count": 7768,
+  "downloaded_file_count": 7768,
+  "expected_bytes": null,
+  "downloaded_bytes": 148114164,
+  "record_count": 7768,
+  "sha256_manifest": "339a76f56f0a3362aa88a0d0aa0dbab8683571d4b4328190a21194d723fb1473",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/postgres/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 70fc594194ba386e3a2a5ff4221297890291c834; 7768 tracked files; 7768 files on disk (148114164 bytes)",
+    "2026-12-03T09:34:23+00:00 integrity: git HEAD=70fc594194ba386e3a2a5ff4221297890291c834 expected=70fc594194ba386e3a2a5ff4221297890291c834; working tree clean vs commit tree",
+    "2026-12-03T09:34:27+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:14+00:00 normalized file index: 7768 files, 57 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence PostgreSQL identified from local file COPYRIGHT at revision 70fc594194ba386e3a2a5ff4221297890291c834 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/postgres/postgres: HTTP 403"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "sqlite",
+  "source_name": "SQLite",
+  "source_url": "https://github.com/sqlite/sqlite",
+  "resolved_url": "https://github.com/sqlite/sqlite.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "blessing",
+  "license_url": "https://github.com/sqlite/sqlite.git#LICENSE.md",
+  "redistribution_allowed": null,
+  "training_use_allowed": null,
+  "revision": "691c35d794903a60e77974f4dfbc658cf2350452",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:20+00:00",
+  "download_completed_at": "2026-12-03T08:51:27+00:00",
+  "expected_file_count": 2329,
+  "downloaded_file_count": 2329,
+  "expected_bytes": null,
+  "downloaded_bytes": 114298966,
+  "record_count": 2329,
+  "sha256_manifest": "3ae25860047d1c4d27b55db3da6797bfb8c4b3c28a820ea79b3dbb0ab94bf5ef",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/sqlite/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 691c35d794903a60e77974f4dfbc658cf2350452; 2329 tracked files; 2329 files on disk (114298966 bytes)",
+    "2026-12-03T09:34:28+00:00 integrity: git HEAD=691c35d794903a60e77974f4dfbc658cf2350452 expected=691c35d794903a60e77974f4dfbc658cf2350452; working tree clean vs commit tree",
+    "2026-12-03T09:34:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:16+00:00 normalized file index: 2329 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence blessing identified from local file LICENSE.md at revision 691c35d794903a60e77974f4dfbc658cf2350452 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/sqlite/sqlite: HTTP 403"
+  ]
+}

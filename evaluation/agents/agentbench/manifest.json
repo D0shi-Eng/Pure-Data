@@ -1,0 +1,43 @@
+{
+  "source_id": "agentbench",
+  "source_name": "AgentBench",
+  "source_url": "https://github.com/THUDM/AgentBench",
+  "resolved_url": "https://github.com/THUDM/AgentBench.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/THUDM/AgentBench.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "d1e4a10db08c87075c78972e48ecc182be03e2d5",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:07+00:00",
+  "download_completed_at": "2026-12-03T08:53:09+00:00",
+  "expected_file_count": 240,
+  "downloaded_file_count": 240,
+  "expected_bytes": null,
+  "downloaded_bytes": 45144480,
+  "record_count": 240,
+  "sha256_manifest": "9a05d7be7f7882ef0494ab82dc3a173f300ce5053ea5a6360c2c71478d259b29",
+  "local_path": "/home/user/pure-data-store/evaluation/agents/agentbench/raw",
+  "repository_path": "evaluation/agents",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == d1e4a10db08c87075c78972e48ecc182be03e2d5; 240 tracked files; 240 files on disk (45144480 bytes)",
+    "2026-12-03T09:42:03+00:00 integrity: git HEAD=d1e4a10db08c87075c78972e48ecc182be03e2d5 expected=d1e4a10db08c87075c78972e48ecc182be03e2d5; working tree clean vs commit tree",
+    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:21+00:00 normalized file index: 240 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision d1e4a10db08c87075c78972e48ecc182be03e2d5 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/THUDM/AgentBench: HTTP 403"
+  ]
+}

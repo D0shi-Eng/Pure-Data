@@ -1,0 +1,43 @@
+{
+  "source_id": "evalplus",
+  "source_name": "EvalPlus",
+  "source_url": "https://github.com/evalplus/evalplus",
+  "resolved_url": "https://github.com/evalplus/evalplus.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/evalplus/evalplus.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:03+00:00",
+  "download_completed_at": "2026-12-03T08:53:05+00:00",
+  "expected_file_count": 126,
+  "downloaded_file_count": 126,
+  "expected_bytes": null,
+  "downloaded_bytes": 932466,
+  "record_count": 126,
+  "sha256_manifest": "db0958c41f64ba37f05afb5a44120600a282505729c6a480ba10ddab4ad7234e",
+  "local_path": "/home/user/pure-data-store/evaluation/coding/evalplus/raw",
+  "repository_path": "evaluation/coding",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)",
+    "2026-12-03T09:41:49+00:00 integrity: git HEAD=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e expected=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; working tree clean vs commit tree",
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:20+00:00 normalized file index: 126 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/evalplus/evalplus: HTTP 403"
+  ]
+}

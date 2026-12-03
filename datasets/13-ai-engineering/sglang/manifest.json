@@ -1,0 +1,43 @@
+{
+  "source_id": "sglang",
+  "source_name": "SGLang",
+  "source_url": "https://github.com/sgl-project/sglang",
+  "resolved_url": "https://github.com/sgl-project/sglang.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/sgl-project/sglang.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "0e2e6789b49a83004a387c22e28713e0753b43f0",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:41+00:00",
+  "download_completed_at": "2026-12-03T08:52:58+00:00",
+  "expected_file_count": 13221,
+  "downloaded_file_count": 13213,
+  "expected_bytes": null,
+  "downloaded_bytes": 186346288,
+  "record_count": 13213,
+  "sha256_manifest": "54066af01e8787efad49d83f6b99ec16b543c5d213473212eaa62951f56f1e07",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/sglang/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 0e2e6789b49a83004a387c22e28713e0753b43f0; 13221 tracked files; 13213 files on disk (186346288 bytes)",
+    "2026-12-03T09:41:11+00:00 integrity: git HEAD=0e2e6789b49a83004a387c22e28713e0753b43f0 expected=0e2e6789b49a83004a387c22e28713e0753b43f0; working tree clean vs commit tree",
+    "2026-12-03T09:41:28+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:17+00:00 normalized file index: 13213 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 0e2e6789b49a83004a387c22e28713e0753b43f0 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/sgl-project/sglang: HTTP 403"
+  ]
+}

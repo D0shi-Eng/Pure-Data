@@ -1,0 +1,43 @@
+{
+  "source_id": "valkey",
+  "source_name": "Valkey",
+  "source_url": "https://github.com/valkey-io/valkey",
+  "resolved_url": "https://github.com/valkey-io/valkey.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "BSD-3-Clause",
+  "license_url": "https://github.com/valkey-io/valkey.git#COPYING",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "864ec42c532a65c0c816b4524add8bc6d12df834",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:21+00:00",
+  "download_completed_at": "2026-12-03T08:51:23+00:00",
+  "expected_file_count": 2072,
+  "downloaded_file_count": 2072,
+  "expected_bytes": null,
+  "downloaded_bytes": 24417595,
+  "record_count": 2072,
+  "sha256_manifest": "446ca0eef5642f89cbe0799b64db81a736b00dc613ed73f1e1c645d334410b24",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/valkey/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 864ec42c532a65c0c816b4524add8bc6d12df834; 2072 tracked files; 2072 files on disk (24417595 bytes)",
+    "2026-12-03T09:34:30+00:00 integrity: git HEAD=864ec42c532a65c0c816b4524add8bc6d12df834 expected=864ec42c532a65c0c816b4524add8bc6d12df834; working tree clean vs commit tree",
+    "2026-12-03T09:34:32+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:16+00:00 normalized file index: 2072 files, 1 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence BSD-3-Clause identified from local file COPYING at revision 864ec42c532a65c0c816b4524add8bc6d12df834 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/valkey-io/valkey: HTTP 403"
+  ]
+}

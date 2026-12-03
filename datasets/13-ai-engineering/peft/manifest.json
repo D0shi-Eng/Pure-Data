@@ -1,0 +1,43 @@
+{
+  "source_id": "peft",
+  "source_name": "PEFT",
+  "source_url": "https://github.com/huggingface/peft",
+  "resolved_url": "https://github.com/huggingface/peft.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/huggingface/peft.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "7276f64b795b4b71a4b96f70b44f6b060455f4f1",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:17+00:00",
+  "download_completed_at": "2026-12-03T08:52:19+00:00",
+  "expected_file_count": 1058,
+  "downloaded_file_count": 1055,
+  "expected_bytes": null,
+  "downloaded_bytes": 26361633,
+  "record_count": 1055,
+  "sha256_manifest": "e7d0d043860a291bd004fa6c9e876697dea5bed0298aa6740fa068afd490014a",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/peft/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 7276f64b795b4b71a4b96f70b44f6b060455f4f1; 1058 tracked files; 1055 files on disk (26361633 bytes)",
+    "2026-12-03T09:40:18+00:00 integrity: git HEAD=7276f64b795b4b71a4b96f70b44f6b060455f4f1 expected=7276f64b795b4b71a4b96f70b44f6b060455f4f1; working tree clean vs commit tree",
+    "2026-12-03T09:40:19+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:08:59+00:00 normalized file index: 1055 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 7276f64b795b4b71a4b96f70b44f6b060455f4f1 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/peft: HTTP 403"
+  ]
+}

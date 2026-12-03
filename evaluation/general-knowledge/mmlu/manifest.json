@@ -1,0 +1,43 @@
+{
+  "source_id": "mmlu",
+  "source_name": "MMLU",
+  "source_url": "https://github.com/hendrycks/test",
+  "resolved_url": "https://github.com/hendrycks/test.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "MIT",
+  "license_url": "https://github.com/hendrycks/test.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "4450500f923c49f1fb1dd3d99108a0bd9717b660",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:09+00:00",
+  "download_completed_at": "2026-12-03T08:53:10+00:00",
+  "expected_file_count": 8,
+  "downloaded_file_count": 8,
+  "expected_bytes": null,
+  "downloaded_bytes": 41750,
+  "record_count": 8,
+  "sha256_manifest": "164d5f5bce6adbcc30a01a48e0feccb36df2fe2687870a1a787aa6a2b5230851",
+  "local_path": "/home/user/pure-data-store/evaluation/general-knowledge/mmlu/raw",
+  "repository_path": "evaluation/general-knowledge",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 4450500f923c49f1fb1dd3d99108a0bd9717b660; 8 tracked files; 8 files on disk (41750 bytes)",
+    "2026-12-03T09:42:04+00:00 integrity: git HEAD=4450500f923c49f1fb1dd3d99108a0bd9717b660 expected=4450500f923c49f1fb1dd3d99108a0bd9717b660; working tree clean vs commit tree",
+    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:21+00:00 normalized file index: 8 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 4450500f923c49f1fb1dd3d99108a0bd9717b660 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/hendrycks/test: HTTP 403"
+  ]
+}

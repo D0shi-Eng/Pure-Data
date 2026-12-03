@@ -1,0 +1,43 @@
+{
+  "source_id": "llvm",
+  "source_name": "LLVM",
+  "source_url": "https://github.com/llvm/llvm-project",
+  "resolved_url": "https://github.com/llvm/llvm-project.git",
+  "publisher": null,
+  "category": "08-complex-systems",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/llvm/llvm-project.git#LICENSE.TXT",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "08c4bb56749a314ddfa966f3addc5b93a2a0c965",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:32+00:00",
+  "download_completed_at": "2026-12-03T08:53:19+00:00",
+  "expected_file_count": 193212,
+  "downloaded_file_count": 193192,
+  "expected_bytes": null,
+  "downloaded_bytes": 2490399467,
+  "record_count": 193192,
+  "sha256_manifest": "2852426f05d775b520f7ceabfd7a5c07e1e6094d8baa91308166aac69c87c7db",
+  "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/llvm/raw",
+  "repository_path": "datasets/05-complex-systems",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 08c4bb56749a314ddfa966f3addc5b93a2a0c965; 193212 tracked files; 193192 files on disk (2490399467 bytes)",
+    "2026-12-03T09:35:26+00:00 integrity: git HEAD=08c4bb56749a314ddfa966f3addc5b93a2a0c965 expected=08c4bb56749a314ddfa966f3addc5b93a2a0c965; working tree clean vs commit tree",
+    "2026-12-03T09:37:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:10:00+00:00 normalized file index: 193192 files, 30 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE.TXT at revision 08c4bb56749a314ddfa966f3addc5b93a2a0c965 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/llvm/llvm-project: HTTP 403"
+  ]
+}

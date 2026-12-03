@@ -1,0 +1,43 @@
+{
+  "source_id": "mcp-python-sdk",
+  "source_name": "MCP Python SDK",
+  "source_url": "https://github.com/modelcontextprotocol/python-sdk",
+  "resolved_url": "https://github.com/modelcontextprotocol/python-sdk.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/modelcontextprotocol/python-sdk.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "77001c96f9507be0f4d009b83210a384a5e08bda",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:02+00:00",
+  "download_completed_at": "2026-12-03T08:51:05+00:00",
+  "expected_file_count": 1726,
+  "downloaded_file_count": 1726,
+  "expected_bytes": null,
+  "downloaded_bytes": 15530401,
+  "record_count": 1726,
+  "sha256_manifest": "6bc6efb564a5ecae8b9b3a96670fd9d61a7918ce4eef703ec8435534bd748141",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-python-sdk/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 77001c96f9507be0f4d009b83210a384a5e08bda; 1726 tracked files; 1726 files on disk (15530401 bytes)",
+    "2026-12-03T09:30:41+00:00 integrity: git HEAD=77001c96f9507be0f4d009b83210a384a5e08bda expected=77001c96f9507be0f4d009b83210a384a5e08bda; working tree clean vs commit tree",
+    "2026-12-03T09:30:42+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:35+00:00 normalized file index: 1726 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 77001c96f9507be0f4d009b83210a384a5e08bda (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/python-sdk: HTTP 403"
+  ]
+}

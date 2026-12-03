@@ -1,0 +1,43 @@
+{
+  "source_id": "triton",
+  "source_name": "Triton",
+  "source_url": "https://github.com/triton-lang/triton",
+  "resolved_url": "https://github.com/triton-lang/triton.git",
+  "publisher": null,
+  "category": "11-ai-ml-engineering",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "MIT",
+  "license_url": "https://github.com/triton-lang/triton.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "af075062ec977a0b08542d7a1aec5c34c958d324",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:52:45+00:00",
+  "download_completed_at": "2026-12-03T08:52:49+00:00",
+  "expected_file_count": 1838,
+  "downloaded_file_count": 1838,
+  "expected_bytes": null,
+  "downloaded_bytes": 32636501,
+  "record_count": 1838,
+  "sha256_manifest": "a2bc368d848172e291c530323d2311fc4a7db673374dc4505bd658685ad66052",
+  "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/triton/raw",
+  "repository_path": "datasets/13-ai-engineering",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == af075062ec977a0b08542d7a1aec5c34c958d324; 1838 tracked files; 1838 files on disk (32636501 bytes)",
+    "2026-12-03T09:41:31+00:00 integrity: git HEAD=af075062ec977a0b08542d7a1aec5c34c958d324 expected=af075062ec977a0b08542d7a1aec5c34c958d324; working tree clean vs commit tree",
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:16+00:00 normalized file index: 1838 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision af075062ec977a0b08542d7a1aec5c34c958d324 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/triton-lang/triton: HTTP 403"
+  ]
+}

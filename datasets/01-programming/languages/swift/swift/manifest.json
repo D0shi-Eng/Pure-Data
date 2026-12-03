@@ -1,0 +1,43 @@
+{
+  "source_id": "swift",
+  "source_name": "Swift",
+  "source_url": "https://github.com/swiftlang/swift",
+  "resolved_url": "https://github.com/swiftlang/swift.git",
+  "publisher": null,
+  "category": "03-language-documentation",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/swiftlang/swift.git#LICENSE.txt",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:49:56+00:00",
+  "download_completed_at": "2026-12-03T08:50:13+00:00",
+  "expected_file_count": 34824,
+  "downloaded_file_count": 34810,
+  "expected_bytes": null,
+  "downloaded_bytes": 221593728,
+  "record_count": 34810,
+  "sha256_manifest": "829d205bddf42c6e20ed3ebec31fcbbe24d54747474987c98ad2fe2de41cda85",
+  "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/swift/swift/raw",
+  "repository_path": "datasets/01-programming/languages/swift",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a; 34824 tracked files; 34810 files on disk (221593728 bytes)",
+    "2026-12-03T09:28:25+00:00 integrity: git HEAD=62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a expected=62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a; working tree clean vs commit tree",
+    "2026-12-03T09:28:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:06:28+00:00 normalized file index: 34810 files, 5 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE.txt at revision 62bfe6e7f84e41ee1b2824a6e38b2057997fbf1a (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/swiftlang/swift: HTTP 403"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "mcp-rust-sdk",
+  "source_name": "MCP Rust SDK",
+  "source_url": "https://github.com/modelcontextprotocol/rust-sdk",
+  "resolved_url": "https://github.com/modelcontextprotocol/rust-sdk.git",
+  "publisher": null,
+  "category": "07-mcp-tool-calling",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "training",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/modelcontextprotocol/rust-sdk.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "043f22d3df9ba9c17efc745e05541c6e693e3611",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:51:06+00:00",
+  "download_completed_at": "2026-12-03T08:51:07+00:00",
+  "expected_file_count": 322,
+  "downloaded_file_count": 320,
+  "expected_bytes": null,
+  "downloaded_bytes": 4835803,
+  "record_count": 320,
+  "sha256_manifest": "c4107c223f92646e282c57e90e5cc2e8eca1e692a4daecc057e2bbc004cec445",
+  "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-rust-sdk/raw",
+  "repository_path": "datasets/07-mcp",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": false,
+  "verification_evidence": [
+    "git checkout HEAD == 043f22d3df9ba9c17efc745e05541c6e693e3611; 322 tracked files; 320 files on disk (4835803 bytes)",
+    "2026-12-03T09:30:44+00:00 integrity: git HEAD=043f22d3df9ba9c17efc745e05541c6e693e3611 expected=043f22d3df9ba9c17efc745e05541c6e693e3611; working tree clean vs commit tree",
+    "2026-12-03T09:30:45+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:07:36+00:00 normalized file index: 320 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision 043f22d3df9ba9c17efc745e05541c6e693e3611 (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/rust-sdk: HTTP 403"
+  ]
+}

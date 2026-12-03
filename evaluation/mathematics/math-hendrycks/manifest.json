@@ -1,0 +1,43 @@
+{
+  "source_id": "math-hendrycks",
+  "source_name": "MATH",
+  "source_url": "https://github.com/hendrycks/math",
+  "resolved_url": "https://github.com/hendrycks/math.git",
+  "publisher": null,
+  "category": "13-evaluation-benchmarks",
+  "subcategory": null,
+  "source_type": "git-repository",
+  "provenance_type": "human-authored",
+  "role": "evaluation",
+  "license": "MIT",
+  "license_url": "https://github.com/hendrycks/math.git#LICENSE",
+  "redistribution_allowed": true,
+  "training_use_allowed": true,
+  "revision": "985bdc1696e88e8643f081a0ff4719da39f2ae2a",
+  "snapshot_date": "2026-12-03",
+  "download_started_at": "2026-12-03T08:53:12+00:00",
+  "download_completed_at": "2026-12-03T08:53:17+00:00",
+  "expected_file_count": 37,
+  "downloaded_file_count": 37,
+  "expected_bytes": null,
+  "downloaded_bytes": 193424489,
+  "record_count": 37,
+  "sha256_manifest": "bd7176c9414df0fd4cd18c45416d21f49329e058729de0ae69b993a6a5dd7713",
+  "local_path": "/home/user/pure-data-store/evaluation/mathematics/math-hendrycks/raw",
+  "repository_path": "evaluation/mathematics",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "publication_status": "TIER2_LOCAL_ONLY",
+  "contains_synthetic_data": null,
+  "contains_evaluation_data": true,
+  "verification_evidence": [
+    "git checkout HEAD == 985bdc1696e88e8643f081a0ff4719da39f2ae2a; 37 tracked files; 37 files on disk (193424489 bytes)",
+    "2026-12-03T09:42:08+00:00 integrity: git HEAD=985bdc1696e88e8643f081a0ff4719da39f2ae2a expected=985bdc1696e88e8643f081a0ff4719da39f2ae2a; working tree clean vs commit tree",
+    "2026-12-03T09:42:09+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)",
+    "2026-12-03T10:09:30+00:00 normalized file index: 37 files, 0 non-UTF-8 text files",
+    "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 985bdc1696e88e8643f081a0ff4719da39f2ae2a (publisher API unavailable)"
+  ],
+  "known_limitations": [
+    "GitHub metadata unavailable: https://api.github.com/repos/hendrycks/math: HTTP 403"
+  ]
+}
