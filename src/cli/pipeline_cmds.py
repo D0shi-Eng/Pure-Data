@@ -52,6 +52,8 @@ def cmd_normalize(args, s):
         stats = out.with_name("stats.json")
         if out.exists() and stats.exists() and json.loads(stats.read_text()).get("revision") == m.revision:
             continue
+        if any(j[3] == str(out) for j in jobs):
+            continue  # sources sharing one checkout (e.g. cpython/python-docs) share one index: build it once
         jobs.append((src.source_id, m.revision, str(root), str(out)))
     print(f"normalize: {len(jobs)} sources to index", flush=True)
     with ProcessPoolExecutor(max_workers=3) as ex:

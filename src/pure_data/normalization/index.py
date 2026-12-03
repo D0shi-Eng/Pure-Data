@@ -4,6 +4,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import os
 from pathlib import Path
 
 from pure_data.classification.language import classify_topic, detect_language
@@ -24,7 +25,8 @@ def build_file_index(source_id: str, revision: str | None, src_root: Path, out: 
     """Write normalized/files.jsonl.gz: one record per file with language, topic and sha256."""
     out.parent.mkdir(parents=True, exist_ok=True)
     stats = {"files": 0, "bytes": 0, "languages": {}, "topics": {}, "binary": 0, "utf8_errors": 0}
-    with gzip.open(out, "wt") as fh:
+    tmp = out.with_name(out.name + ".tmp")
+    with gzip.open(tmp, "wt") as fh:
         for p, rel in iter_tree(src_root):
             size = p.stat().st_size
             data = p.read_bytes() if size <= MAX_INDEX_FILE else None
@@ -48,6 +50,7 @@ def build_file_index(source_id: str, revision: str | None, src_root: Path, out: 
             stats["binary"] += binary
             stats["languages"][lang or "unknown"] = stats["languages"].get(lang or "unknown", 0) + 1
             stats["topics"][topic] = stats["topics"].get(topic, 0) + 1
+    os.replace(tmp, out)  # atomic: a crash or full disk never leaves a truncated index
     return stats
 
 
