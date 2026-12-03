@@ -27,7 +27,7 @@
   "repository_path": "datasets/02-software-engineering/commits",
   "download_status": "PARTIAL",
   "verification_status": "PARTIAL",
-  "publication_status": "PENDING",
+  "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [

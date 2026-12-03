@@ -22,7 +22,7 @@ from pure_data.validation.checksums import sha256_bytes, sha256_file
 SPARSE = {"ifeval": ["/instruction_following_eval/"]}
 # Permissive licences (SPDX ids) for which redistribution of the source tree is allowed with notice.
 REDISTRIBUTABLE = {"mit", "apache-2.0", "bsd-2-clause", "bsd-3-clause", "isc", "cc0-1.0", "cc-by-4.0",
-                   "cc-by-sa-4.0", "cc-by-sa-3.0", "mpl-2.0", "unlicense", "zlib", "psf-2.0", "odc-by",
+                   "cc-by-sa-4.0", "cc-by-sa-3.0", "cc-by-3.0", "mpl-2.0", "unlicense", "zlib", "psf-2.0", "odc-by",
                    "lgpl-2.1", "lgpl-3.0", "gpl-2.0", "gpl-3.0", "agpl-3.0", "epl-2.0", "bsl-1.0", "0bsd"}
 
 

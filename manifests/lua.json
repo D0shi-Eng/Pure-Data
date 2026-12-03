@@ -27,7 +27,7 @@
   "repository_path": "datasets/01-programming/languages/lua",
   "download_status": "DOWNLOADED",
   "verification_status": "VERIFIED",
-  "publication_status": "PENDING",
+  "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [

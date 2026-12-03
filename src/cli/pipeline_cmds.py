@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 from pathlib import Path
 
@@ -370,7 +371,7 @@ def cmd_report(args, s):
 
 # --------------------------------------------------------------- publish
 PUBLISHABLE_LICENSES = {"mit", "apache-2.0", "bsd-3-clause", "bsd-2-clause", "cc-by-4.0", "cc-by-sa-4.0",
-                        "cc0-1.0", "psf-2.0", "other-psf", "mpl-2.0", "cwe terms of use (mitre)", "isc",
+                        "cc0-1.0", "cc-by-3.0", "psf-2.0", "other-psf", "mpl-2.0", "cwe terms of use (mitre)", "isc",
                         "nist (us government work)"}
 
 
@@ -414,7 +415,13 @@ def cmd_publish(args, s):
         meta[rel] = (f, sid, lic)
         cands.append(Candidate(rel, f.stat().st_size, (lic or "").lower() in PUBLISHABLE_LICENSES,
                                f.name.endswith(".jsonl.gz")))
-    decisions = plan(cands, args.lfs_budget_mb * 1024 * 1024)
+    budget = args.lfs_budget_mb * 1024 * 1024
+    # Git LFS stores a second copy of every object under .git/lfs; never plan more than the disk can hold.
+    free = shutil.disk_usage(REPO_ROOT).free - (1536 << 20)
+    if free < budget:
+        print(f"LFS budget capped by free disk: {free >> 20} MB (requested {args.lfs_budget_mb} MB)")
+        budget = max(free, 0)
+    decisions = plan(cands, budget)
     lfs_paths = []
     for d in decisions:
         f, sid, lic = meta[d.rel]
@@ -425,7 +432,12 @@ def cmd_publish(args, s):
             continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         if not dest.exists() or dest.stat().st_size != d.size or dest.stat().st_mtime < f.stat().st_mtime:
-            shutil.copy2(f, dest)
+            if dest.exists():
+                dest.unlink()
+            try:
+                os.link(f, dest)  # same filesystem: no second copy on disk (LFS keeps its own in .git/lfs)
+            except OSError:
+                shutil.copy2(f, dest)
         if d.route == "lfs":
             lfs_paths.append(d.rel)
     if lfs_paths:  # exact paths, not globs: nothing else is silently routed to LFS

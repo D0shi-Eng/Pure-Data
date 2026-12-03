@@ -27,7 +27,7 @@
   "repository_path": "datasets/06-ai-agents/trajectories",
   "download_status": "PARTIAL",
   "verification_status": "PARTIAL",
-  "publication_status": "PENDING",
+  "publication_status": "TIER1_LFS",
   "contains_synthetic_data": true,
   "contains_evaluation_data": false,
   "verification_evidence": [

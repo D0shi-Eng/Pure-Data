@@ -27,7 +27,7 @@
   "repository_path": "datasets/01-programming/code-corpora",
   "download_status": "ACCESS_RESTRICTED",
   "verification_status": "ACCESS_RESTRICTED",
-  "publication_status": "PENDING",
+  "publication_status": "METADATA_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [],

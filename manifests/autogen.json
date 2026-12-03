@@ -27,7 +27,7 @@
   "repository_path": "datasets/06-ai-agents/frameworks",
   "download_status": "PARTIAL",
   "verification_status": "PARTIAL",
-  "publication_status": "PENDING",
+  "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
@@ -38,6 +38,7 @@
     "2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 8390985108cb1e3881f5f7297765758d8ad2540c (publisher API unavailable)"
   ],
   "known_limitations": [
-    "51 files are Git-LFS pointers, not content (LFS smudge skipped)."
+    "51 files are Git-LFS pointers, not content (LFS smudge skipped).",
+    "51 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected."
   ]
 }

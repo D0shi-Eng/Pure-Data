@@ -27,7 +27,7 @@
   "repository_path": "datasets/05-complex-systems",
   "download_status": "DOWNLOADED",
   "verification_status": "VERIFIED",
-  "publication_status": "PENDING",
+  "publication_status": "TIER1_GIT",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [

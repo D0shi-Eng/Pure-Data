@@ -27,7 +27,7 @@
   "repository_path": "datasets/01-programming/languages/kotlin",
   "download_status": "PARTIAL",
   "verification_status": "PARTIAL",
-  "publication_status": "PENDING",
+  "publication_status": "TIER2_LOCAL_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
@@ -37,6 +37,7 @@
     "2026-12-03T10:07:24+00:00 normalized file index: 116477 files, 3 non-UTF-8 text files"
   ],
   "known_limitations": [
-    "5 files are Git-LFS pointers, not content (LFS smudge skipped)."
+    "5 files are Git-LFS pointers, not content (LFS smudge skipped).",
+    "5 image files (png/jpg/gif) are upstream Git LFS pointers, not fetched; no text/code affected."
   ]
 }
