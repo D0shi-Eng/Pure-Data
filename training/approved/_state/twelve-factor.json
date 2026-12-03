@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:51+00:00",
+ "fingerprint": "0ffdc159fbd968f0bf76c14dfadf3e7036d6706e50c2053b028570deadfad2d3",
+ "result": {
+  "bytes": 13067,
+  "excluded": {},
+  "input_sha256": "7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3",
+  "name": "twelve-factor",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/twelve-factor.jsonl.gz",
+  "records_in": 15,
+  "records_out": 15,
+  "sha256": "5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b"
+}

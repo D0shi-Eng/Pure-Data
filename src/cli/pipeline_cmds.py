@@ -328,31 +328,46 @@ def cmd_final_report(args, s):
 
 # ------------------------------------------------------------- readiness
 def cmd_readiness(args, s):
-    """SFT / LoRA / QLoRA / knowledge-atom readiness of the exports. Does not train anything."""
-    from pure_data.validation import readiness as rd
-    root = exports_root(s)
-    res = {"generated_at": now(), "note": rd.__doc__.strip(), "sft": [], "atoms": []}
-    for f in sorted(root.rglob("*.jsonl.gz")):
-        if ".parts" in str(f) or "evaluation" in f.parts:
-            continue
-        if f.name.endswith(".chat.jsonl.gz") or "agent-trajectories" in f.parts:
-            res["sft"].append({"format": "chat", **rd.check_chat_file(f)})
-        elif f.name.endswith(".instruction.jsonl.gz"):
-            res["sft"].append({"format": "instruction", **rd.check_instruction_file(f)})
-        elif "knowledge-atoms" in f.parts:
-            res["atoms"].append(rd.check_atoms_file(f))
-    sft_ok = bool(res["sft"]) and all(x["ready"] for x in res["sft"])
-    res["gates"] = {
-        "SFT": "PASS" if sft_ok else "FAIL",
-        "LoRA": "PASS" if sft_ok else "FAIL",
-        "QLoRA": "PASS" if sft_ok else "FAIL",
-        "knowledge_atoms_schema": "PASS" if res["atoms"] and all(x["ready"] for x in res["atoms"]) else "FAIL",
-        "ANA-ECC_v0.3": "BLOCKED: no v0.3 specification available to validate against",
-        "ANA-ECC_v0.4": "BLOCKED: no v0.4 specification available to validate against",
-    }
-    out = REPO_ROOT / "reports" / "readiness.json"
-    out.write_text(json.dumps(res, indent=1))
+    """Readiness of training/approved: full schema + isolation pass, real tokenizer, real data-loader batches.
+    Does not train anything."""
+    from pure_data.training.readiness_check import run
+    res = run(Path(args.tokenizer))
+    res["generated_at"] = now()
+    if args.tokenizer_label:
+        res["tokenizer"] = args.tokenizer_label
+    (REPO_ROOT / "reports" / "readiness.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res["gates"], indent=1))
+    return 0 if all(v == "PASS" for k, v in res["gates"].items() if not k.startswith("ANA-ECC")) else 1
+
+
+def cmd_approve(args, s):
+    """Build training/approved from staging exports: licence gate, decontamination quarantine,
+    version-aware exact dedup. Incremental, checkpointed, resumable."""
+    from pure_data.training.approve import run_all
+    res = run_all(names=args.only or None, workers=args.workers)
+    out = REPO_ROOT / "reports" / "approval.json"
+    prev = json.loads(out.read_text()) if out.exists() else {"jobs": {}}
+    for r in res:
+        prev["jobs"][r.name] = r.__dict__
+    prev["generated_at"] = now()
+    out.write_text(json.dumps(prev, indent=1, sort_keys=True))
+    for r in res:
+        print(f"[{r.status:>19}] {r.name}: {r.records_in} -> {r.records_out} {r.excluded}")
+    return 0
+
+
+def cmd_decontam_review(args, s):
+    from pure_data.validation.decontam_review import review
+    r = review()
+    print(json.dumps({k: v for k, v in r.items() if k != "note"}, indent=1))
+    return 0
+
+
+def cmd_publish_repo(args, s):
+    from pure_data.publishing.repo_publish import apply, plan_repo
+    pub = plan_repo(args.lfs_total_budget_mb * 1024 * 1024)
+    apply(pub)
+    print(json.dumps({k: v for k, v in pub.items() if k != "files"}, indent=1))
     return 0
 
 
@@ -535,11 +550,17 @@ def register(sub, sel, selector):
     add("export", cmd_export, lambda sp: sp.add_argument(
         "--format", default="all", choices=["all", "jsonl", "parquet", "knowledge-atoms", "chat"]))
     add("report", cmd_report)
-    add("readiness", cmd_readiness)
+    add("readiness", cmd_readiness, lambda sp: (sp.add_argument("--tokenizer", required=True,
+                                                                help="path to a tokenizer.json (Hugging Face tokenizers)"),
+                                                sp.add_argument("--tokenizer-label", default=None)))
+    add("approve", cmd_approve, lambda sp: (sp.add_argument("--only", nargs="*"),
+                                            sp.add_argument("--workers", type=int, default=2)))
+    add("decontam-review", cmd_decontam_review)
+    add("publish-repo", cmd_publish_repo, lambda sp: sp.add_argument("--lfs-total-budget-mb", type=int, default=6144))
     add("audit", cmd_audit)
     add("licenses", cmd_licenses)
     add("final-report", cmd_final_report)
-    add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="claude/beautiful-mendel-wadiqf"),
+    add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="claude/beautiful-ritchie-43w90p"),
                                                          sp.add_argument("--repo", default="D0shi-Eng/Pure-Data")))
     add("publish", cmd_publish, lambda sp: sp.add_argument(
         "--lfs-budget-mb", type=int, default=6144,

@@ -94,9 +94,12 @@ def _parquet_rows(pattern: str) -> Iterator[tuple[str, dict]]:
 
 
 # ------------------------------------------------------------------ knowledge atoms
-def export_cwe_atoms(out: Path) -> ExportResult:
+def export_cwe_atoms(out: Path, zip_path: Path | None = None) -> ExportResult:
+    """Each atom keeps the XML attributes that qualify it: a Related_Weakness edge is qualified by its view
+    (View_ID) and ordinal, a mitigation by its id, phases and strategy. Without them, edges that differ only by
+    view would look like duplicates. Atoms whose content gained such conditions carry version=2."""
     m = load_manifest(_src("mitre-cwe"))
-    zips = sorted(_raw(m).glob("*.zip")) if _ready(m) else []
+    zips = [zip_path] if zip_path else (sorted(_raw(m).glob("*.zip")) if _ready(m) else [])
     if not zips:
         return ExportResult("cwe-atoms", str(out), 0, note="mitre-cwe not downloaded")
     with zipfile.ZipFile(zips[0]) as zf:
@@ -113,23 +116,29 @@ def export_cwe_atoms(out: Path) -> ExportResult:
         cid = f"CWE-{wk.get('ID')}"
         loc = f"{name}#Weakness[@ID={wk.get('ID')}]"
         desc = (wk.findtext("c:Description", default="", namespaces=ns) or "").strip()
-        facts = [("definition", 1, "has_name", wk.get("Name")),
-                 ("definition", 1, "has_description", desc),
-                 ("fact", 2, "has_abstraction", wk.get("Abstraction")),
-                 ("fact", 2, "has_status", wk.get("Status"))]
+        facts = [("definition", 1, "has_name", wk.get("Name"), []),
+                 ("definition", 1, "has_description", desc, []),
+                 ("fact", 2, "has_abstraction", wk.get("Abstraction"), []),
+                 ("fact", 2, "has_status", wk.get("Status"), [])]
         for rel in wk.iterfind(".//c:Related_Weakness", ns):
-            facts.append(("relation", 3, rel.get("Nature"), f"CWE-{rel.get('CWE_ID')}"))
+            cond = [f"view=CWE-{rel.get('View_ID')}"] + ([f"ordinal={rel.get('Ordinal')}"] if rel.get("Ordinal") else []) \
+                + ([f"chain=CWE-{rel.get('Chain_ID')}"] if rel.get("Chain_ID") else [])
+            facts.append(("relation", 3, rel.get("Nature"), f"CWE-{rel.get('CWE_ID')}", cond))
         for mit in wk.iterfind(".//c:Mitigation", ns):
             text = " ".join(" ".join("".join(d.itertext()).split()) for d in mit.iterfind("c:Description", ns))
             if text:
-                facts.append(("procedure", 4, "has_mitigation", text))
-        for kt, stem, relation, value in facts:
+                cond = ([f"mitigation_id={mit.get('Mitigation_ID')}"] if mit.get("Mitigation_ID") else []) + \
+                    [f"phase={p.text.strip()}" for p in mit.iterfind("c:Phase", ns) if p.text] + \
+                    [f"strategy={x.text.strip()}" for x in mit.iterfind("c:Strategy", ns) if x.text] + \
+                    [f"effectiveness={x.text.strip()}" for x in mit.iterfind("c:Effectiveness", ns) if x.text]
+                facts.append(("procedure", 4, "has_mitigation", text, cond))
+        for kt, stem, relation, value, cond in facts:
             if not value:
                 continue
             a = Atom(alloc.next(stem), "cybersecurity", "cwe", f"stem-{stem:02d}", kt, cid, relation, value,
                      m.source_id, m.resolved_url or m.source_url, m.revision, "CWE Terms of Use (MITRE)", loc,
-                     "official-structured", verification=Verification(True, False, None, ev),
-                     confidence=None, status="active").seal()
+                     "official-structured", conditions=cond, verification=Verification(True, False, None, ev),
+                     confidence=None, version=2 if cond else 1, status="active").seal()
             d = a.to_dict()
             assert not validate_atom(d), validate_atom(d)
             w.write(d)

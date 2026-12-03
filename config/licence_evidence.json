@@ -1,0 +1,152 @@
+{
+ "generated": "2026-12-03",
+ "policy": "Only verdict PROVEN may enter training/approved or be published; UNPROVEN data is quarantined (raw kept).",
+ "sources": {
+  "commitpackft": {
+   "verdict": "PROVEN",
+   "license": "mit",
+   "evidence": "Hugging Face API cardData.license = 'mit' for datasets/bigcode/commitpackft at sha fc56fe33c030c6daa414c2b112c932b8eed085e6 (checked 2026-12-03)",
+   "url": "https://huggingface.co/datasets/bigcode/commitpackft",
+   "note": "each record also carries provenance.row_license from the upstream row"
+  },
+  "nvidia-open-swe-traces": {
+   "verdict": "PROVEN",
+   "license": "cc-by-4.0",
+   "evidence": "Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nvidia/Open-SWE-Traces at sha 4fa4c2ae9afc6b397bc50391d43450c79993c138 (checked 2026-12-03)",
+   "url": "https://huggingface.co/datasets/nvidia/Open-SWE-Traces",
+   "attribution": "NVIDIA, Open-SWE-Traces, CC BY 4.0"
+  },
+  "nvidia-swe-hero": {
+   "verdict": "PROVEN",
+   "license": "cc-by-4.0",
+   "evidence": "Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nvidia/SWE-Hero-openhands-trajectories at sha 150bc119e52c647216fce285fd801f16b6fd745b (checked 2026-12-03)",
+   "url": "https://huggingface.co/datasets/nvidia/SWE-Hero-openhands-trajectories",
+   "attribution": "NVIDIA, SWE-Hero OpenHands trajectories, CC BY 4.0"
+  },
+  "nebius-swe-rebench-traj": {
+   "verdict": "PROVEN",
+   "license": "cc-by-4.0",
+   "evidence": "Hugging Face API cardData.license = 'cc-by-4.0' for datasets/nebius/SWE-rebench-openhands-trajectories at sha 35455389ab51bf5e2306bfd436ef72d0f98bf882 (checked 2026-12-03)",
+   "url": "https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories",
+   "attribution": "Nebius, SWE-rebench OpenHands trajectories, CC BY 4.0"
+  },
+  "swe-gym-openhands-sft": {
+   "verdict": "PROVEN",
+   "license": "mit",
+   "evidence": "Hugging Face API cardData.license = 'mit' for datasets/SWE-Gym/OpenHands-SFT-Trajectories at sha 4aaa5a4a4b5861f4799d2336908760c190ac3b17 (checked 2026-12-03)",
+   "url": "https://huggingface.co/datasets/SWE-Gym/OpenHands-SFT-Trajectories"
+  },
+  "swe-gym": {
+   "verdict": "PROVEN",
+   "license": "mit",
+   "evidence": "manifest licence 'mit' recorded from the dataset card at the pinned revision"
+  },
+  "mitre-cwe": {
+   "verdict": "PROVEN",
+   "license": "CWE Terms of Use (MITRE)",
+   "url": "https://cwe.mitre.org/about/termsofuse.html",
+   "evidence": "Fetched 2026-12-03: 'The MITRE Corporation hereby grants you a non-exclusive, royalty-free license to use CWE for research, development, and commercial purposes. Any copy you make for such purposes is authorized on the condition that you reproduce MITRE's copyright designation and this license in any such copy.'",
+   "obligation": "reproduce MITRE copyright designation and the CWE Terms of Use in every copy (see ana-ecc/NOTICE-CWE.md)"
+  },
+  "ifeval": {
+   "verdict": "PROVEN",
+   "license": "Apache-2.0",
+   "url": "https://raw.githubusercontent.com/google-research/google-research/d1d2e9096da38ad36aab507a1e6ed249c61773c7/LICENSE",
+   "evidence": "Repository root LICENSE at the pinned revision d1d2e909 is the Apache License 2.0 (fetched 2026-12-03); instruction_following_eval/ has no own LICENSE (HTTP 404), so the repository licence applies"
+  },
+  "nist-codata": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "physics.nist.gov/cuu/Constants links its terms to www.nist.gov/pml/database-disclaimer; www.nist.gov is blocked by this session's egress policy (2026-12-03). NIST Standard Reference Data can be protected under the Standard Reference Data Act (15 U.S.C. 290e), so 'US Government work' is not assumed.",
+   "owner_action": "Open https://www.nist.gov/pml/database-disclaimer and https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications; if CODATA values (SRD 121) are stated to be freely reusable, set verdict PROVEN here and run `pure-data approve`."
+  },
+  "mcp-registry": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "Registry entries describe third-party servers; the API returns no licence per entry and no licence for the listing as a whole.",
+   "owner_action": "Resolve each entry's repository licence (e.g. GitHub license API) and record it per record before approval."
+  },
+  "swe-gym-raw": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03)"
+  },
+  "swe-gym-sampled": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03)"
+  },
+  "swe-gym-verifier": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "HF API cardData.license = null, no licence tag, README has no licence/copyright mention (checked 2026-12-03)"
+  },
+  "swe-bench-verified": {
+   "verdict": "UNPROVEN",
+   "license": null,
+   "evidence": "HF API cardData.license = null, README has no licence mention (checked 2026-12-03); used only as a local decontamination reference, never published"
+  },
+  "cpython": {
+   "verdict": "PROVEN",
+   "license": "PSF-2.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence PSF-2.0 identified from local file LICENSE at revision 18be993e07281707b549c9e933700b6931d77d59 (publisher API unavailable)"
+  },
+  "google-eng-practices": {
+   "verdict": "PROVEN",
+   "license": "CC-BY-3.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence CC-BY-3.0 identified from local file LICENSE at revision 3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c (publisher API unavailable)"
+  },
+  "google-styleguide": {
+   "verdict": "PROVEN",
+   "license": "CC-BY-3.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence CC-BY-3.0 identified from local file LICENSE at revision 8d6165bd9ae44050c99c5f093d51d8e4a29491a1 (publisher API unavailable)"
+  },
+  "mcp-spec": {
+   "verdict": "PROVEN",
+   "license": "Apache-2.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b (publisher API unavailable)"
+  },
+  "opentelemetry-docs": {
+   "verdict": "PROVEN",
+   "license": "CC-BY-4.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence CC-BY-4.0 identified from local file LICENSE at revision 9cbfc975ad96803e66c7e29553441819c255cd38 (publisher API unavailable)"
+  },
+  "owasp-asvs": {
+   "verdict": "PROVEN",
+   "license": "CC-BY-SA-4.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file LICENSE.md at revision 621f8e2cce5c2eabaf626d4f3608585938fa1831 (publisher API unavailable)"
+  },
+  "owasp-cheatsheets": {
+   "verdict": "PROVEN",
+   "license": "CC-BY-SA-4.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence CC-BY-SA-4.0 identified from local file LICENSE.md at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe (publisher API unavailable)"
+  },
+  "rust-book": {
+   "verdict": "PROVEN",
+   "license": "Apache-2.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file COPYRIGHT at revision c976903459e37407cfa6964530ea3469957b3549 (publisher API unavailable)"
+  },
+  "rust-reference": {
+   "verdict": "PROVEN",
+   "license": "Apache-2.0",
+   "evidence": "2026-12-03T15:22:44+00:00 licence Apache-2.0 identified from local file LICENSE-APACHE at revision c4b085f522ff985974ce663697f9b2049bb93891 (publisher API unavailable)"
+  },
+  "twelve-factor": {
+   "verdict": "PROVEN",
+   "license": "MIT",
+   "evidence": "2026-12-03T15:22:44+00:00 licence MIT identified from local file LICENSE at revision 5d2c4da9b8886d5284000c273fac40cacc4f31a1 (publisher API unavailable)"
+  },
+  "humaneval": {
+   "verdict": "PROVEN",
+   "license": "MIT",
+   "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/LICENSE",
+   "evidence": "LICENSE at the pinned revision b9453e8 is the MIT License (fetched 2026-12-03). Evaluation only: never in training/approved."
+  },
+  "gsm8k": {
+   "verdict": "PROVEN",
+   "license": "MIT",
+   "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE",
+   "evidence": "LICENSE at the pinned revision 3101c7d is the MIT License (fetched 2026-12-03). Evaluation only: never in training/approved."
+  }
+ }
+}

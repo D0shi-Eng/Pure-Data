@@ -1,0 +1,21 @@
+{
+ "built_at": "2026-12-03T21:11:04+00:00",
+ "fingerprint": "e2fb27eb83cb8542c3c05bf2c1805944c56cdbcfc1ac3950e5cf7dd7faf8c3da",
+ "result": {
+  "bytes": 322983149,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 29,
+   "EXACT_DUPLICATE_SAME_VERSION": 15259
+  },
+  "input_sha256": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
+  "name": "commitpackft-instruction",
+  "note": "instruction/input/response view",
+  "out": "training/approved/sft/commitpackft.instruction.jsonl.gz",
+  "records_in": 701788,
+  "records_out": 686500,
+  "sha256": "804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a",
+  "status": "BUILT",
+  "task": "sft"
+ },
+ "sha256": "804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a"
+}

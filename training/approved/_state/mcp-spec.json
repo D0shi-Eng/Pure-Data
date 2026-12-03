@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "7e55cae4ff8c2cb6934940dc917b83e1241608c6b59186e7ea549902c096da75",
+ "result": {
+  "bytes": 1710322,
+  "excluded": {},
+  "input_sha256": "f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d",
+  "name": "mcp-spec",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/mcp-spec.jsonl.gz",
+  "records_in": 367,
+  "records_out": 367,
+  "sha256": "f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639"
+}

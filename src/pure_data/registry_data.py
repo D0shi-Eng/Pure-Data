@@ -137,7 +137,9 @@ SOURCES: list[Source] = [
     _gh("php-doc-en", "PHP doc-en", "https://github.com/php/doc-en", C03, f"{LANG}/php"),
     _web("ruby-docs", "Ruby documentation", "https://www.ruby-lang.org/en/documentation/", C03, f"{LANG}/ruby", locator="ruby/ruby"),
     _gh("ruby", "Ruby", "https://github.com/ruby/ruby", C03, f"{LANG}/ruby"),
-    _web("lua-docs", "Lua documentation", "https://www.lua.org/docs.html", C03, f"{LANG}/lua"),
+    _web("lua-docs", "Lua documentation", "https://www.lua.org/docs.html", C03, f"{LANG}/lua", locator="lua/lua",
+         notes=["www.lua.org is blocked by the session egress policy; the reference manual source (manual/manual.of) "
+                "is taken from the Lua team's official repository mirror github.com/lua/lua."]),
     _gh("lua", "Lua", "https://github.com/lua/lua", C03, f"{LANG}/lua"),
     _web("dart-docs", "Dart guides", "https://dart.dev/guides", C03, f"{LANG}/dart", locator="dart-lang/site-www"),
     _gh("dart-sdk", "Dart SDK", "https://github.com/dart-lang/sdk", C03, f"{LANG}/dart"),
@@ -262,8 +264,11 @@ SOURCES: list[Source] = [
         ("sympy", "SymPy", "https://github.com/sympy/sympy", "datasets/10-mathematics"),
         ("z3", "Z3", "https://github.com/Z3Prover/z3", "datasets/11-logic-reasoning"),
     ]],
-    Source("isabelle-afp", "Isabelle Archive of Formal Proofs", "https://www.isa-afp.org/", HTTP, C10, "datasets/11-logic-reasoning", "training",
-           "https://www.isa-afp.org/release/afp-current.tar.gz", None, "machine-verified", "current AFP release tarball", []),
+    Source("isabelle-afp", "Isabelle Archive of Formal Proofs", "https://www.isa-afp.org/", GIT, C10, "datasets/11-logic-reasoning", "training",
+           "isabelle-prover/mirror-afp-devel", None, "machine-verified",
+           "AFP development repository at pinned commit (official isabelle-prover mirror, shallow clone)",
+           ["www.isa-afp.org is blocked by the session egress policy; the official isabelle-prover GitHub mirror of "
+            "the AFP repository is used. Licences are per entry (BSD-3-Clause or LGPL-2.1, see each entry's ROOT/LICENSE)."]),
     _hf("proof-pile", "Proof Pile", "https://huggingface.co/datasets/hoskinson-center/proof-pile", C10, "datasets/10-mathematics"),
     _hf("numinamath-1.5", "NuminaMath 1.5", "https://huggingface.co/datasets/project-numina/NuminaMath-1.5", C10, "datasets/10-mathematics", prov="mixed"),
     _hf("numinamath-lean", "NuminaMath LEAN", "https://huggingface.co/datasets/AI-MO/NuminaMath-LEAN", C10, "datasets/10-mathematics", prov="mixed"),
@@ -290,8 +295,9 @@ SOURCES: list[Source] = [
     Source("onnxruntime", "ONNX Runtime", "https://github.com/microsoft/onnxruntime", ARCHIVE, C11, "datasets/13-ai-engineering",
            "training", "https://pypi.org/pypi/onnxruntime/json", None, "human-authored",
            "official PyPI release (wheel; sha256 from PyPI)",
-           ["GitHub repo/releases/codeload refused for this session's GitHub scope; PyPI is the official alternative "
-            "distribution channel. A wheel holds the Python API sources plus compiled libraries, not the full C++ tree."]),
+           ["The session's anonymous git lane refuses github.com/microsoft/onnxruntime (git asks for credentials, "
+            "2026-12-03) and api.github.com returns 403; PyPI is the official alternative distribution channel. "
+            "A wheel holds the Python API sources plus compiled libraries, not the full C++ tree."]),
     _web("nvidia-cuda-docs", "NVIDIA CUDA docs", "https://docs.nvidia.com/cuda/", C11, "datasets/13-ai-engineering", notes=["NVIDIA copyright; not redistributable."]),
     _web("hf-learn", "Hugging Face Learn", "https://huggingface.co/learn", C11, "datasets/13-ai-engineering", locator="huggingface/course"),
     _gh("hf-course", "Hugging Face course (source of HF Learn)", "https://github.com/huggingface/course", C11, "datasets/13-ai-engineering"),
@@ -317,7 +323,10 @@ SOURCES: list[Source] = [
     _web("nasa-open-data", "NASA Open Data", "https://data.nasa.gov/", C12, "datasets/15-scientific-knowledge", notes=["Catalogue of thousands of datasets with individual terms."]),
     Source("nasa-ntrs", "NASA Technical Reports Server", "https://ntrs.nasa.gov/", API, C12, "datasets/15-scientific-knowledge", "training",
            "https://ntrs.nasa.gov/api/citations/search", "technical-reports", "human-authored", "pinned API query", []),
-    _web("cern-open-data", "CERN Open Data", "https://opendata.cern.ch/", C12, "datasets/15-scientific-knowledge", notes=["Petabyte-scale; CC0 for most records."]),
+    _web("cern-open-data", "CERN Open Data", "https://opendata.cern.ch/", C12, "datasets/15-scientific-knowledge",
+         locator="cernopendata/opendata.cern.ch",
+         notes=["Petabyte-scale; CC0 for most records.", "opendata.cern.ch is blocked by the session egress policy; "
+                "the portal's official source repository (record metadata fixtures) is used instead."]),
     _web("openstax", "OpenStax", "https://openstax.org/subjects", C12, "datasets/15-scientific-knowledge", notes=["CC BY 4.0 textbooks."]),
     Source("project-gutenberg", "Project Gutenberg", "https://www.gutenberg.org/", ARCHIVE, C12, "datasets/16-general-knowledge", "training",
            "https://www.gutenberg.org/cache/epub/feeds/", "books", "human-authored", "catalogue + mirrored texts", ["Public domain in US; trademark licence on headers."]),

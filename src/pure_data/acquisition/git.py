@@ -63,4 +63,6 @@ def lfs_pointer_count(dest: Path) -> int:
 
 def tracked_files(dest: Path) -> list[str]:
     """Tracked paths materialised in the work tree (skip-worktree entries of a sparse checkout excluded)."""
-    return [line[2:] for line in _run(["ls-files", "-t"], cwd=dest).splitlines() if not line.startswith("S ")]
+    # -z: without it git C-quotes non-ASCII paths ("accented\343...") and such quoted paths never exist on disk,
+    # which made checkouts with Unicode file names look incomplete.
+    return [e[2:] for e in _run(["ls-files", "-z", "-t"], cwd=dest).split("\0") if e and not e.startswith("S ")]

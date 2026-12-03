@@ -26,7 +26,7 @@
   "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/azure-architecture-center/raw",
   "repository_path": "datasets/04-clean-architecture",
   "download_status": "ACCESS_RESTRICTED",
-  "verification_status": "FAILED",
+  "verification_status": "ACCESS_RESTRICTED",
   "publication_status": "METADATA_ONLY",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
@@ -38,6 +38,7 @@
     "2026-12-03T08:55:15+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
     "2026-12-03T09:49:35+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
     "2026-12-03T10:02:53+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
-    "2026-12-03T10:03:00+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+    "2026-12-03T10:03:00+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+    "2026-12-03T21:20:53+00:00: root cause re-checked: `git ls-remote https://github.com/MicrosoftDocs/architecture-center` asks for credentials, i.e. the repository is not publicly readable any more (private, renamed or removed). No other official copy is published; the rendered site learn.microsoft.com is under Microsoft terms of use. Remains ACCESS_RESTRICTED."
   ]
 }

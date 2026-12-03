@@ -1,0 +1,66 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SFT instruction record",
+ "type": "object",
+ "required": [
+  "id",
+  "format",
+  "instruction",
+  "input",
+  "response",
+  "provenance"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "format": {
+   "const": "instruction"
+  },
+  "instruction": {
+   "type": "string",
+   "minLength": 1
+  },
+  "input": {
+   "type": "object",
+   "required": [
+    "code"
+   ]
+  },
+  "response": {
+   "type": "string"
+  },
+  "provenance": {
+   "type": "object",
+   "required": [
+    "source_id",
+    "license"
+   ],
+   "properties": {
+    "source_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "license": {
+     "type": "string",
+     "minLength": 1
+    },
+    "revision": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "location": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "provenance_type": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

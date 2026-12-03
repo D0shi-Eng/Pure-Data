@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Counterfactual record (synthetic)",
+ "type": "object",
+ "required": [
+  "id",
+  "kind",
+  "synthetic",
+  "claim",
+  "label",
+  "correct_value",
+  "verifiable_against",
+  "provenance"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "kind": {
+   "const": "counterfactual"
+  },
+  "synthetic": {
+   "const": true
+  },
+  "claim": {
+   "type": "string",
+   "minLength": 1
+  },
+  "label": {
+   "const": false
+  },
+  "verifiable_against": {
+   "type": "string"
+  },
+  "provenance": {
+   "allOf": [
+    {
+     "type": "object",
+     "required": [
+      "source_id",
+      "license"
+     ],
+     "properties": {
+      "source_id": {
+       "type": "string",
+       "minLength": 1
+      },
+      "license": {
+       "type": "string",
+       "minLength": 1
+      },
+      "revision": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "location": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "provenance_type": {
+       "type": "string"
+      }
+     }
+    },
+    {
+     "properties": {
+      "provenance_type": {
+       "const": "machine-generated"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

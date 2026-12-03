@@ -1,127 +1,498 @@
 {
- "generated_at": "2026-12-03T15:17:51+00:00",
- "note": "Training-readiness checks (no training is run).\n\nSFT / LoRA / QLoRA consume the same supervised data; LoRA and QLoRA differ only in which weights are\ntrained and in quantisation, so their data gate is the SFT gate plus sequence-length budgets typical of\nadapter fine-tuning (2k/4k/8k tokens). Token counts are ESTIMATES (chars / 4) because no tokenizer\nmodel is downloaded; the report labels them as such.",
- "sft": [
+ "tokenizer": "Qwen/Qwen2.5-0.5B-Instruct tokenizer.json @ 7ae557604adf67be50417f59c2c2f167def9a775 (apache-2.0)",
+ "note": "Readiness of the approved training sets \u2014 checked, not assumed. No model is trained.",
+ "files": [
   {
-   "format": "chat",
-   "file": "nebius-swe-rebench-traj.jsonl.gz",
-   "checked": 20000,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 62860,
-   "est_tokens_p95": 97780,
-   "fits_2048": 0.0,
-   "fits_4096": 0.0,
-   "fits_8192": 0.0,
-   "ready": true
-  },
-  {
-   "format": "chat",
-   "file": "nvidia-open-swe-traces.jsonl.gz",
-   "checked": 20000,
-   "invalid": 18,
-   "errors": {
-    "empty content": 18
+   "file": "training/approved/agent/nvidia-swe-hero.jsonl.gz",
+   "format": "agent",
+   "records": 33860,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 678,
+   "tokens_p50_p90_p99_max": [
+    47116,
+    70749,
+    101423,
+    179579
+   ],
+   "share_longer_than": {
+    "2048": 1.0,
+    "4096": 1.0,
+    "8192": 1.0,
+    "32768": 0.8864
    },
-   "est_tokens_p50": 52445,
-   "est_tokens_p95": 148661,
-   "fits_2048": 0.0001,
-   "fits_4096": 0.0001,
-   "fits_8192": 0.0051,
+   "min_supervised_tokens_in_sample": 5732,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
    "ready": true
   },
   {
+   "file": "training/approved/agent/swe-gym-openhands-sft.jsonl.gz",
+   "format": "agent",
+   "records": 483,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 10,
+   "tokens_p50_p90_p99_max": [
+    15979,
+    25183,
+    62776,
+    66954
+   ],
+   "share_longer_than": {
+    "2048": 1.0,
+    "4096": 0.9,
+    "8192": 0.9,
+    "32768": 0.1
+   },
+   "min_supervised_tokens_in_sample": 963,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz",
+   "format": "counterfactual",
+   "records": 984,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 20,
+   "tokens_p50_p90_p99_max": [
+    42,
+    46,
+    49,
+    49
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 11,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "format": "atom",
+   "records": 7308,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 147,
+   "tokens_p50_p90_p99_max": [
+    26,
+    58,
+    205,
+    232
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 4,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/cpython.jsonl.gz",
+   "format": "document",
+   "records": 548,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 11,
+   "tokens_p50_p90_p99_max": [
+    2882,
+    5958,
+    52375,
+    57533
+   ],
+   "share_longer_than": {
+    "2048": 0.5455,
+    "4096": 0.2727,
+    "8192": 0.0909,
+    "32768": 0.0909
+   },
+   "min_supervised_tokens_in_sample": 85,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/google-eng-practices.jsonl.gz",
+   "format": "document",
+   "records": 14,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 1,
+   "tokens_p50_p90_p99_max": [
+    349,
+    349,
+    349,
+    349
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 349,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 1,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/google-styleguide.jsonl.gz",
+   "format": "document",
+   "records": 22,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 1,
+   "tokens_p50_p90_p99_max": [
+    626,
+    626,
+    626,
+    626
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 626,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 2,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/mcp-spec.jsonl.gz",
+   "format": "document",
+   "records": 367,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 8,
+   "tokens_p50_p90_p99_max": [
+    2017,
+    4786,
+    9679,
+    10223
+   ],
+   "share_longer_than": {
+    "2048": 0.375,
+    "4096": 0.125,
+    "8192": 0.125,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 595,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/opentelemetry-docs.jsonl.gz",
+   "format": "document",
+   "records": 20,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 1,
+   "tokens_p50_p90_p99_max": [
+    65,
+    65,
+    65,
+    65
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 65,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 2,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-asvs.jsonl.gz",
+   "format": "document",
+   "records": 27,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 1,
+   "tokens_p50_p90_p99_max": [
+    519,
+    519,
+    519,
+    519
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 519,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 3,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/owasp-cheatsheets.jsonl.gz",
+   "format": "document",
+   "records": 141,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 3,
+   "tokens_p50_p90_p99_max": [
+    1635,
+    4963,
+    5711,
+    5795
+   ],
+   "share_longer_than": {
+    "2048": 0.3333,
+    "4096": 0.3333,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 923,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-book.jsonl.gz",
+   "format": "document",
+   "records": 111,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 3,
+   "tokens_p50_p90_p99_max": [
+    2377,
+    5773,
+    6537,
+    6622
+   ],
+   "share_longer_than": {
+    "2048": 0.6667,
+    "4096": 0.3333,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 444,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/rust-reference.jsonl.gz",
+   "format": "document",
+   "records": 116,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 3,
+   "tokens_p50_p90_p99_max": [
+    1380,
+    6836,
+    8063,
+    8200
+   ],
+   "share_longer_than": {
+    "2048": 0.3333,
+    "4096": 0.3333,
+    "8192": 0.3333,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 362,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/pretraining/twelve-factor.jsonl.gz",
+   "format": "document",
+   "records": 15,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 1,
+   "tokens_p50_p90_p99_max": [
+    463,
+    463,
+    463,
+    463
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 463,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 1,
+   "batch_size": 8,
+   "loader_error": null,
+   "ready": true
+  },
+  {
+   "file": "training/approved/sft/commitpackft.chat.jsonl.gz",
    "format": "chat",
-   "file": "nvidia-swe-hero.jsonl.gz",
-   "checked": 20000,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 51194,
-   "est_tokens_p95": 83886,
-   "fits_2048": 0.0,
-   "fits_4096": 0.0,
-   "fits_8192": 0.0,
+   "records": 686500,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 2000,
+   "tokens_p50_p90_p99_max": [
+    421,
+    687,
+    801,
+    927
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 13,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
    "ready": true
   },
   {
-   "format": "chat",
-   "file": "swe-gym-openhands-sft.jsonl.gz",
-   "checked": 490,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 14414,
-   "est_tokens_p95": 37032,
-   "fits_2048": 0.0,
-   "fits_4096": 0.0122,
-   "fits_8192": 0.1163,
-   "ready": true
-  },
-  {
-   "format": "chat",
-   "file": "swe-gym-sampled.jsonl.gz",
-   "checked": 6050,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 11765,
-   "est_tokens_p95": 47909,
-   "fits_2048": 0.2987,
-   "fits_4096": 0.361,
-   "fits_8192": 0.4159,
-   "ready": true
-  },
-  {
-   "format": "chat",
-   "file": "swe-gym-verifier.jsonl.gz",
-   "checked": 5268,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 18341,
-   "est_tokens_p95": 31054,
-   "fits_2048": 0.0,
-   "fits_4096": 0.0801,
-   "fits_8192": 0.1315,
-   "ready": true
-  },
-  {
-   "format": "chat",
-   "file": "commitpackft.chat.jsonl.gz",
-   "checked": 20000,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 438,
-   "est_tokens_p95": 753,
-   "fits_2048": 1.0,
-   "fits_4096": 1.0,
-   "fits_8192": 1.0,
-   "ready": true
-  },
-  {
+   "file": "training/approved/sft/commitpackft.instruction.jsonl.gz",
    "format": "instruction",
-   "file": "commitpackft.instruction.jsonl.gz",
-   "checked": 20000,
-   "invalid": 0,
-   "errors": {},
-   "est_tokens_p50": 415,
-   "est_tokens_p95": 724,
-   "fits_2048": 1.0,
-   "fits_4096": 1.0,
-   "fits_8192": 1.0,
-   "ready": true
-  }
- ],
- "atoms": [
-  {
-   "file": "codata.atoms.jsonl.gz",
-   "checked": 355,
-   "invalid": 0,
-   "errors": {},
+   "records": 686500,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 2000,
+   "tokens_p50_p90_p99_max": [
+    419,
+    685,
+    799,
+    925
+   ],
+   "share_longer_than": {
+    "2048": 0.0,
+    "4096": 0.0,
+    "8192": 0.0,
+    "32768": 0.0
+   },
+   "min_supervised_tokens_in_sample": 13,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
    "ready": true
   },
   {
-   "file": "cwe.atoms.jsonl.gz",
-   "checked": 7309,
-   "invalid": 0,
-   "errors": {},
+   "file": "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz",
+   "format": "tool-calling",
+   "records": 28710,
+   "schema_errors": 0,
+   "isolation_violations": 0,
+   "records_without_licence": 0,
+   "tool_call_errors": 0,
+   "examples": [],
+   "tokenized_sample": 575,
+   "tokens_p50_p90_p99_max": [
+    33797,
+    78654,
+    131137,
+    179239
+   ],
+   "share_longer_than": {
+    "2048": 1.0,
+    "4096": 0.9965,
+    "8192": 0.9722,
+    "32768": 0.5374
+   },
+   "min_supervised_tokens_in_sample": 356,
+   "loader": "datasets.load_dataset('json', streaming=True)",
+   "batches_collated": 4,
+   "batch_size": 8,
+   "loader_error": null,
    "ready": true
   }
  ],
@@ -129,8 +500,20 @@
   "SFT": "PASS",
   "LoRA": "PASS",
   "QLoRA": "PASS",
-  "knowledge_atoms_schema": "PASS",
-  "ANA-ECC_v0.3": "BLOCKED: no v0.3 specification available to validate against",
-  "ANA-ECC_v0.4": "BLOCKED: no v0.4 specification available to validate against"
- }
+  "Counterfactual": "PASS",
+  "Tool-Calling": "PASS",
+  "Agent": "PASS",
+  "Knowledge-Atoms": "PASS",
+  "Continued-Pretraining": "PASS",
+  "ANA-ECC_v0.3": "BLOCKED: specification not available to this session (ana-ecc/spec/README.md)",
+  "ANA-ECC_v0.4": "BLOCKED: specification not available to this session (ana-ecc/spec/README.md)"
+ },
+ "generated_at": "2026-12-03T21:29:57+00:00",
+ "caveats": {
+  "training/approved/agent/nvidia-swe-hero.jsonl.gz": "88.6% of sampled records exceed 32,768 tokens (p50 47116); train with long context or split into turn windows \u2014 plain truncation drops supervised turns",
+  "training/approved/agent/swe-gym-openhands-sft.jsonl.gz": "10.0% of sampled records exceed 32,768 tokens (p50 15979); train with long context or split into turn windows \u2014 plain truncation drops supervised turns",
+  "training/approved/pretraining/cpython.jsonl.gz": "9.1% of sampled records exceed 32,768 tokens (p50 2882); train with long context or split into turn windows \u2014 plain truncation drops supervised turns",
+  "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz": "53.7% of sampled records exceed 32,768 tokens (p50 33797); train with long context or split into turn windows \u2014 plain truncation drops supervised turns"
+ },
+ "gates_note": "LoRA/QLoRA consume the SFT data unchanged; their gates equal the SFT data gate. PASS means: full-pass schema valid, isolated, licensed, tokenizable, and real batches collate. It is not a training result."
 }

@@ -45,7 +45,7 @@ Original, verifiable data — every byte traceable to its publisher, revision an
 ## 6. Repository architecture
 <p align="center"><img src="assets/architecture.svg" alt="architecture" width="90%" /></p>
 
-`src/pure_data/` (acquisition, validation, security, normalization, provenance, publishing, reporting) · `src/cli/` · `manifests/` (one per source) · `datasets/`, `evaluation/`, `training/`, `ana-ecc/` (cards + published exports) · `schemas/` · `reports/` · `tests/`.
+`src/pure_data/` (acquisition, validation, security, normalization, provenance, training, publishing, reporting) · `src/cli/` · `manifests/` (one per source) · `staging/normalized/` (normalized exports, **not for training**) · `training/approved/` (the only training data) · `training/quarantine/` (id-only ledgers of withheld records) · `evaluation/` · `ana-ecc/` · `schemas/` · `reports/` · `tests/`.
 
 ## 7. Data acquisition pipeline
 `pure-data download` → git (pinned SHA, LFS smudge off), Hugging Face (revision-pinned, per-file LFS sha256), HTTP (Range resume, `.part` files), official APIs/bulk dumps. Resumable with `pure-data resume`; parallel within configured limits.
@@ -63,10 +63,10 @@ SHA-256 per file (`checksums.sha256`), git revision + clean work tree, HF listin
 The tooling is Apache-2.0. Data keeps its own licence (see [`reports/LICENSE_REPORT.md`](reports/LICENSE_REPORT.md)); only licence-cleared exports are published.
 
 ## 12. Training-ready formats
-JSONL(.gz), Parquet, chat (`messages`), instruction/response, agent trajectories, tool-calling, knowledge atoms, counterfactual (synthetic, isolated). Readiness for SFT/LoRA/QLoRA: [`reports/readiness.json`](reports/readiness.json).
+Approved sets in `training/approved/`: `sft/` (chat + instruction), `agent/`, `tool-calling/`, `pretraining/`, `counterfactual/` (synthetic, label=false), `knowledge-atoms/`. JSONL(.gz) everywhere, Parquet for files ≤ 50 MB. LoRA and QLoRA use the SFT data unchanged (they differ in the model adapter, not in the data). Readiness was checked with a real tokenizer and real data-loader batches, no training: SFT PASS, LoRA PASS, QLoRA PASS, Counterfactual PASS, Tool-Calling PASS, Agent PASS, Knowledge-Atoms PASS, Continued-Pretraining PASS, ANA-ECC_v0.3 BLOCKED, ANA-ECC_v0.4 BLOCKED ([`reports/readiness.json`](reports/readiness.json)).
 
 ## 13. ANA-ECC compatibility
-Atoms follow ANA-ECC concepts (addressable, provenance-carrying, verification-gated). No public v0.3/v0.4 specification was available, so version-specific conformance is not claimed. See [`ana-ecc/README.md`](ana-ecc/README.md).
+**Conformance with ANA-ECC v0.3/v0.4 is not claimed.** The papers were not available to the session that prepared the data, so none of the 21 required components (DBAM, K-DNA, KDAC, AADC, routing, verification rings, KEI …) is implemented; each is `BLOCKED_NO_SPEC` in [`ana-ecc/spec/requirements.json`](ana-ecc/spec/requirements.json), with the Pure-Data field that may correspond. Steps to unblock: [`ana-ecc/spec/README.md`](ana-ecc/spec/README.md).
 
 ## 14. Knowledge atom structure
 `B<block>.C<cell>.S<stem>.A<nnnnnn>` addresses; fields per [`schemas/knowledge-atom.schema.json`](schemas/knowledge-atom.schema.json); `active` requires source verification evidence.
@@ -81,7 +81,10 @@ pure-data resume --all
 pure-data verify --all
 pure-data normalize --all && pure-data deduplicate --all && pure-data decontaminate
 pure-data export --format all             # jsonl | parquet | knowledge-atoms | chat
-pure-data status && pure-data report && pure-data publish
+pure-data approve                         # -> training/approved + training/quarantine (incremental, resumable)
+pure-data decontam-review
+pure-data readiness --tokenizer path/to/tokenizer.json
+pure-data publish-repo && pure-data final-report
 ```
 Windows: `./scripts/pure-data.ps1 doctor`. Gated Hugging Face datasets need `HF_TOKEN` in the environment.
 
@@ -92,32 +95,32 @@ Tier 1: this Git repository (tooling, manifests, licence-cleared exports; ≤50 
 Benchmarks (HumanEval, GSM8K, SWE-bench Verified, IFEval, …) are exported only under `evaluation/` and never mixed into `training/`.
 
 ## 18. Dataset contamination prevention
-Every training export is checked against every evaluation item (exact, 13-gram, MinHash). Latest: 1049 flagged of 1552075 records against 20108 eval items.
+Every training export is checked against every evaluation item (exact, 13-gram, MinHash) and against the 500 SWE-bench Verified instance ids. 1049 flag entries (1047 unique record ids) were raised against 20108 eval items; **all are withheld** from `training/approved/` (review: [`reports/decontamination/review.json`](reports/decontamination/review.json)). Raw data is untouched.
 
 ## 19. Security and privacy
 Secret scanning on raw data and exports (records with findings are dropped), safe archive extraction, no execution of third-party code. See [SECURITY.md](SECURITY.md).
 
 ## 20. Current dataset statistics
-- Sources: **189** · complete: **140** · verified: **139**
-- Downloaded: **34.0 GiB**
-- Training records (exports): **1552075** · unique: **1517232**
+- Sources: **189** · complete: **145** · verified: **145**
+- Downloaded: **35.6 GiB**
+- Approved training records: **1445726** in `training/approved/` (withheld: EVAL_OVERLAP_SUSPECTED 482, EXACT_DUPLICATE_SAME_VERSION 30519, LICENSE_UNPROVEN 355)
 
 ## 21. Download and verification status
 | Download status | Sources |
 |---|---|
-| DOWNLOADED | 140 |
-| FAILED | 24 |
-| PARTIAL | 14 |
+| DOWNLOADED | 145 |
+| FAILED | 20 |
+| PARTIAL | 13 |
 | ACCESS_RESTRICTED | 7 |
 | LICENSE_RESTRICTED | 2 |
 | STORAGE_BLOCKED | 2 |
 
 | Verification status | Sources |
 |---|---|
-| VERIFIED | 139 |
-| FAILED | 27 |
+| VERIFIED | 145 |
+| FAILED | 20 |
 | PARTIAL | 13 |
-| ACCESS_RESTRICTED | 6 |
+| ACCESS_RESTRICTED | 7 |
 | LICENSE_RESTRICTED | 2 |
 | STORAGE_BLOCKED | 2 |
 

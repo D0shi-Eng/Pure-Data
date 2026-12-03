@@ -1,0 +1,18 @@
+{
+ "built_at": "2026-12-03T21:23:50+00:00",
+ "fingerprint": "8b3198c38c7f003721ff16b39a95edeb40d40b00200b97690bcf36ee243059bb",
+ "result": {
+  "bytes": 42924,
+  "excluded": {},
+  "input_sha256": "ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247",
+  "name": "opentelemetry-docs",
+  "note": "documents for continued pre-training",
+  "out": "training/approved/pretraining/opentelemetry-docs.jsonl.gz",
+  "records_in": 20,
+  "records_out": 20,
+  "sha256": "a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672",
+  "status": "BUILT",
+  "task": "pretraining"
+ },
+ "sha256": "a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672"
+}

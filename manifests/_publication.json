@@ -1,516 +1,770 @@
 {
- "generated_at": "2026-12-03T15:27:27+00:00",
- "policy": "pure_data.publishing.policy",
- "lfs_budget_mb": 6144,
+ "generated_at": "2026-12-03T21:33:31+00:00",
+ "policy": "pure_data.publishing.repo_publish",
+ "lfs_total_budget_mb": 6144,
+ "lfs_stored_before_mb": 3448,
+ "lfs_new_mb": 2265,
  "totals_bytes": {
-  "git": 88561831,
-  "lfs": 3615930967,
-  "tier2": 10221475314
+  "git": 117949561,
+  "lfs": 5991374561,
+  "tier2": 1209685177
  },
  "files": [
   {
-   "file": "training/pretraining/twelve-factor.jsonl.gz",
-   "bytes": 13075,
+   "file": "training/approved/sft/commitpackft.chat.jsonl.gz",
+   "bytes": 238285266,
+   "route": "lfs",
+   "sha256": "a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e",
+   "source_id": "commitpackft",
+   "license": "mit",
+   "reason": "50 MB-2 GB: Git LFS within the total storage cap"
+  },
+  {
+   "file": "training/approved/sft/commitpackft.instruction.jsonl.gz",
+   "bytes": 322983149,
+   "route": "lfs",
+   "sha256": "804da19adc84bac4b05b86c9790ea84b09e5f7d416fd07ab24fa10bfb867c67a",
+   "source_id": "commitpackft",
+   "license": "mit",
+   "reason": "50 MB-2 GB: Git LFS within the total storage cap"
+  },
+  {
+   "file": "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz",
+   "bytes": 1814175179,
+   "route": "lfs",
+   "sha256": "0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6",
+   "source_id": "nvidia-open-swe-traces",
+   "license": "cc-by-4.0",
+   "reason": "50 MB-2 GB: Git LFS within the total storage cap"
+  },
+  {
+   "file": "training/approved/agent/swe-gym-openhands-sft.parquet",
+   "bytes": 5539986,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "487fbdf1f6a3e72783398bb1e020cd5086c859bf39adfe5e2674c9fca82da283",
+   "source_id": "swe-gym-openhands-sft",
+   "license": "mit",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/agent/swe-gym-openhands-sft.jsonl.gz",
+   "bytes": 6752709,
+   "route": "git",
+   "sha256": "a1cef942d6a00ac2f69ff8b997c193a1d80f2f2b686c85190313c7f9673f6f1d",
+   "source_id": "swe-gym-openhands-sft",
+   "license": "mit",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/agent/nvidia-swe-hero.jsonl.gz",
+   "bytes": 1209624813,
+   "route": "tier2",
+   "sha256": "acf4d8f8e98c012b585d3db5c863fb60cf57435cf343ed6cf7fd42a606cae697",
+   "source_id": "nvidia-swe-hero",
+   "license": "cc-by-4.0",
+   "reason": "total LFS storage cap 6144 MB would be exceeded (stored 3448 MB + new 2265 MB + 1153 MB); reproducible with `pure-data approve`"
+  },
+  {
+   "file": "training/approved/pretraining/twelve-factor.jsonl.gz",
+   "bytes": 13067,
+   "route": "git",
+   "sha256": "5f8ffa24877ee689442612193b5681a6ee72b067b63a0ada9710e28251c14c7b",
    "source_id": "twelve-factor",
    "license": "MIT",
-   "sha256": "7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/counterfactual/codata.counterfactual.jsonl.gz",
-   "bytes": 15443,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "nist-codata",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/google-eng-practices.jsonl.gz",
-   "bytes": 25918,
+   "file": "training/approved/pretraining/twelve-factor.parquet",
+   "bytes": 22666,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303",
+   "source_id": "twelve-factor",
+   "license": "MIT",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/google-eng-practices.jsonl.gz",
+   "bytes": 25903,
+   "route": "git",
+   "sha256": "df7c9c6901e8c9af8ddc194d3b64b954aaaf5027b4bd92e3be9904366641ed25",
    "source_id": "google-eng-practices",
    "license": "CC-BY-3.0",
-   "sha256": "55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz",
-   "bytes": 28741,
+   "file": "training/approved/pretraining/google-eng-practices.parquet",
+   "bytes": 36459,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "nist-codata",
-   "license": "NIST (US Government work)",
-   "sha256": "c29f7c774633ab64cedb4c214822cbc6965c8ccf4a2cf7509b5f299d4c67cac2"
+   "sha256": "3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474",
+   "source_id": "google-eng-practices",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/opentelemetry-docs.jsonl.gz",
-   "bytes": 42937,
+   "file": "training/approved/pretraining/opentelemetry-docs.jsonl.gz",
+   "bytes": 42924,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "a796e2273ab3787a6a584d1a0266239c73ff4b3d1c374fa968bbf3bf59fba672",
    "source_id": "opentelemetry-docs",
    "license": "CC-BY-4.0",
-   "sha256": "ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/opentelemetry-docs.parquet",
+   "bytes": 54386,
+   "route": "git",
+   "sha256": "f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2",
+   "source_id": "opentelemetry-docs",
+   "license": "CC-BY-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/owasp-asvs.jsonl.gz",
+   "bytes": 81522,
+   "route": "git",
+   "sha256": "f824efcc39a94085e58d57165b3171d82fa6d7c6c9083f7eb3bc00d026b6ab39",
+   "source_id": "owasp-asvs",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/owasp-asvs.parquet",
+   "bytes": 92168,
+   "route": "git",
+   "sha256": "4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8",
+   "source_id": "owasp-asvs",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/rust-reference.jsonl.gz",
+   "bytes": 320847,
+   "route": "git",
+   "sha256": "b9ad1a14fbcb14a7dfa3baa1a0747d2918ece3f8e4a7b31a2a3a711797eebecf",
+   "source_id": "rust-reference",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/rust-reference.parquet",
+   "bytes": 363923,
+   "route": "git",
+   "sha256": "d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc",
+   "source_id": "rust-reference",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/rust-book.jsonl.gz",
+   "bytes": 368402,
+   "route": "git",
+   "sha256": "610968203091096b586bd5733d48d421eeae1a976427617d0c375d0b7b00dde5",
+   "source_id": "rust-book",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/rust-book.parquet",
+   "bytes": 404959,
+   "route": "git",
+   "sha256": "02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66",
+   "source_id": "rust-book",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/google-styleguide.jsonl.gz",
+   "bytes": 427847,
+   "route": "git",
+   "sha256": "ccda36a319559d5a1ebcd7e026c581359ba17079e92672e05ce7dca83527a4dc",
+   "source_id": "google-styleguide",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/google-styleguide.parquet",
+   "bytes": 464755,
+   "route": "git",
+   "sha256": "1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367",
+   "source_id": "google-styleguide",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/owasp-cheatsheets.jsonl.gz",
+   "bytes": 886633,
+   "route": "git",
+   "sha256": "965f30fc65748dd9927acc0c0e6860b65b9c434ec48029904142971d4347c218",
+   "source_id": "owasp-cheatsheets",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/owasp-cheatsheets.parquet",
+   "bytes": 984524,
+   "route": "git",
+   "sha256": "3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf",
+   "source_id": "owasp-cheatsheets",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/mcp-spec.parquet",
+   "bytes": 1516601,
+   "route": "git",
+   "sha256": "996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782",
+   "source_id": "mcp-spec",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/mcp-spec.jsonl.gz",
+   "bytes": 1710322,
+   "route": "git",
+   "sha256": "f7dd146f9ebc29eb989e0e44d67487b7fc8a395cc587c0a5eb9a00ae11906639",
+   "source_id": "mcp-spec",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/cpython.jsonl.gz",
+   "bytes": 3683802,
+   "route": "git",
+   "sha256": "d354e56766d4dbd9182449ad9f055624abfafb8aacd1d25039ec0fdd80ef6ff9",
+   "source_id": "cpython",
+   "license": "PSF-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/pretraining/cpython.parquet",
+   "bytes": 3982220,
+   "route": "git",
+   "sha256": "321a14f04480b3b82529cd3fd0f2378ca75720e844e95ae1f67b5ba9518278f3",
+   "source_id": "cpython",
+   "license": "PSF-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/counterfactual/cwe.counterfactual.jsonl.gz",
+   "bytes": 58070,
+   "route": "git",
+   "sha256": "bd54548616e51439da5df0ae1f23c1241f056c35da468205d2c9a72b31e62b4a",
+   "source_id": "mitre-cwe",
+   "license": "CWE Terms of Use (MITRE)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/counterfactual/cwe.counterfactual.parquet",
+   "bytes": 63819,
+   "route": "git",
+   "sha256": "a769d295ce1ef0b2e72fb3d393e69807ef79c5775a3be1af08f7a12be7d07f11",
+   "source_id": "mitre-cwe",
+   "license": "CWE Terms of Use (MITRE)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/knowledge-atoms/cwe.atoms.parquet",
+   "bytes": 532068,
+   "route": "git",
+   "sha256": "2aee92c6424c0eafed5dc11ebbc3b7257e760dbd6d563a7cb415eea232a8d044",
+   "source_id": "mitre-cwe",
+   "license": "CWE Terms of Use (MITRE)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/approved/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "bytes": 755039,
+   "route": "git",
+   "sha256": "4b17e64f3bbcce8256f08bf1ea4ac040f635443eaf2db5fe61288a95f233d93c",
+   "source_id": "mitre-cwe",
+   "license": "CWE Terms of Use (MITRE)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/mcp-spec.ids.jsonl.gz",
+   "bytes": 51,
+   "route": "git",
+   "sha256": "80a053cb0950289268a67b2d3e407c1e2778bb5491a211c618f6875773df6a49",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/rust-book.ids.jsonl.gz",
+   "bytes": 52,
+   "route": "git",
+   "sha256": "767bfa8a664b6b1cdb0867aa0eb4fe2feb7b9bcf7bcaf141eb175ee7354f65e4",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/owasp-asvs.ids.jsonl.gz",
+   "bytes": 53,
+   "route": "git",
+   "sha256": "18e9d20ccd446580c23cbfd2f823fa828679b9b168435db9eb81708bf059fbf0",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/twelve-factor.ids.jsonl.gz",
+   "bytes": 56,
+   "route": "git",
+   "sha256": "2838d705a201d8f878aa603230b38d1b2703da31eb33b4cd77ab8c1d166711aa",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/rust-reference.ids.jsonl.gz",
+   "bytes": 57,
+   "route": "git",
+   "sha256": "b931a9e1fdc10f547c59ae1388f26bdc84f431d6434ff1956ba14aa1541841d7",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/google-styleguide.ids.jsonl.gz",
+   "bytes": 60,
+   "route": "git",
+   "sha256": "187b425e5ab11f20856b19d793689e133f327ecdaa66207c907550e94e2bf143",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/owasp-cheatsheets.ids.jsonl.gz",
+   "bytes": 60,
+   "route": "git",
+   "sha256": "8c787f622c1ef8a8fa94bca58d1fabd5bcddc1a9527eb75222d1b886912bb903",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/cwe-counterfactual.ids.jsonl.gz",
+   "bytes": 61,
+   "route": "git",
+   "sha256": "50ff79c8e7f4be7b5bdcb1cecaee95251552cd4d6c31e5759155e0be1823da42",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/opentelemetry-docs.ids.jsonl.gz",
+   "bytes": 61,
+   "route": "git",
+   "sha256": "2f65b6545cee100e100bb3165764f158a845d8c72bc76c4bb80de4c2e1b87039",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/google-eng-practices.ids.jsonl.gz",
+   "bytes": 63,
+   "route": "git",
+   "sha256": "a1e83b80b80062f1c4120064f6cee29155e8f65f56c458b4d338bf8ca33a3ed5",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (empty)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/cwe-atoms.ids.jsonl.gz",
+   "bytes": 134,
+   "route": "git",
+   "sha256": "079ec89c1c9a47347882660774b85b3967c11ef7819b7a6db7233a0d02c95f2b",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/swe-gym-openhands-sft.ids.jsonl.gz",
+   "bytes": 265,
+   "route": "git",
+   "sha256": "e24576bc76b433537e82a8d8c52344a1350ccc8a89be129df7e8ba7295e9befb",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/cpython.ids.jsonl.gz",
+   "bytes": 379,
+   "route": "git",
+   "sha256": "c609aa231cf98aabe36964fabb8695ed9cb08566e3a93e8ce59760c1b83a98c6",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/codata-atoms.licence.ids.jsonl.gz",
+   "bytes": 1014,
+   "route": "git",
+   "sha256": "12a21314b822f206daec1ddaae5224d44651871380d40509c6894ffbe61a33ed",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/nvidia-open-swe-traces.ids.jsonl.gz",
+   "bytes": 1153,
+   "route": "git",
+   "sha256": "32c81391abbe74d2cbe02334380511fb2b43b42ac906f0991f8e09278475496a",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/nvidia-swe-hero.ids.jsonl.gz",
+   "bytes": 2126,
+   "route": "git",
+   "sha256": "31b1ce18b3ffeeab4887f40701f2a7f1f15ae5323d6ab9fab4ec3d3645625a16",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/twelve-factor.jsonl.gz",
+   "bytes": 13075,
+   "route": "git",
+   "sha256": "7a87a890d1d51de32a04a6ebb7d365d9cf8210c1a1cc564056a7f7833f9834d3",
+   "source_id": "twelve-factor",
+   "license": "MIT",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/twelve-factor.parquet",
+   "bytes": 22666,
+   "route": "git",
+   "sha256": "bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303",
+   "source_id": "twelve-factor",
+   "license": "MIT",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-eng-practices.jsonl.gz",
+   "bytes": 25918,
+   "route": "git",
+   "sha256": "55f9ba09a97db86937ac9ef1ec917126fdcc1e40d7d30673c5c61b85e14ef864",
+   "source_id": "google-eng-practices",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/ana-ecc/knowledge-atoms/codata.atoms.jsonl.gz",
+   "bytes": 28741,
+   "route": "tier2",
+   "sha256": "c29f7c774633ab64cedb4c214822cbc6965c8ccf4a2cf7509b5f299d4c67cac2",
+   "source_id": "nist-codata",
+   "license": "NIST (US Government work)",
+   "reason": "licence not proven (config/licence_evidence.json)"
+  },
+  {
+   "file": "staging/normalized/ana-ecc/knowledge-atoms/codata.atoms.parquet",
+   "bytes": 31623,
+   "route": "tier2",
+   "sha256": "f3bc49c05ef938d5957b58779b00e1b16d20a7d2a45ea6f4ff0a7b610803521d",
+   "source_id": "nist-codata",
+   "license": "NIST (US Government work)",
+   "reason": "licence not proven (config/licence_evidence.json)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-eng-practices.parquet",
+   "bytes": 36459,
+   "route": "git",
+   "sha256": "3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474",
+   "source_id": "google-eng-practices",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/opentelemetry-docs.jsonl.gz",
+   "bytes": 42937,
+   "route": "git",
+   "sha256": "ceb24ec8b221928b44712027d89066b44a0b8187fe0897ca53a5dba1d4174247",
+   "source_id": "opentelemetry-docs",
+   "license": "CC-BY-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
    "file": "evaluation/coding/humaneval/normalized/items.jsonl.gz",
    "bytes": 49919,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "5dfc94e633a72b742ca17eee48a011009ffc3fb30bed961d5bccc5b515296563",
    "source_id": "humaneval",
    "license": "MIT",
-   "sha256": "5dfc94e633a72b742ca17eee48a011009ffc3fb30bed961d5bccc5b515296563"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "evaluation/reasoning/ifeval/normalized/items.jsonl.gz",
-   "bytes": 62740,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "ifeval",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/owasp-asvs.jsonl.gz",
-   "bytes": 81527,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "owasp-asvs",
-   "license": "CC-BY-SA-4.0",
-   "sha256": "a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091"
-  },
-  {
-   "file": "training/tool-calling/mcp-registry.tools.jsonl.gz",
-   "bytes": 238852,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "mcp-registry",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/rust-reference.jsonl.gz",
-   "bytes": 320856,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "rust-reference",
-   "license": "Apache-2.0",
-   "sha256": "b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944"
-  },
-  {
-   "file": "training/pretraining/rust-book.jsonl.gz",
-   "bytes": 368406,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "rust-book",
-   "license": "Apache-2.0",
-   "sha256": "2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c"
-  },
-  {
-   "file": "training/pretraining/google-styleguide.jsonl.gz",
-   "bytes": 427859,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "google-styleguide",
-   "license": "CC-BY-3.0",
-   "sha256": "31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c"
-  },
-  {
-   "file": "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
-   "bytes": 726048,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "mitre-cwe",
-   "license": "CWE Terms of Use (MITRE)",
-   "sha256": "4ca65db7003fd8705472b77fb2b7b37abfbfb5e2783589cb037673c3b10242d3"
-  },
-  {
-   "file": "training/pretraining/owasp-cheatsheets.jsonl.gz",
-   "bytes": 886645,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "owasp-cheatsheets",
-   "license": "CC-BY-SA-4.0",
-   "sha256": "86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64"
-  },
-  {
-   "file": "evaluation/software-engineering/swe-bench-verified/normalized/items.jsonl.gz",
-   "bytes": 1423984,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-bench-verified",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/mcp-spec.jsonl.gz",
-   "bytes": 1710325,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "mcp-spec",
-   "license": "Apache-2.0",
-   "sha256": "f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d"
-  },
-  {
-   "file": "training/pretraining/cpython.jsonl.gz",
-   "bytes": 3832614,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "cpython",
-   "license": "PSF-2.0",
-   "sha256": "38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced"
-  },
-  {
-   "file": "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
-   "bytes": 4540716,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "gsm8k",
-   "license": "MIT",
-   "sha256": "a8a15dbe6dc6198a7c7bdc45ae1925e46642daf1d0d35d821fbf80ba2f6bba06"
-  },
-  {
-   "file": "training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
-   "bytes": 6840620,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "swe-gym-openhands-sft",
-   "license": "mit",
-   "sha256": "d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9"
-  },
-  {
-   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
-   "bytes": 22384337,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "swe-gym",
-   "license": "mit",
-   "sha256": "bb75e4671314ad1425d1b329849b09e0a43f1539ccf7afdae4bcb8d73fb23ed2"
-  },
-  {
-   "file": "training/agent-trajectories/swe-gym-verifier.jsonl.gz",
-   "bytes": 77901767,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-verifier",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/agent-trajectories/swe-gym-sampled.jsonl.gz",
-   "bytes": 78155949,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-sampled",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/sft/commitpackft.chat.jsonl.gz",
-   "bytes": 242848914,
-   "route": "lfs",
-   "reason": "50 MB-2 GB: Git LFS within included quota",
-   "source_id": "commitpackft",
-   "license": "mit",
-   "sha256": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038"
-  },
-  {
-   "file": "training/sft/commitpackft.instruction.jsonl.gz",
-   "bytes": 331492724,
-   "route": "lfs",
-   "reason": "50 MB-2 GB: Git LFS within included quota",
-   "source_id": "commitpackft",
-   "license": "mit",
-   "sha256": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0"
-  },
-  {
-   "file": "datasets/02-software-engineering/software-patches/swe-gym-raw.linked.jsonl.gz",
-   "bytes": 448798040,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-raw",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
-   "bytes": 1219146979,
-   "route": "lfs",
-   "reason": "50 MB-2 GB: Git LFS within included quota",
-   "source_id": "nvidia-swe-hero",
-   "license": "cc-by-4.0",
-   "sha256": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b"
-  },
-  {
-   "file": "training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
-   "bytes": 1822442350,
-   "route": "lfs",
-   "reason": "50 MB-2 GB: Git LFS within included quota",
-   "source_id": "nvidia-open-swe-traces",
-   "license": "cc-by-4.0",
-   "sha256": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5"
-  },
-  {
-   "file": "training/agent-trajectories/nebius-swe-rebench-traj.jsonl.gz",
-   "bytes": 3041738059,
-   "route": "tier2",
-   "reason": "> 2 GB Git LFS per-file limit (GitHub Free)",
-   "source_id": "nebius-swe-rebench-traj",
-   "license": "cc-by-4.0",
-   "sha256": null
-  },
-  {
-   "file": "training/counterfactual/codata.counterfactual.parquet",
-   "bytes": 19084,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "nist-codata",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/twelve-factor.parquet",
-   "bytes": 22666,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "twelve-factor",
-   "license": "MIT",
-   "sha256": "bdbc7d24dc22333ba7b879c3538c7d0747c554281e5e86ad2791c1e377bd7303"
-  },
-  {
-   "file": "ana-ecc/knowledge-atoms/codata.atoms.parquet",
-   "bytes": 31623,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "nist-codata",
-   "license": "NIST (US Government work)",
-   "sha256": "f3bc49c05ef938d5957b58779b00e1b16d20a7d2a45ea6f4ff0a7b610803521d"
-  },
-  {
-   "file": "training/pretraining/google-eng-practices.parquet",
-   "bytes": 36459,
-   "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
-   "source_id": "google-eng-practices",
-   "license": "CC-BY-3.0",
-   "sha256": "3bc8d9573bfdc1e826d64c0bf32de86dd7b454b8208c1f860dfa42d9ac374474"
-  },
-  {
-   "file": "training/pretraining/opentelemetry-docs.parquet",
+   "file": "staging/normalized/training/pretraining/opentelemetry-docs.parquet",
    "bytes": 54386,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2",
    "source_id": "opentelemetry-docs",
    "license": "CC-BY-4.0",
-   "sha256": "f9c0da92dc2d317e9f8ba79c04c14f371564635968b1685d78acb06ed23d1eb2"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/owasp-asvs.jsonl.gz",
+   "bytes": 81527,
+   "route": "git",
+   "sha256": "a1fd1ba0fb05df350dd8b6cdcfff10df6bed59370283492575b24d3c1a807091",
+   "source_id": "owasp-asvs",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
    "file": "evaluation/coding/humaneval/normalized/items.parquet",
    "bytes": 89577,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "0d0cf5cdf7c1c24d0b5bf8920e0430714eba2b99c18b604a8ec124c44725e599",
    "source_id": "humaneval",
    "license": "MIT",
-   "sha256": "0d0cf5cdf7c1c24d0b5bf8920e0430714eba2b99c18b604a8ec124c44725e599"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/owasp-asvs.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-asvs.parquet",
    "bytes": 92168,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8",
    "source_id": "owasp-asvs",
    "license": "CC-BY-SA-4.0",
-   "sha256": "4e35fb71ad8f76fcdd88676b82a683906deb53f009962cf8006c90a9835041f8"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "evaluation/reasoning/ifeval/normalized/items.parquet",
-   "bytes": 107649,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "ifeval",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/tool-calling/mcp-registry.tools.parquet",
-   "bytes": 253957,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "mcp-registry",
-   "license": null,
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/rust-reference.parquet",
-   "bytes": 363923,
+   "file": "training/quarantine/commitpackft-chat.ids.jsonl.gz",
+   "bytes": 105858,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "633a5ef5a471690aa9d3ac3e689e951f4920787a12f7672acdc1f487dbdb5905",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "training/quarantine/commitpackft-instruction.ids.jsonl.gz",
+   "bytes": 105865,
+   "route": "git",
+   "sha256": "7e0f82a1b253887f36b2759085fa55685baffb1f2e72827bcd35ee07bd9a6601",
+   "source_id": "pure-data",
+   "license": "Apache-2.0 (ids only)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/rust-reference.jsonl.gz",
+   "bytes": 320856,
+   "route": "git",
+   "sha256": "b51a411d7c1bdf27ded9996340514783690b5bcdbdf75963af67c893fab96944",
    "source_id": "rust-reference",
    "license": "Apache-2.0",
-   "sha256": "d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/rust-book.parquet",
-   "bytes": 404959,
+   "file": "staging/normalized/training/pretraining/rust-reference.parquet",
+   "bytes": 363923,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "d27381c585f35ce58d06c6e6909d929a8491d9f9fd0efaeee0658990ca9216bc",
+   "source_id": "rust-reference",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/rust-book.jsonl.gz",
+   "bytes": 368406,
+   "route": "git",
+   "sha256": "2ca940a33b73ae9d35c65f5a25a731a09c7bad132bccbfdd7607674222dce32c",
    "source_id": "rust-book",
    "license": "Apache-2.0",
-   "sha256": "02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/google-styleguide.parquet",
-   "bytes": 464755,
+   "file": "staging/normalized/training/pretraining/rust-book.parquet",
+   "bytes": 404959,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "02f40d423400e2191ad0e8b190c17cc7cab8e1f030e8c9dc344b6af939895a66",
+   "source_id": "rust-book",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-styleguide.jsonl.gz",
+   "bytes": 427859,
+   "route": "git",
+   "sha256": "31480fcf1af616b39a2bdb5049f6d9a6dba4ad77f87a8a15a5be4781bc08be5c",
    "source_id": "google-styleguide",
    "license": "CC-BY-3.0",
-   "sha256": "1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/google-styleguide.parquet",
+   "bytes": 464755,
+   "route": "git",
+   "sha256": "1776c1ceab805c26a2b1cb36a2d4bad73c9d2376dc78c0386649974b49848367",
+   "source_id": "google-styleguide",
+   "license": "CC-BY-3.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
    "file": "ana-ecc/knowledge-atoms/cwe.atoms.parquet",
-   "bytes": 516713,
+   "bytes": 532809,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "e5c6770bbfc1edb49346d89d38f69139c389d94be7e300e73158202d795814ff",
    "source_id": "mitre-cwe",
    "license": "CWE Terms of Use (MITRE)",
-   "sha256": "5fb4c08199b3b44b7feeedf7090fc39318ceff720b98912a427cf83effe34461"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/owasp-cheatsheets.parquet",
-   "bytes": 984524,
+   "file": "ana-ecc/knowledge-atoms/cwe.atoms.jsonl.gz",
+   "bytes": 755057,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "3cb778bb369421c319b1ced7ea7609ed2942298553623cd1d8c8aac6d6279db3",
+   "source_id": "mitre-cwe",
+   "license": "CWE Terms of Use (MITRE)",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/owasp-cheatsheets.jsonl.gz",
+   "bytes": 886645,
+   "route": "git",
+   "sha256": "86e3b36c1df6282be3b860c494352c353bd4001f12b1c2029959793dd45ffd64",
    "source_id": "owasp-cheatsheets",
    "license": "CC-BY-SA-4.0",
-   "sha256": "3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/pretraining/mcp-spec.parquet",
+   "file": "staging/normalized/training/pretraining/owasp-cheatsheets.parquet",
+   "bytes": 984524,
+   "route": "git",
+   "sha256": "3c8ed4efb5bd2a6f0cbc52e6d16b57c64a35c5b41bdeab814304eea16ce9d1cf",
+   "source_id": "owasp-cheatsheets",
+   "license": "CC-BY-SA-4.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/mcp-spec.parquet",
    "bytes": 1516601,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782",
    "source_id": "mcp-spec",
    "license": "Apache-2.0",
-   "sha256": "996666d65605bf0c37fbdc566b063151f896bd882fb85dc5f06482bc6d85c782"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "evaluation/software-engineering/swe-bench-verified/normalized/items.parquet",
-   "bytes": 1629171,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-bench-verified",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/pretraining/cpython.parquet",
-   "bytes": 4141088,
+   "file": "staging/normalized/training/pretraining/mcp-spec.jsonl.gz",
+   "bytes": 1710325,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "f5de15fe7d4bfaf9629da1939a77dde8a4bb1074e4353552b1bbfecb8919e71d",
+   "source_id": "mcp-spec",
+   "license": "Apache-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/pretraining/cpython.jsonl.gz",
+   "bytes": 3832614,
+   "route": "git",
+   "sha256": "38e0ae6dee138371ffe63285a47b4c43f0ff6f9dbe74f92d672bbad03cc2fced",
    "source_id": "cpython",
    "license": "PSF-2.0",
-   "sha256": "a56322db36c07ddc000c7114eaa15f3bffb04b9c1d5b71f4eefebf60fbbcc34a"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/agent-trajectories/swe-gym-openhands-sft.parquet",
+   "file": "staging/normalized/training/pretraining/cpython.parquet",
+   "bytes": 4141088,
+   "route": "git",
+   "sha256": "a56322db36c07ddc000c7114eaa15f3bffb04b9c1d5b71f4eefebf60fbbcc34a",
+   "source_id": "cpython",
+   "license": "PSF-2.0",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "evaluation/mathematics/gsm8k/normalized/items.jsonl.gz",
+   "bytes": 4540716,
+   "route": "git",
+   "sha256": "a8a15dbe6dc6198a7c7bdc45ae1925e46642daf1d0d35d821fbf80ba2f6bba06",
+   "source_id": "gsm8k",
+   "license": "MIT",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.parquet",
    "bytes": 5612124,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "f7bffbb598c9705a40f27e2600856f8da2a8da583b05783e4f479ccdb572d78d",
    "source_id": "swe-gym-openhands-sft",
    "license": "mit",
-   "sha256": "f7bffbb598c9705a40f27e2600856f8da2a8da583b05783e4f479ccdb572d78d"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
    "file": "evaluation/mathematics/gsm8k/normalized/items.parquet",
    "bytes": 6583502,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "eed3f7efa927bd76005106a51cd8a3cc518c1659f6f912bc172433b5fdc20a46",
    "source_id": "gsm8k",
    "license": "MIT",
-   "sha256": "eed3f7efa927bd76005106a51cd8a3cc518c1659f6f912bc172433b5fdc20a46"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "staging/normalized/training/agent-trajectories/swe-gym-openhands-sft.jsonl.gz",
+   "bytes": 6840620,
+   "route": "git",
+   "sha256": "d0d7e00c323a1e2f9fec2c366a763297cabf387798ad1aabc569a9c9b22757f9",
+   "source_id": "swe-gym-openhands-sft",
+   "license": "mit",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
+  },
+  {
+   "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.jsonl.gz",
+   "bytes": 22384337,
+   "route": "git",
+   "sha256": "bb75e4671314ad1425d1b329849b09e0a43f1539ccf7afdae4bcb8d73fb23ed2",
+   "source_id": "swe-gym",
+   "license": "mit",
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
    "file": "datasets/02-software-engineering/software-patches/swe-gym.linked.parquet",
    "bytes": 25366220,
    "route": "git",
-   "reason": "<= 50 MB (GitHub blob warning threshold)",
+   "sha256": "0f0c5a2ad62ebf611d0e5cdb52b3c6b02f26232cd9479f6e37f6ec7ca932df23",
    "source_id": "swe-gym",
    "license": "mit",
-   "sha256": "0f0c5a2ad62ebf611d0e5cdb52b3c6b02f26232cd9479f6e37f6ec7ca932df23"
+   "reason": "<= 50 MB (GitHub blob warning threshold)"
   },
   {
-   "file": "training/agent-trajectories/swe-gym-verifier.parquet",
-   "bytes": 61995747,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-verifier",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/agent-trajectories/swe-gym-sampled.parquet",
-   "bytes": 67149494,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-sampled",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/sft/commitpackft.chat.parquet",
-   "bytes": 258837990,
-   "route": "tier2",
-   "reason": "LFS budget 3529 MB would be exceeded (used 3448 MB)",
+   "file": "staging/normalized/training/sft/commitpackft.chat.jsonl.gz",
+   "bytes": 242848914,
+   "route": "lfs",
+   "sha256": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
    "source_id": "commitpackft",
    "license": "mit",
-   "sha256": null
+   "reason": "Git LFS object already stored (no new storage)"
   },
   {
-   "file": "datasets/02-software-engineering/software-patches/swe-gym-raw.linked.parquet",
-   "bytes": 434080236,
-   "route": "tier2",
-   "reason": "licence not cleared for redistribution",
-   "source_id": "swe-gym-raw",
-   "license": "unspecified-on-card",
-   "sha256": null
-  },
-  {
-   "file": "training/sft/commitpackft.instruction.parquet",
-   "bytes": 470139450,
-   "route": "tier2",
-   "reason": "LFS budget 3529 MB would be exceeded (used 3448 MB)",
+   "file": "staging/normalized/training/sft/commitpackft.instruction.jsonl.gz",
+   "bytes": 331492724,
+   "route": "lfs",
+   "sha256": "a5c02b5c8822df5373d96b301c48400028e71c7db2ac55e1f7da8e2a920725c0",
    "source_id": "commitpackft",
    "license": "mit",
-   "sha256": null
+   "reason": "Git LFS object already stored (no new storage)"
   },
   {
-   "file": "training/agent-trajectories/nvidia-swe-hero.parquet",
-   "bytes": 1054610931,
-   "route": "tier2",
-   "reason": "LFS budget 3529 MB would be exceeded (used 3448 MB)",
+   "file": "staging/normalized/training/agent-trajectories/nvidia-swe-hero.jsonl.gz",
+   "bytes": 1219146979,
+   "route": "lfs",
+   "sha256": "a31715f5f2a05f691dc300649477d585f4e0c89b6696bca88cb88a2a55bbaa1b",
    "source_id": "nvidia-swe-hero",
    "license": "cc-by-4.0",
-   "sha256": null
+   "reason": "Git LFS object already stored (no new storage)"
   },
   {
-   "file": "training/agent-trajectories/nvidia-open-swe-traces.parquet",
-   "bytes": 1925370397,
-   "route": "tier2",
-   "reason": "LFS budget 3529 MB would be exceeded (used 3448 MB)",
+   "file": "staging/normalized/training/agent-trajectories/nvidia-open-swe-traces.jsonl.gz",
+   "bytes": 1822442350,
+   "route": "lfs",
+   "sha256": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
    "source_id": "nvidia-open-swe-traces",
    "license": "cc-by-4.0",
-   "sha256": null
-  },
-  {
-   "file": "training/agent-trajectories/nebius-swe-rebench-traj.parquet",
-   "bytes": 2298946374,
-   "route": "tier2",
-   "reason": "> 2 GB Git LFS per-file limit (GitHub Free)",
-   "source_id": "nebius-swe-rebench-traj",
-   "license": "cc-by-4.0",
-   "sha256": null
+   "reason": "Git LFS object already stored (no new storage)"
   }
  ]
 }

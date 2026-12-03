@@ -1,0 +1,20 @@
+{
+ "built_at": "2026-12-03T21:18:35+00:00",
+ "fingerprint": "470a0bb13b8e64e39727c30c56af8538e4254a56a08459397bb6282a3ccb7b3e",
+ "result": {
+  "bytes": 1814175179,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 121
+  },
+  "input_sha256": "10f49c1246316ee9e1e1c43f9907bae385270a0000c2896d460689ef9d0213b5",
+  "name": "nvidia-open-swe-traces",
+  "note": "records with a tool schema and assistant tool calls; also usable for agent training",
+  "out": "training/approved/tool-calling/nvidia-open-swe-traces.jsonl.gz",
+  "records_in": 28831,
+  "records_out": 28710,
+  "sha256": "0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6",
+  "status": "BUILT",
+  "task": "tool-calling"
+ },
+ "sha256": "0754a9cb778f580d870f8c753167e52747775c642ec45904992c1301faacd3a6"
+}

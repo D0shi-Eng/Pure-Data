@@ -1,0 +1,21 @@
+{
+ "built_at": "2026-12-03T21:10:52+00:00",
+ "fingerprint": "251085db05a8cfd94adc349323c2b2bf9a206817428500f4ce786c9021a1a4da",
+ "result": {
+  "bytes": 238285266,
+  "excluded": {
+   "EVAL_OVERLAP_SUSPECTED": 29,
+   "EXACT_DUPLICATE_SAME_VERSION": 15259
+  },
+  "input_sha256": "0db92ec786e6e89df44aad8d42ea4eb1a9257e033c95eb71c697c3e29490c038",
+  "name": "commitpackft-chat",
+  "note": "chat `messages`; same data as the instruction view",
+  "out": "training/approved/sft/commitpackft.chat.jsonl.gz",
+  "records_in": 701788,
+  "records_out": 686500,
+  "sha256": "a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e",
+  "status": "BUILT",
+  "task": "sft"
+ },
+ "sha256": "a9b005177fbc75517751fe1743d89ec569e2802e51515df16ab0be5c1275b77e"
+}
