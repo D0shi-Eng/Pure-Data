@@ -560,7 +560,7 @@ def register(sub, sel, selector):
     add("audit", cmd_audit)
     add("licenses", cmd_licenses)
     add("final-report", cmd_final_report)
-    add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="claude/beautiful-ritchie-43w90p"),
+    add("verify-remote", cmd_verify_remote, lambda sp: (sp.add_argument("--branch", default="main"),
                                                          sp.add_argument("--repo", default="D0shi-Eng/Pure-Data")))
     add("publish", cmd_publish, lambda sp: sp.add_argument(
         "--lfs-budget-mb", type=int, default=6144,
