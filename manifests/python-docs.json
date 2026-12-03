@@ -26,14 +26,16 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/python/cpython/raw",
   "repository_path": "datasets/01-programming/languages/python",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "https://docs.python.org/3/ reachable: HTTP 200 (19632 bytes landing page) on 2026-12-03T08:59:05+00:00",
     "https://docs.python.org/3/ reachable: HTTP 200 (19632 bytes landing page) on 2026-12-03T09:00:31+00:00",
-    "Content held by git source cpython at revision 18be993e07281707b549c9e933700b6931d77d59."
+    "Content held by git source cpython at revision 18be993e07281707b549c9e933700b6931d77d59.",
+    "2026-12-03T09:52:10+00:00 integrity: git HEAD=18be993e07281707b549c9e933700b6931d77d59 expected=18be993e07281707b549c9e933700b6931d77d59; working tree clean vs commit tree",
+    "2026-12-03T09:52:16+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Mirrored via cpython/Doc.",

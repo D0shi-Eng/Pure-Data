@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/commits/gh-archive/raw",
   "repository_path": "datasets/02-software-engineering/commits",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "24 files / 1811820137 bytes fetched on 2026-12-03T09:01:38+00:00; expected 24 files / None bytes"
+    "24 files / 1811820137 bytes fetched on 2026-12-03T09:01:38+00:00; expected 24 files / None bytes",
+    "2026-12-03T09:50:45+00:00 integrity: 24 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:50:45+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Archive grows hourly since 2011; total several TB.",

@@ -26,14 +26,16 @@
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-cheatsheets/raw",
   "repository_path": "datasets/09-cybersecurity",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "https://cheatsheetseries.owasp.org/ reachable: HTTP 200 (63967 bytes landing page) on 2026-12-03T08:59:09+00:00",
     "https://cheatsheetseries.owasp.org/ reachable: HTTP 200 (63967 bytes landing page) on 2026-12-03T09:00:33+00:00",
-    "Content held by git source owasp-cheatsheets at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe."
+    "Content held by git source owasp-cheatsheets at revision a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe.",
+    "2026-12-03T09:53:34+00:00 integrity: git HEAD=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe expected=a35ce33e406f6e7fe9053ea95c9de56b2a7fbdbe; working tree clean vs commit tree",
+    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Not crawled: content is acquired from its official source repository OWASP/CheatSheetSeries (see the git source with that locator) to avoid duplicates."

@@ -26,7 +26,7 @@
   "local_path": "/home/user/pure-data-store/datasets/02-software-engineering/stackexchange-dumps/raw",
   "repository_path": "datasets/02-software-engineering",
   "download_status": "FAILED",
-  "verification_status": "PENDING",
+  "verification_status": "FAILED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,

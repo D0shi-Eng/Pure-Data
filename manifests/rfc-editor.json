@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/rfc-editor/raw",
   "repository_path": "datasets/15-scientific-knowledge",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "9871 files / 554864632 bytes fetched on 2026-12-03T09:26:42+00:00; expected 9871 files / None bytes"
+    "9871 files / 554864632 bytes fetched on 2026-12-03T09:26:42+00:00; expected 9871 files / None bytes",
+    "2026-12-03T09:51:39+00:00 integrity: 9871 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:52:10+00:00 secret scan: 96 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "Scope: all 9870 RFCs listed with a TEXT format in rfc-index.xml."
+    "Scope: all 9870 RFCs listed with a TEXT format in rfc-index.xml.",
+    "96 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

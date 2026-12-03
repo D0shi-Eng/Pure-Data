@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/16-general-knowledge/wikipedia-dumps/raw",
   "repository_path": "datasets/16-general-knowledge",
   "download_status": "PARTIAL",
-  "verification_status": "PENDING",
+  "verification_status": "PARTIAL",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "1 files / 362253974 bytes fetched on 2026-12-03T09:02:13+00:00; expected 3 files / 28311199958 bytes"
+    "1 files / 362253974 bytes fetched on 2026-12-03T09:02:13+00:00; expected 3 files / 28311199958 bytes",
+    "2026-12-03T09:50:56+00:00 integrity: 1 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:50:56+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "CC BY-SA 4.0 / GFDL.",

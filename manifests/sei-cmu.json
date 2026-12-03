@@ -26,7 +26,7 @@
   "local_path": "/home/user/pure-data-store/datasets/04-clean-architecture/sei-cmu/raw",
   "repository_path": "datasets/04-clean-architecture",
   "download_status": "FAILED",
-  "verification_status": "PENDING",
+  "verification_status": "FAILED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,

@@ -26,7 +26,7 @@
   "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/cern-open-data/raw",
   "repository_path": "datasets/15-scientific-knowledge",
   "download_status": "FAILED",
-  "verification_status": "PENDING",
+  "verification_status": "FAILED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,

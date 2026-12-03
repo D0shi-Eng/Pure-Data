@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-spec/raw",
   "repository_path": "datasets/07-mcp",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "Content held by git source mcp-spec at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b."
+    "Content held by git source mcp-spec at revision a9a45238191648195b4ebff61afe88d9dfdc0a8b.",
+    "2026-12-03T09:53:33+00:00 integrity: git HEAD=a9a45238191648195b4ebff61afe88d9dfdc0a8b expected=a9a45238191648195b4ebff61afe88d9dfdc0a8b; working tree clean vs commit tree",
+    "2026-12-03T09:53:34+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='modelcontextprotocol.io', port=443): Max retries exceeded with url: /specification/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

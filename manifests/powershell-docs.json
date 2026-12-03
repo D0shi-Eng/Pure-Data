@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/powershell/powershell-docs/raw",
   "repository_path": "datasets/01-programming/languages/powershell",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == c142a568eefad9841eb4beb39b0265ffff9a182c; 3315 tracked files; 3315 files on disk (58489861 bytes)"
+    "git checkout HEAD == c142a568eefad9841eb4beb39b0265ffff9a182c; 3315 tracked files; 3315 files on disk (58489861 bytes)",
+    "2026-12-03T09:53:30+00:00 integrity: git HEAD=c142a568eefad9841eb4beb39b0265ffff9a182c expected=c142a568eefad9841eb4beb39b0265ffff9a182c; working tree clean vs commit tree",
+    "2026-12-03T09:53:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='learn.microsoft.com', port=443): Max retries exceeded with url: /en-us/powershell/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

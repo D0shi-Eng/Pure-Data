@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/01-programming/languages/rust/rust-reference/raw",
   "repository_path": "datasets/01-programming/languages/rust",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "Content held by git source rust-reference at revision c4b085f522ff985974ce663697f9b2049bb93891."
+    "Content held by git source rust-reference at revision c4b085f522ff985974ce663697f9b2049bb93891.",
+    "2026-12-03T09:52:33+00:00 integrity: git HEAD=c4b085f522ff985974ce663697f9b2049bb93891 expected=c4b085f522ff985974ce663697f9b2049bb93891; working tree clean vs commit tree",
+    "2026-12-03T09:52:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "site unreachable: HTTPSConnectionPool(host='doc.rust-lang.org', port=443): Max retries exceeded with url: /reference/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",

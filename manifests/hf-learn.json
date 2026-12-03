@@ -26,14 +26,16 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/hf-course/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "https://huggingface.co/learn reachable: HTTP 200 (73361 bytes landing page) on 2026-12-03T08:59:10+00:00",
     "https://huggingface.co/learn reachable: HTTP 200 (73361 bytes landing page) on 2026-12-03T09:00:34+00:00",
-    "Content held by git source hf-course at revision 8b893f0ede6c781045692a7f892f25a0c92b4805."
+    "Content held by git source hf-course at revision 8b893f0ede6c781045692a7f892f25a0c92b4805.",
+    "2026-12-03T09:53:36+00:00 integrity: git HEAD=8b893f0ede6c781045692a7f892f25a0c92b4805 expected=8b893f0ede6c781045692a7f892f25a0c92b4805; working tree clean vs commit tree",
+    "2026-12-03T09:53:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Not crawled: content is acquired from its official source repository huggingface/course (see the git source with that locator) to avoid duplicates."
