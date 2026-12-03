@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/llama-cpp/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 32da68d07783210475f622c2a9ac0dc004b3d570; 4886 tracked files; 4886 files on disk (201315702 bytes)"
+    "git checkout HEAD == 32da68d07783210475f622c2a9ac0dc004b3d570; 4886 tracked files; 4886 files on disk (201315702 bytes)",
+    "2026-12-03T09:40:48+00:00 integrity: git HEAD=32da68d07783210475f622c2a9ac0dc004b3d570 expected=32da68d07783210475f622c2a9ac0dc004b3d570; working tree clean vs commit tree",
+    "2026-12-03T09:40:54+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/ggml-org/llama.cpp: HTTP 403",

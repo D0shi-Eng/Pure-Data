@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/triton/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == af075062ec977a0b08542d7a1aec5c34c958d324; 1838 tracked files; 1838 files on disk (32636501 bytes)"
+    "git checkout HEAD == af075062ec977a0b08542d7a1aec5c34c958d324; 1838 tracked files; 1838 files on disk (32636501 bytes)",
+    "2026-12-03T09:41:31+00:00 integrity: git HEAD=af075062ec977a0b08542d7a1aec5c34c958d324 expected=af075062ec977a0b08542d7a1aec5c34c958d324; working tree clean vs commit tree",
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/triton-lang/triton: HTTP 403"

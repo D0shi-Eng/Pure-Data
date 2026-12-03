@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/rocq/raw",
   "repository_path": "datasets/11-logic-reasoning",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 39bde8007238f7673031fe5d6b3829dd84aef791; 6069 tracked files; 6069 files on disk (25961278 bytes)"
+    "git checkout HEAD == 39bde8007238f7673031fe5d6b3829dd84aef791; 6069 tracked files; 6069 files on disk (25961278 bytes)",
+    "2026-12-03T09:39:37+00:00 integrity: git HEAD=39bde8007238f7673031fe5d6b3829dd84aef791 expected=39bde8007238f7673031fe5d6b3829dd84aef791; working tree clean vs commit tree",
+    "2026-12-03T09:39:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/rocq-prover/rocq: HTTP 403"

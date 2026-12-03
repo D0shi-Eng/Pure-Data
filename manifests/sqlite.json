@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/sqlite/raw",
   "repository_path": "datasets/05-complex-systems",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 691c35d794903a60e77974f4dfbc658cf2350452; 2329 tracked files; 2329 files on disk (114298966 bytes)"
+    "git checkout HEAD == 691c35d794903a60e77974f4dfbc658cf2350452; 2329 tracked files; 2329 files on disk (114298966 bytes)",
+    "2026-12-03T09:34:28+00:00 integrity: git HEAD=691c35d794903a60e77974f4dfbc658cf2350452 expected=691c35d794903a60e77974f4dfbc658cf2350452; working tree clean vs commit tree",
+    "2026-12-03T09:34:30+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/sqlite/sqlite: HTTP 403"

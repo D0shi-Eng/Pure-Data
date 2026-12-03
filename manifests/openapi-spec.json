@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/openapi-spec/raw",
   "repository_path": "datasets/08-tool-calling",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 4f86429f134f7e48b6351563549b4502fc69de52; 120 tracked files; 120 files on disk (2474236 bytes)"
+    "git checkout HEAD == 4f86429f134f7e48b6351563549b4502fc69de52; 120 tracked files; 120 files on disk (2474236 bytes)",
+    "2026-12-03T09:30:48+00:00 integrity: git HEAD=4f86429f134f7e48b6351563549b4502fc69de52 expected=4f86429f134f7e48b6351563549b4502fc69de52; working tree clean vs commit tree",
+    "2026-12-03T09:30:48+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/OAI/OpenAPI-Specification: HTTP 403",

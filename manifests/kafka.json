@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/kafka/raw",
   "repository_path": "datasets/05-complex-systems",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; 7690 tracked files; 7690 files on disk (90447373 bytes)"
+    "git checkout HEAD == 40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; 7690 tracked files; 7690 files on disk (90447373 bytes)",
+    "2026-12-03T09:34:43+00:00 integrity: git HEAD=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6 expected=40b07ebc9123ebf937761ab8ff5b4dec1716e6f6; working tree clean vs commit tree",
+    "2026-12-03T09:34:48+00:00 secret scan: 4 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/apache/kafka: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/apache/kafka: HTTP 403",
+    "4 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-servers/raw",
   "repository_path": "datasets/07-mcp",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == b502fd9fc711de7285977396db3b8a732d1c9f64; 468 tracked files; 468 files on disk (6053417 bytes)"
+    "git checkout HEAD == b502fd9fc711de7285977396db3b8a732d1c9f64; 468 tracked files; 468 files on disk (6053417 bytes)",
+    "2026-12-03T09:30:45+00:00 integrity: git HEAD=b502fd9fc711de7285977396db3b8a732d1c9f64 expected=b502fd9fc711de7285977396db3b8a732d1c9f64; working tree clean vs commit tree",
+    "2026-12-03T09:30:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/servers: HTTP 403"

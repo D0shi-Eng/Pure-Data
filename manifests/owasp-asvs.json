@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/owasp-asvs/raw",
   "repository_path": "datasets/09-cybersecurity",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 621f8e2cce5c2eabaf626d4f3608585938fa1831; 487 tracked files; 487 files on disk (166668849 bytes)"
+    "git checkout HEAD == 621f8e2cce5c2eabaf626d4f3608585938fa1831; 487 tracked files; 487 files on disk (166668849 bytes)",
+    "2026-12-03T09:38:11+00:00 integrity: git HEAD=621f8e2cce5c2eabaf626d4f3608585938fa1831 expected=621f8e2cce5c2eabaf626d4f3608585938fa1831; working tree clean vs commit tree",
+    "2026-12-03T09:38:12+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/OWASP/ASVS: HTTP 403"

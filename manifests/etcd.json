@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/etcd/raw",
   "repository_path": "datasets/05-complex-systems",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == d53e2e0eace8344730ebcbb71efebb744880f33c; 1518 tracked files; 1507 files on disk (15250587 bytes)"
+    "git checkout HEAD == d53e2e0eace8344730ebcbb71efebb744880f33c; 1518 tracked files; 1507 files on disk (15250587 bytes)",
+    "2026-12-03T09:34:49+00:00 integrity: git HEAD=d53e2e0eace8344730ebcbb71efebb744880f33c expected=d53e2e0eace8344730ebcbb71efebb744880f33c; working tree clean vs commit tree",
+    "2026-12-03T09:34:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/etcd-io/etcd: HTTP 403"

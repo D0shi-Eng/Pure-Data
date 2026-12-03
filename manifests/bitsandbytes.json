@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/bitsandbytes/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; 188 tracked files; 188 files on disk (1812810 bytes)"
+    "git checkout HEAD == aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; 188 tracked files; 188 files on disk (1812810 bytes)",
+    "2026-12-03T09:41:33+00:00 integrity: git HEAD=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b expected=aedd0e3a63d8cd8c1af3b7876054225a75d83b8b; working tree clean vs commit tree",
+    "2026-12-03T09:41:33+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/bitsandbytes-foundation/bitsandbytes: HTTP 403"

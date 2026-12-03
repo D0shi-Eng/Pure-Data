@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/07-mcp/mcp-python-sdk/raw",
   "repository_path": "datasets/07-mcp",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 77001c96f9507be0f4d009b83210a384a5e08bda; 1726 tracked files; 1726 files on disk (15530401 bytes)"
+    "git checkout HEAD == 77001c96f9507be0f4d009b83210a384a5e08bda; 1726 tracked files; 1726 files on disk (15530401 bytes)",
+    "2026-12-03T09:30:41+00:00 integrity: git HEAD=77001c96f9507be0f4d009b83210a384a5e08bda expected=77001c96f9507be0f4d009b83210a384a5e08bda; working tree clean vs commit tree",
+    "2026-12-03T09:30:42+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/modelcontextprotocol/python-sdk: HTTP 403"

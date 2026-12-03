@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/evaluation/agents/terminal-bench/raw",
   "repository_path": "evaluation/agents",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
-    "git checkout HEAD == d28711d0da2675d0bb1d56de45ae5df6082438a3; 2474 tracked files; 2474 files on disk (170434594 bytes)"
+    "git checkout HEAD == d28711d0da2675d0bb1d56de45ae5df6082438a3; 2474 tracked files; 2474 files on disk (170434594 bytes)",
+    "2026-12-03T09:42:00+00:00 integrity: git HEAD=d28711d0da2675d0bb1d56de45ae5df6082438a3 expected=d28711d0da2675d0bb1d56de45ae5df6082438a3; working tree clean vs commit tree",
+    "2026-12-03T09:42:01+00:00 secret scan: 3 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/laude-institute/terminal-bench: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/laude-institute/terminal-bench: HTTP 403",
+    "3 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

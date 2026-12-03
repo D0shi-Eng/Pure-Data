@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/openssf-best-practices/raw",
   "repository_path": "datasets/09-cybersecurity",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == fdf719cac71693512c76b5587d427b8d6a926638; 766 tracked files; 766 files on disk (60476526 bytes)"
+    "git checkout HEAD == fdf719cac71693512c76b5587d427b8d6a926638; 766 tracked files; 766 files on disk (60476526 bytes)",
+    "2026-12-03T09:38:17+00:00 integrity: git HEAD=fdf719cac71693512c76b5587d427b8d6a926638 expected=fdf719cac71693512c76b5587d427b8d6a926638; working tree clean vs commit tree",
+    "2026-12-03T09:38:18+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/ossf/wg-best-practices-os-developers: HTTP 403"

@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/grafana/raw",
   "repository_path": "datasets/14-infrastructure",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; 25445 tracked files; 25438 files on disk (233739260 bytes)"
+    "git checkout HEAD == aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; 25445 tracked files; 25438 files on disk (233739260 bytes)",
+    "2026-12-03T09:34:55+00:00 integrity: git HEAD=aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845 expected=aadedb9855ecfc8bd8e15cd1eb283d4a35e4e845; working tree clean vs commit tree",
+    "2026-12-03T09:35:15+00:00 secret scan: 97 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/grafana/grafana: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/grafana/grafana: HTTP 403",
+    "97 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

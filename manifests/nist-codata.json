@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/15-scientific-knowledge/nist-codata/raw",
   "repository_path": "datasets/15-scientific-knowledge",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "downloaded https://physics.nist.gov/cuu/Constants/Table/allascii.txt (40801 bytes, Content-Length None); sha256 77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67"
+    "downloaded https://physics.nist.gov/cuu/Constants/Table/allascii.txt (40801 bytes, Content-Length None); sha256 77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+    "2026-12-03T09:49:36+00:00 integrity: 1 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:49:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": []
 }

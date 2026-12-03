@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/09-cybersecurity/mitre-cwe/raw",
   "repository_path": "datasets/09-cybersecurity",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "downloaded https://cwe.mitre.org/data/xml/cwec_latest.xml.zip (2119263 bytes, Content-Length 2119263); sha256 bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc"
+    "downloaded https://cwe.mitre.org/data/xml/cwec_latest.xml.zip (2119263 bytes, Content-Length 2119263); sha256 bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc",
+    "2026-12-03T09:49:36+00:00 integrity: 1 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:49:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": []
 }

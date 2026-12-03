@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/cutlass/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 0383f97e16189dd5872503395e2f9be7dcf26c3f; 8256 tracked files; 8256 files on disk (189759819 bytes)"
+    "git checkout HEAD == 0383f97e16189dd5872503395e2f9be7dcf26c3f; 8256 tracked files; 8256 files on disk (189759819 bytes)",
+    "2026-12-03T09:41:38+00:00 integrity: git HEAD=0383f97e16189dd5872503395e2f9be7dcf26c3f expected=0383f97e16189dd5872503395e2f9be7dcf26c3f; working tree clean vs commit tree",
+    "2026-12-03T09:41:42+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/NVIDIA/cutlass: HTTP 403",

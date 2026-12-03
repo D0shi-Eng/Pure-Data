@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/05-complex-systems/llvm/raw",
   "repository_path": "datasets/05-complex-systems",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 08c4bb56749a314ddfa966f3addc5b93a2a0c965; 193212 tracked files; 193192 files on disk (2490399467 bytes)"
+    "git checkout HEAD == 08c4bb56749a314ddfa966f3addc5b93a2a0c965; 193212 tracked files; 193192 files on disk (2490399467 bytes)",
+    "2026-12-03T09:35:26+00:00 integrity: git HEAD=08c4bb56749a314ddfa966f3addc5b93a2a0c965 expected=08c4bb56749a314ddfa966f3addc5b93a2a0c965; working tree clean vs commit tree",
+    "2026-12-03T09:37:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/llvm/llvm-project: HTTP 403"

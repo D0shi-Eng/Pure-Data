@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/unsloth/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 40762f75086a64a6f254d698a7e4fcc03fc57ebb; 13178 tracked files; 13178 files on disk (226593223 bytes)"
+    "git checkout HEAD == 40762f75086a64a6f254d698a7e4fcc03fc57ebb; 13178 tracked files; 13178 files on disk (226593223 bytes)",
+    "2026-12-03T09:40:24+00:00 integrity: git HEAD=40762f75086a64a6f254d698a7e4fcc03fc57ebb expected=40762f75086a64a6f254d698a7e4fcc03fc57ebb; working tree clean vs commit tree",
+    "2026-12-03T09:40:40+00:00 secret scan: 50 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/unslothai/unsloth: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/unslothai/unsloth: HTTP 403",
+    "50 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

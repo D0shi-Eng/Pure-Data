@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/trajectories/nebius-swe-rebench-traj/raw",
   "repository_path": "datasets/06-ai-agents/trajectories",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": true,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "HF revision 35455389ab51bf5e2306bfd436ef72d0f98bf882: 6/6 files, 1 verified against LFS sha256, sizes checked for all"
+    "HF revision 35455389ab51bf5e2306bfd436ef72d0f98bf882: 6/6 files, 1 verified against LFS sha256, sizes checked for all",
+    "2026-12-03T09:47:25+00:00 integrity: 6 files match publisher size+sha256; 0 mismatched; 0 not downloaded",
+    "2026-12-03T09:47:25+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": []
 }

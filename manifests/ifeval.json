@@ -26,13 +26,15 @@
   "local_path": "/home/user/pure-data-store/evaluation/reasoning/ifeval/raw",
   "repository_path": "evaluation/reasoning",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
     "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 23736 tracked files; 12 files on disk (1183981 bytes)",
-    "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 12 tracked files; 12 files on disk (1183981 bytes)"
+    "git checkout HEAD == d1d2e9096da38ad36aab507a1e6ed249c61773c7; 12 tracked files; 12 files on disk (1183981 bytes)",
+    "2026-12-03T09:42:23+00:00 integrity: git HEAD=d1d2e9096da38ad36aab507a1e6ed249c61773c7 expected=d1d2e9096da38ad36aab507a1e6ed249c61773c7; working tree clean vs commit tree",
+    "2026-12-03T09:42:23+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "Monorepo: only the instruction_following_eval subdirectory is in scope."

@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/evaluation/coding/livecodebench/raw",
   "repository_path": "evaluation/coding",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
-    "git checkout HEAD == 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; 56 tracked files; 56 files on disk (4780934 bytes)"
+    "git checkout HEAD == 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; 56 tracked files; 56 files on disk (4780934 bytes)",
+    "2026-12-03T09:41:50+00:00 integrity: git HEAD=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24 expected=28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24; working tree clean vs commit tree",
+    "2026-12-03T09:41:50+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/LiveCodeBench/LiveCodeBench: HTTP 403"

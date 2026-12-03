@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/13-ai-engineering/trl/raw",
   "repository_path": "datasets/13-ai-engineering",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 45869426737a6c8a53d00a3d2f25cb8775fc365b; 728 tracked files; 725 files on disk (11536518 bytes)"
+    "git checkout HEAD == 45869426737a6c8a53d00a3d2f25cb8775fc365b; 728 tracked files; 725 files on disk (11536518 bytes)",
+    "2026-12-03T09:40:19+00:00 integrity: git HEAD=45869426737a6c8a53d00a3d2f25cb8775fc365b expected=45869426737a6c8a53d00a3d2f25cb8775fc365b; working tree clean vs commit tree",
+    "2026-12-03T09:40:19+00:00 secret scan: 1 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/trl: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/huggingface/trl: HTTP 403",
+    "1 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

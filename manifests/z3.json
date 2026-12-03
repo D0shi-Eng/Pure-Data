@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/11-logic-reasoning/z3/raw",
   "repository_path": "datasets/11-logic-reasoning",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == c1b7dc0ec9e7d94b133b71793786959e6e80d723; 4294 tracked files; 4294 files on disk (70286244 bytes)"
+    "git checkout HEAD == c1b7dc0ec9e7d94b133b71793786959e6e80d723; 4294 tracked files; 4294 files on disk (70286244 bytes)",
+    "2026-12-03T09:39:43+00:00 integrity: git HEAD=c1b7dc0ec9e7d94b133b71793786959e6e80d723 expected=c1b7dc0ec9e7d94b133b71793786959e6e80d723; working tree clean vs commit tree",
+    "2026-12-03T09:39:46+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/Z3Prover/z3: HTTP 403"

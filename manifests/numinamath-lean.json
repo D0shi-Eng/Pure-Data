@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/10-mathematics/numinamath-lean/raw",
   "repository_path": "datasets/10-mathematics",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "HF revision 51fa67f1f647ae1ecd81eef9f19306aa8a7b3a94: 3/3 files, 1 verified against LFS sha256, sizes checked for all"
+    "HF revision 51fa67f1f647ae1ecd81eef9f19306aa8a7b3a94: 3/3 files, 1 verified against LFS sha256, sizes checked for all",
+    "2026-12-03T09:49:22+00:00 integrity: 3 files match publisher size+sha256; 0 mismatched; 0 not downloaded",
+    "2026-12-03T09:49:22+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": []
 }

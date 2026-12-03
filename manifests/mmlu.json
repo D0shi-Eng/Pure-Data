@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/evaluation/general-knowledge/mmlu/raw",
   "repository_path": "evaluation/general-knowledge",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
-    "git checkout HEAD == 4450500f923c49f1fb1dd3d99108a0bd9717b660; 8 tracked files; 8 files on disk (41750 bytes)"
+    "git checkout HEAD == 4450500f923c49f1fb1dd3d99108a0bd9717b660; 8 tracked files; 8 files on disk (41750 bytes)",
+    "2026-12-03T09:42:04+00:00 integrity: git HEAD=4450500f923c49f1fb1dd3d99108a0bd9717b660 expected=4450500f923c49f1fb1dd3d99108a0bd9717b660; working tree clean vs commit tree",
+    "2026-12-03T09:42:04+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/hendrycks/test: HTTP 403"

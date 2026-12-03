@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/kubernetes/raw",
   "repository_path": "datasets/14-infrastructure",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == 95543ece9b16e17d866212c9079d7757fee5220e; 32101 tracked files; 32096 files on disk (289139547 bytes)"
+    "git checkout HEAD == 95543ece9b16e17d866212c9079d7757fee5220e; 32101 tracked files; 32096 files on disk (289139547 bytes)",
+    "2026-12-03T09:33:36+00:00 integrity: git HEAD=95543ece9b16e17d866212c9079d7757fee5220e expected=95543ece9b16e17d866212c9079d7757fee5220e; working tree clean vs commit tree",
+    "2026-12-03T09:34:07+00:00 secret scan: 70 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/kubernetes/kubernetes: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/kubernetes/kubernetes: HTTP 403",
+    "70 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

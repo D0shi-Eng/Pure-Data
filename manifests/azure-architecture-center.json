@@ -35,6 +35,7 @@
     "Official source repo of learn.microsoft.com/azure/architecture.",
     "GitHub metadata unavailable: https://api.github.com/repos/MicrosoftDocs/architecture-center: HTTP 403",
     "2026-12-03T08:50:44+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
-    "2026-12-03T08:55:15+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+    "2026-12-03T08:55:15+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+    "2026-12-03T09:49:35+00:00: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
   ]
 }

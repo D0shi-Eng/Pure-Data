@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/moby/raw",
   "repository_path": "datasets/14-infrastructure",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; 13528 tracked files; 13522 files on disk (112793112 bytes)"
+    "git checkout HEAD == da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; 13528 tracked files; 13522 files on disk (112793112 bytes)",
+    "2026-12-03T09:34:09+00:00 integrity: git HEAD=da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe expected=da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe; working tree clean vs commit tree",
+    "2026-12-03T09:34:20+00:00 secret scan: 2 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/moby/moby: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/moby/moby: HTTP 403",
+    "2 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

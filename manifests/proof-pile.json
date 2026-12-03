@@ -26,13 +26,15 @@
   "local_path": "/home/user/pure-data-store/datasets/10-mathematics/proof-pile/raw",
   "repository_path": "datasets/10-mathematics",
   "download_status": "PARTIAL",
-  "verification_status": "PENDING",
+  "verification_status": "PARTIAL",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
     "HF revision 490b980249446f2f3bd2df3a8cf085d0f2de240a: 18/33 files, 8 verified against LFS sha256, sizes checked for all",
-    "HF revision 490b980249446f2f3bd2df3a8cf085d0f2de240a: 16/33 files, 6 verified against LFS sha256, sizes checked for all"
+    "HF revision 490b980249446f2f3bd2df3a8cf085d0f2de240a: 16/33 files, 6 verified against LFS sha256, sizes checked for all",
+    "2026-12-03T09:48:57+00:00 integrity: 18 files match publisher size+sha256; 0 mismatched; 15 not downloaded",
+    "2026-12-03T09:48:57+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "15 files (7789953557 bytes) not downloaded: per-source quota 3221225472 bytes; resume with a larger quota.",

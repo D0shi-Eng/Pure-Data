@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/evaluation/coding/evalplus/raw",
   "repository_path": "evaluation/coding",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
-    "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)"
+    "git checkout HEAD == 26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; 126 tracked files; 126 files on disk (932466 bytes)",
+    "2026-12-03T09:41:49+00:00 integrity: git HEAD=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e expected=26d6d00bb1fd0fa37f39c99d5290da67891d1c5e; working tree clean vs commit tree",
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/evalplus/evalplus: HTTP 403"

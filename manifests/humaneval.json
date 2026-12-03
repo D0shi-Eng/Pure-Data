@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/evaluation/coding/humaneval/raw",
   "repository_path": "evaluation/coding",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": true,
   "verification_evidence": [
-    "git checkout HEAD == b9453e8f1865df0a0057a1383767caa400acfbcf; 12 tracked files; 12 files on disk (64359 bytes)"
+    "git checkout HEAD == b9453e8f1865df0a0057a1383767caa400acfbcf; 12 tracked files; 12 files on disk (64359 bytes)",
+    "2026-12-03T09:41:49+00:00 integrity: git HEAD=b9453e8f1865df0a0057a1383767caa400acfbcf expected=b9453e8f1865df0a0057a1383767caa400acfbcf; working tree clean vs commit tree",
+    "2026-12-03T09:41:49+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/openai/human-eval: HTTP 403"

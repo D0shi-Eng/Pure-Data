@@ -26,14 +26,17 @@
   "local_path": "/home/user/pure-data-store/datasets/06-ai-agents/frameworks/pydantic-ai/raw",
   "repository_path": "datasets/06-ai-agents/frameworks",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == c131a4b8a44f3fe1db362e4bd968200b836b47d1; 7244 tracked files; 7205 files on disk (405643056 bytes)"
+    "git checkout HEAD == c131a4b8a44f3fe1db362e4bd968200b836b47d1; 7244 tracked files; 7205 files on disk (405643056 bytes)",
+    "2026-12-03T09:29:56+00:00 integrity: git HEAD=c131a4b8a44f3fe1db362e4bd968200b836b47d1 expected=c131a4b8a44f3fe1db362e4bd968200b836b47d1; working tree clean vs commit tree",
+    "2026-12-03T09:30:33+00:00 secret scan: 37 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
-    "GitHub metadata unavailable: https://api.github.com/repos/pydantic/pydantic-ai: HTTP 403"
+    "GitHub metadata unavailable: https://api.github.com/repos/pydantic/pydantic-ai: HTTP 403",
+    "37 secret-like strings found upstream (often test fixtures); records containing them are excluded from training exports."
   ]
 }

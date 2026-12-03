@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/14-infrastructure/nginx/raw",
   "repository_path": "datasets/14-infrastructure",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "git checkout HEAD == e76b6746c92d8b1167f361977032d123f8f92393; 544 tracked files; 544 files on disk (8252034 bytes)"
+    "git checkout HEAD == e76b6746c92d8b1167f361977032d123f8f92393; 544 tracked files; 544 files on disk (8252034 bytes)",
+    "2026-12-03T09:34:37+00:00 integrity: git HEAD=e76b6746c92d8b1167f361977032d123f8f92393 expected=e76b6746c92d8b1167f361977032d123f8f92393; working tree clean vs commit tree",
+    "2026-12-03T09:34:37+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": [
     "GitHub metadata unavailable: https://api.github.com/repos/nginx/nginx: HTTP 403"

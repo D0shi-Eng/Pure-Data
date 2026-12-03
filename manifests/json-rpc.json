@@ -26,12 +26,14 @@
   "local_path": "/home/user/pure-data-store/datasets/08-tool-calling/json-rpc/raw",
   "repository_path": "datasets/08-tool-calling",
   "download_status": "DOWNLOADED",
-  "verification_status": "PENDING",
+  "verification_status": "VERIFIED",
   "publication_status": "PENDING",
   "contains_synthetic_data": null,
   "contains_evaluation_data": false,
   "verification_evidence": [
-    "downloaded https://www.jsonrpc.org/specification (24512 bytes, Content-Length 24512); sha256 8fe1edfdca511d309e712e47447457ea5159b728ec02071a84593aed692aefeb"
+    "downloaded https://www.jsonrpc.org/specification (24512 bytes, Content-Length 24512); sha256 8fe1edfdca511d309e712e47447457ea5159b728ec02071a84593aed692aefeb",
+    "2026-12-03T09:49:36+00:00 integrity: 1 files hashed; 0 partial (.part) files present",
+    "2026-12-03T09:49:36+00:00 secret scan: 0 pattern hits (see reports/secret_scan.json in store)"
   ],
   "known_limitations": []
 }
